@@ -31,58 +31,63 @@ const hljs = require('highlightjs');
 
 const TOC =
   '<pre style="border-left: none;padding-left: 1.9px;"><code class="hljs bash" style="line-height: 1.327em;"><strong>ToC</strong> = {\n' +
-  '    <strong><span class="hljs-string">\'1. Collections\'</span></strong>: [<a href="#list">List</a>, <a href="#dictionary">Dictionary</a>, <a href="#set">Set</a>, <a href="#tuple">Tuple</a>, <a href="#range">Range</a>, <a href="#enumerate">Enumerate</a>, <a href="#iterator">Iterator</a>, <a href="#generator">Generator</a>],\n' +
-  '    <strong><span class="hljs-string">\'2. Types\'</span></strong>:       [<a href="#type">Type</a>, <a href="#string">String</a>, <a href="#regex">Regular_Exp</a>, <a href="#format">Format</a>, <a href="#numbers">Numbers</a>, <a href="#combinatorics">Combinatorics</a>, <a href="#datetime">Datetime</a>],\n' +
-  '    <strong><span class="hljs-string">\'3. Syntax\'</span></strong>:      [<a href="#function">Function</a>, <a href="#inline">Inline</a>, <a href="#imports">Import</a>, <a href="#decorator">Decorator</a>, <a href="#class">Class</a>, <a href="#ducktypes">Duck_Type</a>, <a href="#enum">Enum</a>, <a href="#exceptions">Except</a>],\n' +
-  '    <strong><span class="hljs-string">\'4. System\'</span></strong>:      [<a href="#exit">Exit</a>, <a href="#print">Print</a>, <a href="#input">Input</a>, <a href="#commandlinearguments">Command_Line_Arguments</a>, <a href="#open">Open</a>, <a href="#paths">Path</a>, <a href="#oscommands">OS_Commands</a>],\n' +
-  '    <strong><span class="hljs-string">\'5. Data\'</span></strong>:        [<a href="#json">JSON</a>, <a href="#pickle">Pickle</a>, <a href="#csv">CSV</a>, <a href="#sqlite">SQLite</a>, <a href="#bytes">Bytes</a>, <a href="#struct">Struct</a>, <a href="#array">Array</a>, <a href="#memoryview">Memory_View</a>, <a href="#deque">Deque</a>],\n' +
-  '    <strong><span class="hljs-string">\'6. Advanced\'</span></strong>:    [<a href="#operator">Operator</a>, <a href="#matchstatement">Match_Stmt</a>, <a href="#logging">Logging</a>, <a href="#introspection">Introspection</a>, <a href="#threading">Threading</a>, <a href="#coroutines">Coroutines</a>],\n' +
-  '    <strong><span class="hljs-string">\'7. Libraries\'</span></strong>:   [<a href="#progressbar">Progress_Bar</a>, <a href="#plot">Plot</a>, <a href="#table">Table</a>, <a href="#consoleapp">Console_App</a>, <a href="#guiapp">GUI</a>, <a href="#scraping">Scraping</a>, <a href="#webapp">Web</a>, <a href="#profiling">Profile</a>],\n' +
-  '    <strong><span class="hljs-string">\'8. Multimedia\'</span></strong>:  [<a href="#numpy">NumPy</a>, <a href="#image">Image</a>, <a href="#animation">Animation</a>, <a href="#audio">Audio</a>, <a href="#synthesizer">Synthesizer</a>, <a href="#pygame">Pygame</a>, <a href="#pandas">Pandas</a>, <a href="#plotly">Plotly</a>]\n' +
+  '    <strong><span class="hljs-string">\'1. Collections\'</span></strong>:   [<a href="#list">List</a>, <a href="#dictionary">Dictionary</a>, <a href="#set">Set</a>, <a href="#tuple">Tuple</a>, <a href="#range">Range</a>, <a href="#enumerate">Enumerate</a>, <a href="#iterator">Iterator</a>, <a href="#generator">Generator</a>],\n' +
+  '    <strong><span class="hljs-string">\'2. Data Types\'</span></strong>:    [<a href="#type">Type</a>, <a href="#string">String</a>, <a href="#regex">Regular_Exp</a>, <a href="#format">Format</a>, <a href="#numbers">Numbers</a>, <a href="#combinatorics">Combinatorics</a>, <a href="#datetime">Datetime</a>],\n' +
+  '    <strong><span class="hljs-string">\'3. Syntax Rules\'</span></strong>:  [<a href="#function">Function</a>, <a href="#inline">Inline</a>, <a href="#import">Import</a>, <a href="#decorator">Decorator</a>, <a href="#class">Class</a>, <a href="#ducktypes">Duck_Type</a>, <a href="#enum">Enum</a>, <a href="#exceptions">Except</a>],\n' +
+  '    <strong><span class="hljs-string">\'4. System Calls\'</span></strong>:  [<a href="#exit">Exit</a>, <a href="#print">Print</a>, <a href="#input">Input</a>, <a href="#arguments">Command_Line_Arguments</a>, <a href="#open">Open</a>, <a href="#paths">Path</a>, <a href="#oscommands">OS_Commands</a>],\n' +
+  '    <strong><span class="hljs-string">\'5. Data Formats\'</span></strong>:  [<a href="#json">JSON</a>, <a href="#pickle">Pickle</a>, <a href="#csv">CSV</a>, <a href="#sqlite">SQLite</a>, <a href="#bytes">Bytes</a>, <a href="#struct">Struct</a>, <a href="#array">Array</a>, <a href="#memoryview">Memory_View</a>, <a href="#deque">Deque</a>],\n' +
+  '    <strong><span class="hljs-string">\'6. Misc Topics\'</span></strong>:   [<a href="#operator">Operator</a>, <a href="#matchstatement">Match_Statement</a>, <a href="#logging">Logging</a>, <a href="#introspection">Introspection</a>, <a href="#threading">Threads</a>, <a href="#asyncio">Asyncio</a>],\n' +
+  '    <strong><span class="hljs-string">\'7. Pip Packages\'</span></strong>:  [<a href="#progressbar">Progress_Bar</a>, <a href="#plot">Plot</a>, <a href="#table">Table</a>, <a href="#consoleapp">Console_App</a>, <a href="#guiapp">GUI</a>, <a href="#scraping">Scraping</a>, <a href="#webapp">Web</a>, <a href="#profiling">Profile</a>],\n' +
+  '    <strong><span class="hljs-string">\'8. Multimedia\'</span></strong>:    [<a href="#numpy">NumPy</a>, <a href="#image">Image</a>, <a href="#animation">Animation</a>, <a href="#audio">Audio</a>, <a href="#synthesizer">Synthesizer</a>, <a href="#pygame">Pygame</a>, <a href="#pandas">Pandas</a>, <a href="#plotly">Plotly</a>]\n' +
   '}\n' +
   '</code></pre>\n';
 
 const BIN_HEX =
-  '&lt;int&gt; = <span class="hljs-number">0x</span>&lt;hex&gt;                                <span class="hljs-comment"># E.g. `0xFf == 255`. Also 0b&lt;bin&gt;.</span>\n' +
-  '&lt;int&gt; = int(<span class="hljs-string">\'±&lt;hex&gt;\'</span>, <span class="hljs-number">16</span>)                      <span class="hljs-comment"># Also int(\'±0x&lt;hex&gt;/±0b&lt;bin&gt;\', 0).</span>\n' +
-  '&lt;str&gt; = hex(&lt;int&gt;)                             <span class="hljs-comment"># Returns \'[-]0x&lt;hex&gt;\'. Also bin().</span>\n';
-
-const CACHE =
-  '<span class="hljs-keyword">from</span> functools <span class="hljs-keyword">import</span> cache\n' +
-  '\n' +
-  '<span class="hljs-meta">@cache</span>\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">fib</span><span class="hljs-params">(n)</span>:</span>\n' +
-  '    <span class="hljs-keyword">return</span> n <span class="hljs-keyword">if</span> n &lt; <span class="hljs-number">2</span> <span class="hljs-keyword">else</span> fib(n-<span class="hljs-number">2</span>) + fib(n-<span class="hljs-number">1</span>)';
+  '&lt;int&gt; = <span class="hljs-number">0x</span>&lt;hex&gt;                               <span class="hljs-comment"># E.g. `0xFf == 255`. Also 0b&lt;bin&gt;.</span>\n' +
+  '&lt;int&gt; = int(<span class="hljs-string">\'±&lt;hex&gt;\'</span>, <span class="hljs-number">16</span>)                     <span class="hljs-comment"># Also int(\'±0x&lt;hex&gt;/±0b&lt;bin&gt;\', 0).</span>\n' +
+  '&lt;str&gt; = hex(&lt;int&gt;)                            <span class="hljs-comment"># Returns \'[-]0x&lt;hex&gt;\'. Also bin().</span>\n';
 
 const SPLAT =
-  '<span class="hljs-meta">&gt;&gt;&gt; </span><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">add</span><span class="hljs-params">(*a)</span>:</span>\n' +
-  '<span class="hljs-meta">... </span>    <span class="hljs-keyword">return</span> sum(a)\n' +
-  '<span class="hljs-meta">... </span>\n' +
+  '<span class="hljs-meta">&gt;&gt;&gt; </span><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">add</span><span class="hljs-params">(*args)</span>:</span>\n' +
+  '<span class="hljs-meta">... </span>    <span class="hljs-keyword">return</span> sum(args)\n' +
   '<span class="hljs-meta">&gt;&gt;&gt; </span>add(<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>)\n' +
   '<span class="hljs-number">6</span>\n';
 
-const PARAMETRIZED_DECORATOR =
-  '<span class="hljs-keyword">from</span> functools <span class="hljs-keyword">import</span> wraps\n' +
-  '\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">debug</span><span class="hljs-params">(print_result=<span class="hljs-keyword">False</span>)</span>:</span>\n' +
-  '    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">decorator</span><span class="hljs-params">(func)</span>:</span>\n' +
-  '<span class="hljs-meta">        @wraps(func)</span>\n' +
-  '        <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">out</span><span class="hljs-params">(*args, **kwargs)</span>:</span>\n' +
-  '            result = func(*args, **kwargs)\n' +
-  '            print(func.__name__, result <span class="hljs-keyword">if</span> print_result <span class="hljs-keyword">else</span> <span class="hljs-string">\'\'</span>)\n' +
-  '            <span class="hljs-keyword">return</span> result\n' +
-  '        <span class="hljs-keyword">return</span> out\n' +
-  '    <span class="hljs-keyword">return</span> decorator\n' +
-  '\n' +
-  '<span class="hljs-meta">@debug(print_result=True)</span>\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">add</span><span class="hljs-params">(x, y)</span>:</span>\n' +
-  '    <span class="hljs-keyword">return</span> x + y\n';
+const CACHE = `<span class="hljs-keyword">from</span> functools <span class="hljs-keyword">import</span> cache
+
+<span class="hljs-meta">@cache</span>
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">fibonacci</span><span class="hljs-params">(n)</span>:</span>
+    <span class="hljs-keyword">return</span> n <span class="hljs-keyword">if</span> n &lt; <span class="hljs-number">2</span> <span class="hljs-keyword">else</span> fibonacci(n-<span class="hljs-number">2</span>) + fibonacci(n-<span class="hljs-number">1</span>)`;
+
+const PARAMETRIZED_DECORATOR = `<span class="hljs-keyword">from</span> functools <span class="hljs-keyword">import</span> wraps
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">debug</span><span class="hljs-params">(print_result=<span class="hljs-keyword">False</span>)</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">decorator</span><span class="hljs-params">(func)</span>:</span>
+<span class="hljs-meta">        @wraps(func)</span>
+        <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">out</span><span class="hljs-params">(*args, **kwargs)</span>:</span>
+            print(func.__name__)
+            res = func(*args, **kwargs)
+            <span class="hljs-keyword">if</span> print_result:
+                print(res)
+            <span class="hljs-keyword">return</span> res
+        <span class="hljs-keyword">return</span> out
+    <span class="hljs-keyword">return</span> decorator
+
+<span class="hljs-meta">@debug(print_result=True)</span>
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">add</span><span class="hljs-params">(x, y)</span>:</span>
+    <span class="hljs-keyword">return</span> x + y
+`;
+
+const STR_USE_CASES =
+  '<span class="hljs-string">f\'<span class="hljs-subst">{obj}</span>\'</span>\n' +
+  'str(obj)\n' +
+  'print(obj)\n';
 
 const REPR_USE_CASES =
-  'print/str/repr([obj])\n' +
-  'print/str/repr({obj: obj})\n' +
   '<span class="hljs-string">f\'<span class="hljs-subst">{obj!r}</span>\'</span>\n' +
-  'Z = make_dataclass(<span class="hljs-string">\'Z\'</span>, [<span class="hljs-string">\'a\'</span>]); print/str/repr(Z(obj))\n';
+  'str/repr/print([obj])\n' +
+  'str/repr/print({obj: obj})\n' +
+  'str/repr/print(MyDataClass(obj))\n';
 
 const CONSTRUCTOR_OVERLOADING =
   '<span class="hljs-class"><span class="hljs-keyword">class</span> &lt;<span class="hljs-title">name</span>&gt;:</span>\n' +
@@ -90,85 +95,85 @@ const CONSTRUCTOR_OVERLOADING =
   '        self.a = a\n';
 
 const SHUTIL_COPY =
-  'shutil.copy(from, to)            <span class="hljs-comment"># Copies the file (\'to\' can exist or be a dir).</span>\n' +
-  'shutil.copy2(from, to)           <span class="hljs-comment"># Also copies creation and modification time.</span>\n' +
-  'shutil.copytree(from, to)        <span class="hljs-comment"># Copies the directory (\'to\' must not exist).</span>\n';
+  'sh.copy(from, to)              <span class="hljs-comment"># Copies file (arg. \'to\' can exist or be a dir).</span>\n' +
+  'sh.copy2(from, to)             <span class="hljs-comment"># Also copies the creation and modification time.</span>\n' +
+  'sh.copytree(from, to)          <span class="hljs-comment"># Copies directory (arg. \'to\' should not exist).</span>\n';
 
 const OS_RENAME =
-  'os.rename(from, to)              <span class="hljs-comment"># Renames or moves the file or directory \'from\'.</span>\n' +
-  'os.replace(from, to)             <span class="hljs-comment"># Same, but overwrites file \'to\' even on Windows.</span>\n' +
-  'shutil.move(from, to)            <span class="hljs-comment"># Rename() that moves into \'to\' if it\'s a dir.</span>\n';
+  'os.rename(from, to)            <span class="hljs-comment"># Renames or moves the file or directory \'from\'.</span>\n' +
+  'os.replace(from, to)           <span class="hljs-comment"># Same, but overwrites file \'to\' even on Windows.</span>\n' +
+  'sh.move(from, to)              <span class="hljs-comment"># `rename()` that moves into \'to\' if it\'s a dir.</span>\n';
 
 const STRUCT_FORMAT =
   '<span class="hljs-section">\'&lt;n&gt;s\'</span><span class="hljs-attribute"></span>';
 
-const MATCH =
-  '<span class="hljs-keyword">match</span> &lt;object/expression&gt;:\n' +
-  '    <span class="hljs-keyword">case</span> &lt;pattern&gt; [<span class="hljs-keyword">if</span> &lt;condition&gt;]:\n' +
-  '        &lt;code&gt;\n' +
-  '    ...\n';
+const MATCH = `<code class="python language-python hljs"><span class="hljs-keyword">match</span> &lt;obj/expr&gt;:
+    <span class="hljs-keyword">case</span> &lt;pattern&gt; [<span class="hljs-keyword">if</span> &lt;cond&gt;]:
+        &lt;code&gt;
+    ...
+`;
 
-const MATCH_EXAMPLE =
-  '<span class="hljs-meta">&gt;&gt;&gt; </span><span class="hljs-keyword">from</span> pathlib <span class="hljs-keyword">import</span> Path\n' +
-  '<span class="hljs-meta">&gt;&gt;&gt; </span><span class="hljs-keyword">match</span> Path(<span class="hljs-string">\'/home/gto/python-cheatsheet/README.md\'</span>):\n' +
-  '<span class="hljs-meta">... </span>    <span class="hljs-keyword">case</span> Path(\n' +
-  '<span class="hljs-meta">... </span>        parts=[<span class="hljs-string">\'/\'</span>, <span class="hljs-string">\'home\'</span>, user, *_]\n' +
-  '<span class="hljs-meta">... </span>    ) <span class="hljs-keyword">as</span> p <span class="hljs-keyword">if</span> p.name.lower().startswith(<span class="hljs-string">\'readme\'</span>) <span class="hljs-keyword">and</span> p.is_file():\n' +
-  '<span class="hljs-meta">... </span>        print(<span class="hljs-string">f\'<span class="hljs-subst">{p.name}</span> is a readme file that belongs to user <span class="hljs-subst">{user}</span>.\'</span>)\n' +
-  'README.md is a readme file that belongs to user gto.\n';
+const MATCH_EXAMPLE = `<code class="python language-python hljs"><span class="hljs-meta">&gt;&gt;&gt; </span><span class="hljs-keyword">from</span> pathlib <span class="hljs-keyword">import</span> Path
+<span class="hljs-meta">&gt;&gt;&gt; </span><span class="hljs-keyword">match</span> Path(<span class="hljs-string">'/home/bwk/documents/README.md'</span>):
+<span class="hljs-meta">... </span>    <span class="hljs-keyword">case</span> Path(
+<span class="hljs-meta">... </span>        parts=[<span class="hljs-string">'/'</span>, <span class="hljs-string">'home'</span>, user, *_, name]
+<span class="hljs-meta">... </span>    ) <span class="hljs-keyword">as</span> p <span class="hljs-keyword">if</span> p.is_file() <span class="hljs-keyword">and</span> <span class="hljs-string">'readme'</span> <span class="hljs-keyword">in</span> name.lower():
+<span class="hljs-meta">... </span>        print(<span class="hljs-string">f"{name} is {user}'s readme file."</span>)
+README.md is bwk's readme file.
+</code>`;
 
-const COROUTINES =
-  '<span class="hljs-keyword">import</span> asyncio, collections, curses, curses.textpad, enum, random\n' +
-  '\n' +
-  'P = collections.namedtuple(<span class="hljs-string">\'P\'</span>, <span class="hljs-string">\'x y\'</span>)     <span class="hljs-comment"># Position (x and y coordinates).</span>\n' +
-  'D = enum.Enum(<span class="hljs-string">\'D\'</span>, <span class="hljs-string">\'n e s w\'</span>)              <span class="hljs-comment"># Direction (north, east, etc.).</span>\n' +
-  'W, H = <span class="hljs-number">15</span>, <span class="hljs-number">7</span>                               <span class="hljs-comment"># Width and height of the field.</span>\n' +
-  '\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">main</span><span class="hljs-params">(screen)</span>:</span>\n' +
-  '    curses.curs_set(<span class="hljs-number">0</span>)                     <span class="hljs-comment"># Makes the cursor invisible.</span>\n' +
-  '    screen.nodelay(<span class="hljs-keyword">True</span>)                   <span class="hljs-comment"># Makes getch() non-blocking.</span>\n' +
-  '    asyncio.run(main_coroutine(screen))    <span class="hljs-comment"># Starts running asyncio code.</span>\n' +
-  '\n' +
-  '<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">main_coroutine</span><span class="hljs-params">(screen)</span>:</span>\n' +
-  '    moves = asyncio.Queue()\n' +
-  '    state = {<span class="hljs-string">\'*\'</span>: P(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>)} | {id_: P(W//<span class="hljs-number">2</span>, H//<span class="hljs-number">2</span>) <span class="hljs-keyword">for</span> id_ <span class="hljs-keyword">in</span> range(<span class="hljs-number">10</span>)}\n' +
-  '    ai    = [random_controller(id_, moves) <span class="hljs-keyword">for</span> id_ <span class="hljs-keyword">in</span> range(<span class="hljs-number">10</span>)]\n' +
-  '    mvc   = [controller(screen, moves), model(moves, state), view(state, screen)]\n' +
-  '    tasks = [asyncio.create_task(coro) <span class="hljs-keyword">for</span> coro <span class="hljs-keyword">in</span> ai + mvc]\n' +
-  '    <span class="hljs-keyword">await</span> asyncio.wait(tasks, return_when=asyncio.FIRST_COMPLETED)\n' +
-  '\n' +
-  '<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">random_controller</span><span class="hljs-params">(id_, moves)</span>:</span>\n' +
-  '    <span class="hljs-keyword">while</span> <span class="hljs-keyword">True</span>:\n' +
-  '        d = random.choice(list(D))\n' +
-  '        moves.put_nowait((id_, d))\n' +
-  '        <span class="hljs-keyword">await</span> asyncio.sleep(random.triangular(<span class="hljs-number">0.01</span>, <span class="hljs-number">0.65</span>))\n' +
-  '\n' +
-  '<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">controller</span><span class="hljs-params">(screen, moves)</span>:</span>\n' +
-  '    <span class="hljs-keyword">while</span> <span class="hljs-keyword">True</span>:\n' +
-  '        key_mappings = {<span class="hljs-number">258</span>: D.s, <span class="hljs-number">259</span>: D.n, <span class="hljs-number">260</span>: D.w, <span class="hljs-number">261</span>: D.e}\n' +
-  '        <span class="hljs-keyword">if</span> d := key_mappings.get(screen.getch()):\n' +
-  '            moves.put_nowait((<span class="hljs-string">\'*\'</span>, d))\n' +
-  '        <span class="hljs-keyword">await</span> asyncio.sleep(<span class="hljs-number">0.005</span>)\n' +
-  '\n' +
-  '<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">model</span><span class="hljs-params">(moves, state)</span>:</span>\n' +
-  '    <span class="hljs-keyword">while</span> state[<span class="hljs-string">\'*\'</span>] <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> (state[id_] <span class="hljs-keyword">for</span> id_ <span class="hljs-keyword">in</span> range(<span class="hljs-number">10</span>)):\n' +
-  '        id_, d = <span class="hljs-keyword">await</span> moves.get()\n' +
-  '        deltas = {D.n: P(<span class="hljs-number">0</span>, <span class="hljs-number">-1</span>), D.e: P(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>), D.s: P(<span class="hljs-number">0</span>, <span class="hljs-number">1</span>), D.w: P(<span class="hljs-number">-1</span>, <span class="hljs-number">0</span>)}\n' +
-  '        state[id_] = P((state[id_].x + deltas[d].x) % W, (state[id_].y + deltas[d].y) % H)\n' +
-  '\n' +
-  '<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">view</span><span class="hljs-params">(state, screen)</span>:</span>\n' +
-  '    offset = P(curses.COLS//<span class="hljs-number">2</span> - W//<span class="hljs-number">2</span>, curses.LINES//<span class="hljs-number">2</span> - H//<span class="hljs-number">2</span>)\n' +
-  '    <span class="hljs-keyword">while</span> <span class="hljs-keyword">True</span>:\n' +
-  '        screen.erase()\n' +
-  '        curses.textpad.rectangle(screen, offset.y-<span class="hljs-number">1</span>, offset.x-<span class="hljs-number">1</span>, offset.y+H, offset.x+W)\n' +
-  '        <span class="hljs-keyword">for</span> id_, p <span class="hljs-keyword">in</span> state.items():\n' +
-  '            screen.addstr(offset.y + (p.y - state[<span class="hljs-string">\'*\'</span>].y + H//<span class="hljs-number">2</span>) % H,\n' +
-  '                          offset.x + (p.x - state[<span class="hljs-string">\'*\'</span>].x + W//<span class="hljs-number">2</span>) % W, str(id_))\n' +
-  '        screen.refresh()\n' +
-  '        <span class="hljs-keyword">await</span> asyncio.sleep(<span class="hljs-number">0.005</span>)\n' +
-  '\n' +
-  '<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">\'__main__\'</span>:\n' +
-  '    curses.wrapper(main)\n';
+const COROUTINES = `<span class="hljs-keyword">import</span> asyncio <span class="hljs-keyword">as</span> ac, collections <span class="hljs-keyword">as</span> co, curses, curses.textpad, enum, random
+
+P = co.namedtuple(<span class="hljs-string">'P'</span>, <span class="hljs-string">'x y'</span>)            <span class="hljs-comment"># Position (x and y coordinates).</span>
+D = enum.Enum(<span class="hljs-string">'D'</span>, <span class="hljs-string">'n e s w'</span>)            <span class="hljs-comment"># Direction (north, east, etc.).</span>
+W, H = <span class="hljs-number">15</span>, <span class="hljs-number">7</span>                             <span class="hljs-comment"># Width and height of the field.</span>
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">main</span><span class="hljs-params">(screen)</span>:</span>
+    curses.curs_set(<span class="hljs-number">0</span>)                   <span class="hljs-comment"># Makes the cursor invisible.</span>
+    screen.nodelay(<span class="hljs-keyword">True</span>)                 <span class="hljs-comment"># Makes getch() non-blocking.</span>
+    ac.run(main_coroutine(screen))       <span class="hljs-comment"># Starts running asyncio code.</span>
+
+<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">main_coroutine</span><span class="hljs-params">(scr)</span>:</span>
+    moves = ac.Queue()
+    state = {<span class="hljs-string">'*'</span>: P(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>)} | dict.fromkeys(range(<span class="hljs-number">10</span>), P(W//<span class="hljs-number">2</span>, H//<span class="hljs-number">2</span>))
+    ai = [random_controller(id_, moves) <span class="hljs-keyword">for</span> id_ <span class="hljs-keyword">in</span> range(<span class="hljs-number">10</span>)]
+    mvc = [controller(scr, moves), model(moves, state), view(state, scr)]
+    tasks = [ac.create_task(coro) <span class="hljs-keyword">for</span> coro <span class="hljs-keyword">in</span> ai + mvc]
+    <span class="hljs-keyword">await</span> ac.wait(tasks, return_when=ac.FIRST_COMPLETED)
+
+<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">random_controller</span><span class="hljs-params">(id_, moves)</span>:</span>
+    <span class="hljs-keyword">while</span> <span class="hljs-keyword">True</span>:
+        d = random.choice(list(D))
+        moves.put_nowait((id_, d))
+        <span class="hljs-keyword">await</span> ac.sleep(random.triangular(<span class="hljs-number">0.01</span>, <span class="hljs-number">0.65</span>))
+
+<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">controller</span><span class="hljs-params">(scr, moves)</span>:</span>
+    <span class="hljs-keyword">while</span> <span class="hljs-keyword">True</span>:
+        key_mappings = {<span class="hljs-number">258</span>: D.s, <span class="hljs-number">259</span>: D.n, <span class="hljs-number">260</span>: D.w, <span class="hljs-number">261</span>: D.e}
+        <span class="hljs-keyword">if</span> d := key_mappings.get(scr.getch()):
+            moves.put_nowait((<span class="hljs-string">'*'</span>, d))
+        <span class="hljs-keyword">await</span> ac.sleep(<span class="hljs-number">0.005</span>)
+
+<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">model</span><span class="hljs-params">(moves, state)</span>:</span>
+    <span class="hljs-keyword">while</span> state[<span class="hljs-string">'*'</span>] <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> (state[id_] <span class="hljs-keyword">for</span> id_ <span class="hljs-keyword">in</span> range(<span class="hljs-number">10</span>)):
+        id_, d = <span class="hljs-keyword">await</span> moves.get()
+        dx, dy = (d == D.e) - (d == D.w), (d == D.s) - (d == D.n)
+        state[id_] = P((state[id_].x + dx) % W, (state[id_].y + dy) % H)
+
+<span class="hljs-keyword">async</span> <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">view</span><span class="hljs-params">(state, scr)</span>:</span>
+    x, y = curses.COLS//<span class="hljs-number">2</span> - W//<span class="hljs-number">2</span>, curses.LINES//<span class="hljs-number">2</span> - H//<span class="hljs-number">2</span>
+    <span class="hljs-keyword">while</span> <span class="hljs-keyword">True</span>:
+        scr.erase()
+        curses.textpad.rectangle(scr, y-<span class="hljs-number">1</span>, x-<span class="hljs-number">1</span>, y+H, x+W)
+        <span class="hljs-keyword">for</span> id_, p <span class="hljs-keyword">in</span> state.items():
+            dx, dy = p.x - state[<span class="hljs-string">'*'</span>].x + W//<span class="hljs-number">2</span>, p.y - state[<span class="hljs-string">'*'</span>].y + H//<span class="hljs-number">2</span>
+            scr.addstr(y + (dy % H), x + (dx % W), str(id_))
+        scr.refresh()
+        <span class="hljs-keyword">await</span> ac.sleep(<span class="hljs-number">0.005</span>)
+
+<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">'__main__'</span>:
+    curses.wrapper(main)
+`;
 
 const CURSES =
   '<span class="hljs-comment"># $ pip3 install windows-curses</span>\n' +
@@ -207,108 +212,115 @@ const PROGRESS_BAR =
 const LOGGING_EXAMPLE =
   '<span class="hljs-meta">&gt;&gt;&gt; </span>logger = log.getLogger(<span class="hljs-string">\'my_module\'</span>)\n' +
   '<span class="hljs-meta">&gt;&gt;&gt; </span>handler = log.FileHandler(<span class="hljs-string">\'test.log\'</span>, encoding=<span class="hljs-string">\'utf-8\'</span>)\n' +
-  '<span class="hljs-meta">&gt;&gt;&gt; </span>handler.setFormatter(log.Formatter(<span class="hljs-string">\'%(asctime)s %(levelname)s:%(name)s:%(message)s\'</span>))\n' +
+  '<span class="hljs-meta">&gt;&gt;&gt; </span>format_str = <span class="hljs-string">\'%(asctime)s %(levelname)s:%(name)s:%(message)s\'</span>\n' +
+  '<span class="hljs-meta">&gt;&gt;&gt; </span>handler.setFormatter(log.Formatter(format_str))\n' +
   '<span class="hljs-meta">&gt;&gt;&gt; </span>logger.addHandler(handler)\n' +
   '<span class="hljs-meta">&gt;&gt;&gt; </span>logger.setLevel(<span class="hljs-string">\'DEBUG\'</span>)\n' +
   '<span class="hljs-meta">&gt;&gt;&gt; </span>log.basicConfig()\n' +
-  '<span class="hljs-meta">&gt;&gt;&gt; </span>log.root.handlers[<span class="hljs-number">0</span>].setLevel(<span class="hljs-string">\'WARNING\'</span>)\n' +
-  '<span class="hljs-meta">&gt;&gt;&gt; </span>logger.critical(<span class="hljs-string">\'Running out of disk space.\'</span>)\n' +
-  'CRITICAL:my_module:Running out of disk space.\n' +
+  '<span class="hljs-meta">&gt;&gt;&gt; </span>stream_handler = log.root.handlers[<span class="hljs-number">0</span>]\n' +
+  '<span class="hljs-meta">&gt;&gt;&gt; </span>stream_handler.setLevel(<span class="hljs-string">\'WARNING\'</span>)\n' +
+  '<span class="hljs-meta">&gt;&gt;&gt; </span>logger.critical(<span class="hljs-string">\'Missing config file.\'</span>)\n' +
+  'CRITICAL:my_module:Missing config file.\n' +
   '<span class="hljs-meta">&gt;&gt;&gt; </span>print(open(<span class="hljs-string">\'test.log\'</span>).read())\n' +
-  '2023-02-07 23:21:01,430 CRITICAL:my_module:Running out of disk space.\n';
+  '2023-02-07 23:21:01,430 CRITICAL:my_module:Missing config file.\n';
+
+const NUMPY = `&lt;array&gt; = np.zeros/ones/empty(shape)                <span class="hljs-comment"># Pass a tuple of ints (dimension sizes).</span>
+&lt;array&gt; = np.arange(from, to_exc, ±step)            <span class="hljs-comment"># Also np.linspace(start, stop, length).</span>
+&lt;array&gt; = np.random.randint(from, to_exc, shape)    <span class="hljs-comment"># Also random.uniform(low, high, shape).</span>
+`;
 
 const AUDIO_1 =
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">write_to_wav_file</span><span class="hljs-params">(filename, samples_f, p=<span class="hljs-keyword">None</span>, nchannels=<span class="hljs-number">1</span>, sampwidth=<span class="hljs-number">2</span>, framerate=<span class="hljs-number">44100</span>)</span>:</span>\n' +
+  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">write_to_wav_file</span><span class="hljs-params">(filename, samples_f, p=<span class="hljs-keyword">None</span>, nchannels=<span class="hljs-number">1</span>, sampwidth=<span class="hljs-number">2</span>, fs=<span class="hljs-number">44100</span>)</span>:</span>\n' +
   '    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_bytes</span><span class="hljs-params">(a_float)</span>:</span>\n' +
-  '        a_float = max(<span class="hljs-number">-1</span>, min(<span class="hljs-number">1</span> - <span class="hljs-number">2e-16</span>, a_float))\n' +
-  '        a_float += (p.sampwidth == <span class="hljs-number">1</span>)\n' +
+  '        a_float = max(<span class="hljs-number">-1</span>, min(<span class="hljs-number">1</span> - <span class="hljs-number">2e-16</span>, a_float)) + (p.sampwidth == <span class="hljs-number">1</span>)\n' +
   '        a_float *= pow(<span class="hljs-number">2</span>, (p.sampwidth * <span class="hljs-number">8</span>) - <span class="hljs-number">1</span>)\n' +
   '        <span class="hljs-keyword">return</span> int(a_float).to_bytes(p.sampwidth, <span class="hljs-string">\'little\'</span>, signed=(p.sampwidth != <span class="hljs-number">1</span>))\n' +
   '    <span class="hljs-keyword">if</span> p <span class="hljs-keyword">is</span> <span class="hljs-keyword">None</span>:\n' +
-  '        p = wave._wave_params(nchannels, sampwidth, framerate, <span class="hljs-number">0</span>, <span class="hljs-string">\'NONE\'</span>, <span class="hljs-string">\'not compressed\'</span>)\n' +
+  '        p = wave._wave_params(nchannels, sampwidth, fs, <span class="hljs-number">0</span>, <span class="hljs-string">\'NONE\'</span>, <span class="hljs-string">\'not compressed\'</span>)\n' +
   '    <span class="hljs-keyword">with</span> wave.open(filename, <span class="hljs-string">\'wb\'</span>) <span class="hljs-keyword">as</span> file:\n' +
   '        file.setparams(p)\n' +
   '        file.writeframes(<span class="hljs-string">b\'\'</span>.join(get_bytes(f) <span class="hljs-keyword">for</span> f <span class="hljs-keyword">in</span> samples_f))\n';
 
 const AUDIO_2 =
-  '<span class="hljs-keyword">from</span> math <span class="hljs-keyword">import</span> pi, sin\n' +
-  'samples_f = (sin(i * <span class="hljs-number">2</span> * pi * <span class="hljs-number">440</span> / <span class="hljs-number">44100</span>) <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> range(<span class="hljs-number">100_000</span>))\n' +
-  'write_to_wav_file(<span class="hljs-string">\'test.wav\'</span>, samples_f)\n';
+`<span class="hljs-keyword">from</span> math <span class="hljs-keyword">import</span> sin, pi
+get_sin = <span class="hljs-keyword">lambda</span> i: sin(<span class="hljs-number">440</span> * pi*<span class="hljs-number">2</span> * i/<span class="hljs-number">44100</span>) * <span class="hljs-number">0.2</span>
+write_to_wav_file(<span class="hljs-string">'test.wav'</span>, (get_sin(i) <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> range(<span class="hljs-number">100_000</span>)))
+`;
 
-const MARIO =
-  '<span class="hljs-keyword">import</span> collections, dataclasses, enum, io, itertools <span class="hljs-keyword">as</span> it, pygame <span class="hljs-keyword">as</span> pg, urllib.request\n' +
-  '<span class="hljs-keyword">from</span> random <span class="hljs-keyword">import</span> randint\n' +
-  '\n' +
-  'P = collections.namedtuple(<span class="hljs-string">\'P\'</span>, <span class="hljs-string">\'x y\'</span>)          <span class="hljs-comment"># Position</span>\n' +
-  'D = enum.Enum(<span class="hljs-string">\'D\'</span>, <span class="hljs-string">\'n e s w\'</span>)                   <span class="hljs-comment"># Direction</span>\n' +
-  'W, H, MAX_S = <span class="hljs-number">50</span>, <span class="hljs-number">50</span>, P(<span class="hljs-number">5</span>, <span class="hljs-number">10</span>)                  <span class="hljs-comment"># Width, Height, Max speed</span>\n' +
-  '\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">main</span><span class="hljs-params">()</span>:</span>\n' +
-  '    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_screen</span><span class="hljs-params">()</span>:</span>\n' +
-  '        pg.init()\n' +
-  '        <span class="hljs-keyword">return</span> pg.display.set_mode((W*<span class="hljs-number">16</span>, H*<span class="hljs-number">16</span>))\n' +
-  '    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_images</span><span class="hljs-params">()</span>:</span>\n' +
-  '        url = <span class="hljs-string">\'https://gto76.github.io/python-cheatsheet/web/mario_bros.png\'</span>\n' +
-  '        img = pg.image.load(io.BytesIO(urllib.request.urlopen(url).read()))\n' +
-  '        <span class="hljs-keyword">return</span> [img.subsurface(get_rect(x, <span class="hljs-number">0</span>)) <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> range(img.get_width() // <span class="hljs-number">16</span>)]\n' +
-  '    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_mario</span><span class="hljs-params">()</span>:</span>\n' +
-  '        Mario = dataclasses.make_dataclass(<span class="hljs-string">\'Mario\'</span>, <span class="hljs-string">\'rect spd facing_left frame_cycle\'</span>.split())\n' +
-  '        <span class="hljs-keyword">return</span> Mario(get_rect(<span class="hljs-number">1</span>, <span class="hljs-number">1</span>), P(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>), <span class="hljs-keyword">False</span>, it.cycle(range(<span class="hljs-number">3</span>)))\n' +
-  '    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_tiles</span><span class="hljs-params">()</span>:</span>\n' +
-  '        border = [(x, y) <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> range(W) <span class="hljs-keyword">for</span> y <span class="hljs-keyword">in</span> range(H) <span class="hljs-keyword">if</span> x <span class="hljs-keyword">in</span> [<span class="hljs-number">0</span>, W-<span class="hljs-number">1</span>] <span class="hljs-keyword">or</span> y <span class="hljs-keyword">in</span> [<span class="hljs-number">0</span>, H-<span class="hljs-number">1</span>]]\n' +
-  '        platforms = [(randint(<span class="hljs-number">1</span>, W-<span class="hljs-number">2</span>), randint(<span class="hljs-number">2</span>, H-<span class="hljs-number">2</span>)) <span class="hljs-keyword">for</span> _ <span class="hljs-keyword">in</span> range(W*H // <span class="hljs-number">10</span>)]\n' +
-  '        <span class="hljs-keyword">return</span> [get_rect(x, y) <span class="hljs-keyword">for</span> x, y <span class="hljs-keyword">in</span> border + platforms]\n' +
-  '    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_rect</span><span class="hljs-params">(x, y)</span>:</span>\n' +
-  '        <span class="hljs-keyword">return</span> pg.Rect(x*<span class="hljs-number">16</span>, y*<span class="hljs-number">16</span>, <span class="hljs-number">16</span>, <span class="hljs-number">16</span>)\n' +
-  '    run(get_screen(), get_images(), get_mario(), get_tiles())\n' +
-  '\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">run</span><span class="hljs-params">(screen, images, mario, tiles)</span>:</span>\n' +
-  '    clock = pg.time.Clock()\n' +
-  '    pressed = set()\n' +
-  '    <span class="hljs-keyword">while</span> <span class="hljs-keyword">not</span> pg.event.get(pg.QUIT):\n' +
-  '        clock.tick(<span class="hljs-number">28</span>)\n' +
-  '        pressed |= {e.key <span class="hljs-keyword">for</span> e <span class="hljs-keyword">in</span> pg.event.get(pg.KEYDOWN)}\n' +
-  '        pressed -= {e.key <span class="hljs-keyword">for</span> e <span class="hljs-keyword">in</span> pg.event.get(pg.KEYUP)}\n' +
-  '        update_speed(mario, tiles, pressed)\n' +
-  '        update_position(mario, tiles)\n' +
-  '        draw(screen, images, mario, tiles)\n' +
-  '\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">update_speed</span><span class="hljs-params">(mario, tiles, pressed)</span>:</span>\n' +
-  '    x, y = mario.spd\n' +
-  '    x += <span class="hljs-number">2</span> * ((pg.K_RIGHT <span class="hljs-keyword">in</span> pressed) - (pg.K_LEFT <span class="hljs-keyword">in</span> pressed))\n' +
-  '    x += (x &lt; <span class="hljs-number">0</span>) - (x &gt; <span class="hljs-number">0</span>)\n' +
-  '    y += <span class="hljs-number">1</span> <span class="hljs-keyword">if</span> D.s <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> get_boundaries(mario.rect, tiles) <span class="hljs-keyword">else</span> (pg.K_UP <span class="hljs-keyword">in</span> pressed) * <span class="hljs-number">-10</span>\n' +
-  '    mario.spd = P(x=max(-MAX_S.x, min(MAX_S.x, x)), y=max(-MAX_S.y, min(MAX_S.y, y)))\n' +
-  '\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">update_position</span><span class="hljs-params">(mario, tiles)</span>:</span>\n' +
-  '    x, y = mario.rect.topleft\n' +
-  '    n_steps = max(abs(s) <span class="hljs-keyword">for</span> s <span class="hljs-keyword">in</span> mario.spd)\n' +
-  '    <span class="hljs-keyword">for</span> _ <span class="hljs-keyword">in</span> range(n_steps):\n' +
-  '        mario.spd = stop_on_collision(mario.spd, get_boundaries(mario.rect, tiles))\n' +
-  '        x, y = x + (mario.spd.x / n_steps), y + (mario.spd.y / n_steps)\n' +
-  '        mario.rect.topleft = x, y\n' +
-  '\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_boundaries</span><span class="hljs-params">(rect, tiles)</span>:</span>\n' +
-  '    deltas = {D.n: P(<span class="hljs-number">0</span>, <span class="hljs-number">-1</span>), D.e: P(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>), D.s: P(<span class="hljs-number">0</span>, <span class="hljs-number">1</span>), D.w: P(<span class="hljs-number">-1</span>, <span class="hljs-number">0</span>)}\n' +
-  '    <span class="hljs-keyword">return</span> {d <span class="hljs-keyword">for</span> d, delta <span class="hljs-keyword">in</span> deltas.items() <span class="hljs-keyword">if</span> rect.move(delta).collidelist(tiles) != <span class="hljs-number">-1</span>}\n' +
-  '\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">stop_on_collision</span><span class="hljs-params">(spd, bounds)</span>:</span>\n' +
-  '    <span class="hljs-keyword">return</span> P(x=<span class="hljs-number">0</span> <span class="hljs-keyword">if</span> (D.w <span class="hljs-keyword">in</span> bounds <span class="hljs-keyword">and</span> spd.x &lt; <span class="hljs-number">0</span>) <span class="hljs-keyword">or</span> (D.e <span class="hljs-keyword">in</span> bounds <span class="hljs-keyword">and</span> spd.x &gt; <span class="hljs-number">0</span>) <span class="hljs-keyword">else</span> spd.x,\n' +
-  '             y=<span class="hljs-number">0</span> <span class="hljs-keyword">if</span> (D.n <span class="hljs-keyword">in</span> bounds <span class="hljs-keyword">and</span> spd.y &lt; <span class="hljs-number">0</span>) <span class="hljs-keyword">or</span> (D.s <span class="hljs-keyword">in</span> bounds <span class="hljs-keyword">and</span> spd.y &gt; <span class="hljs-number">0</span>) <span class="hljs-keyword">else</span> spd.y)\n' +
-  '\n' +
-  '<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">draw</span><span class="hljs-params">(screen, images, mario, tiles)</span>:</span>\n' +
-  '    screen.fill((<span class="hljs-number">85</span>, <span class="hljs-number">168</span>, <span class="hljs-number">255</span>))\n' +
-  '    mario.facing_left = mario.spd.x &lt; <span class="hljs-number">0</span> <span class="hljs-keyword">if</span> mario.spd.x <span class="hljs-keyword">else</span> mario.facing_left\n' +
-  '    is_airborne = D.s <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> get_boundaries(mario.rect, tiles)\n' +
-  '    image_index = <span class="hljs-number">4</span> <span class="hljs-keyword">if</span> is_airborne <span class="hljs-keyword">else</span> next(mario.frame_cycle) <span class="hljs-keyword">if</span> mario.spd.x <span class="hljs-keyword">else</span> <span class="hljs-number">6</span>\n' +
-  '    screen.blit(images[image_index + (mario.facing_left * <span class="hljs-number">9</span>)], mario.rect)\n' +
-  '    <span class="hljs-keyword">for</span> t <span class="hljs-keyword">in</span> tiles:\n' +
-  '        is_border = t.x <span class="hljs-keyword">in</span> [<span class="hljs-number">0</span>, (W-<span class="hljs-number">1</span>)*<span class="hljs-number">16</span>] <span class="hljs-keyword">or</span> t.y <span class="hljs-keyword">in</span> [<span class="hljs-number">0</span>, (H-<span class="hljs-number">1</span>)*<span class="hljs-number">16</span>]\n' +
-  '        screen.blit(images[<span class="hljs-number">18</span> <span class="hljs-keyword">if</span> is_border <span class="hljs-keyword">else</span> <span class="hljs-number">19</span>], t)\n' +
-  '    pg.display.flip()\n' +
-  '\n' +
-  '<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">\'__main__\'</span>:\n' +
-  '    main()\n';
+const MARIO = `<span class="hljs-keyword">import</span> pygame <span class="hljs-keyword">as</span> pg, dataclasses <span class="hljs-keyword">as</span> dc, enum, io, itertools, random <span class="hljs-keyword">as</span> r, urllib.request
+
+W, H, D = <span class="hljs-number">50</span>, <span class="hljs-number">50</span>, enum.Enum(<span class="hljs-string">'D'</span>, <span class="hljs-string">'n e s w'</span>)  <span class="hljs-comment"># Width, Height, Direction.</span>
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">main</span><span class="hljs-params">()</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_window</span><span class="hljs-params">()</span>:</span>
+        pg.init()
+        <span class="hljs-keyword">return</span> pg.display.set_mode((W*<span class="hljs-number">16</span>, H*<span class="hljs-number">16</span>))
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_images</span><span class="hljs-params">()</span>:</span>
+        url = <span class="hljs-string">'https://gto76.github.io/python-cheatsheet/web/mario_bros.png'</span>
+        img = pg.image.load(io.BytesIO(urllib.request.urlopen(url).read()))
+        <span class="hljs-keyword">return</span> [img.subsurface(get_rect(x, <span class="hljs-number">0</span>)) <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> range(<span class="hljs-number">20</span>)]
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_mario</span><span class="hljs-params">()</span>:</span>
+        Mario = dc.make_dataclass(<span class="hljs-string">'Mario'</span>, [<span class="hljs-string">'rect'</span>, <span class="hljs-string">'vx'</span>, <span class="hljs-string">'vy'</span>, <span class="hljs-string">'dir'</span>, <span class="hljs-string">'img_i'</span>])
+        <span class="hljs-keyword">return</span> Mario(get_rect(<span class="hljs-number">1</span>, <span class="hljs-number">1</span>), <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, D.e, itertools.cycle(range(<span class="hljs-number">3</span>)))
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_tiles</span><span class="hljs-params">()</span>:</span>
+        is_border = <span class="hljs-keyword">lambda</span> x, y: x <span class="hljs-keyword">in</span> [<span class="hljs-number">0</span>, W-<span class="hljs-number">1</span>] <span class="hljs-keyword">or</span> y <span class="hljs-keyword">in</span> [<span class="hljs-number">0</span>, H-<span class="hljs-number">1</span>]
+        borders = [(x, y) <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> range(W) <span class="hljs-keyword">for</span> y <span class="hljs-keyword">in</span> range(H) <span class="hljs-keyword">if</span> is_border(x, y)]
+        platforms = [(r.randint(<span class="hljs-number">1</span>, W-<span class="hljs-number">2</span>), r.randint(<span class="hljs-number">2</span>, H-<span class="hljs-number">2</span>)) <span class="hljs-keyword">for</span> _ <span class="hljs-keyword">in</span> range(<span class="hljs-number">200</span>)]
+        <span class="hljs-keyword">return</span> [get_rect(x, y) <span class="hljs-keyword">for</span> x, y <span class="hljs-keyword">in</span> borders + platforms]
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_rect</span><span class="hljs-params">(x, y)</span>:</span>
+        <span class="hljs-keyword">return</span> pg.Rect(x*<span class="hljs-number">16</span>, y*<span class="hljs-number">16</span>, <span class="hljs-number">16</span>, <span class="hljs-number">16</span>)
+    run(get_window(), get_images(), get_mario(), get_tiles())
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">run</span><span class="hljs-params">(window, images, mario, tiles)</span>:</span>
+    clock = pg.time.Clock()
+    pressed = set()
+    <span class="hljs-keyword">while</span> <span class="hljs-keyword">not</span> pg.event.get(pg.QUIT):
+        clock.tick(<span class="hljs-number">28</span>)
+        pressed |= {e.key <span class="hljs-keyword">for</span> e <span class="hljs-keyword">in</span> pg.event.get(pg.KEYDOWN)}
+        pressed -= {e.key <span class="hljs-keyword">for</span> e <span class="hljs-keyword">in</span> pg.event.get(pg.KEYUP)}
+        update_velocity(mario, tiles, pressed)
+        update_position(mario, tiles)
+        draw(window, images, mario, tiles)
+    pg.quit()
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">update_velocity</span><span class="hljs-params">(mario, tiles, pressed)</span>:</span>
+    mario.vx += <span class="hljs-number">2</span> * ((pg.K_RIGHT <span class="hljs-keyword">in</span> pressed) - (pg.K_LEFT <span class="hljs-keyword">in</span> pressed))
+    mario.vx += (mario.vx &lt; <span class="hljs-number">0</span>) - (mario.vx &gt; <span class="hljs-number">0</span>)
+    mario.vx = max(<span class="hljs-number">-4</span>, min(<span class="hljs-number">4</span>, mario.vx))
+    mario.vy += <span class="hljs-number">1</span> <span class="hljs-keyword">if</span> is_airborne(mario, tiles) <span class="hljs-keyword">else</span> (pg.K_UP <span class="hljs-keyword">in</span> pressed) * <span class="hljs-number">-10</span>
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">update_position</span><span class="hljs-params">(mario, tiles)</span>:</span>
+    x, y = mario.rect.topleft
+    steps = max(abs(mario.vx), abs(mario.vy))
+    <span class="hljs-keyword">for</span> _ <span class="hljs-keyword">in</span> range(steps):
+        bounds = get_boundaries(mario.rect, tiles)
+        mario.vx, mario.vy = stop_on_collision(mario.vx, mario.vy, bounds)
+        mario.rect.topleft = x, y = x + (mario.vx/steps), y + (mario.vy/steps)
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">is_airborne</span><span class="hljs-params">(mario, tiles)</span>:</span>
+    <span class="hljs-keyword">return</span> D.s <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> get_boundaries(mario.rect, tiles)
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_boundaries</span><span class="hljs-params">(rect, tiles)</span>:</span>
+    deltas = {D.n: (<span class="hljs-number">0</span>, <span class="hljs-number">-1</span>), D.e: (<span class="hljs-number">1</span>, <span class="hljs-number">0</span>), D.s: (<span class="hljs-number">0</span>, <span class="hljs-number">1</span>), D.w: (<span class="hljs-number">-1</span>, <span class="hljs-number">0</span>)}
+    <span class="hljs-keyword">return</span> {d <span class="hljs-keyword">for</span> d <span class="hljs-keyword">in</span> D <span class="hljs-keyword">if</span> rect.move(deltas[d]).collidelist(tiles) != <span class="hljs-number">-1</span>}
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">stop_on_collision</span><span class="hljs-params">(vx, vy, bounds)</span>:</span>
+    <span class="hljs-keyword">return</span> (<span class="hljs-number">0</span> <span class="hljs-keyword">if</span> (D.w <span class="hljs-keyword">in</span> bounds <span class="hljs-keyword">and</span> vx &lt; <span class="hljs-number">0</span>) <span class="hljs-keyword">or</span> (D.e <span class="hljs-keyword">in</span> bounds <span class="hljs-keyword">and</span> vx &gt; <span class="hljs-number">0</span>) <span class="hljs-keyword">else</span> vx,
+            <span class="hljs-number">0</span> <span class="hljs-keyword">if</span> (D.n <span class="hljs-keyword">in</span> bounds <span class="hljs-keyword">and</span> vy &lt; <span class="hljs-number">0</span>) <span class="hljs-keyword">or</span> (D.s <span class="hljs-keyword">in</span> bounds <span class="hljs-keyword">and</span> vy &gt; <span class="hljs-number">0</span>) <span class="hljs-keyword">else</span> vy)
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">draw</span><span class="hljs-params">(window, images, mario, tiles)</span>:</span>
+    window.fill((<span class="hljs-number">85</span>, <span class="hljs-number">168</span>, <span class="hljs-number">255</span>))
+    mario.dir = mario.dir <span class="hljs-keyword">if</span> mario.vx == <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> D.w <span class="hljs-keyword">if</span> mario.vx &lt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> D.e
+    img_i = <span class="hljs-number">4</span> <span class="hljs-keyword">if</span> is_airborne(mario, tiles) <span class="hljs-keyword">else</span> next(mario.img_i) <span class="hljs-keyword">if</span> mario.vx <span class="hljs-keyword">else</span> <span class="hljs-number">6</span>
+    window.blit(images[img_i + ((mario.dir == D.w) * <span class="hljs-number">9</span>)], mario.rect)
+    <span class="hljs-keyword">for</span> tile <span class="hljs-keyword">in</span> tiles:
+        is_border = tile.x <span class="hljs-keyword">in</span> [<span class="hljs-number">0</span>, (W-<span class="hljs-number">1</span>)*<span class="hljs-number">16</span>] <span class="hljs-keyword">or</span> tile.y <span class="hljs-keyword">in</span> [<span class="hljs-number">0</span>, (H-<span class="hljs-number">1</span>)*<span class="hljs-number">16</span>]
+        window.blit(images[<span class="hljs-number">18</span> <span class="hljs-keyword">if</span> is_border <span class="hljs-keyword">else</span> <span class="hljs-number">19</span>], tile)
+    pg.display.flip()
+
+<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">'__main__'</span>:
+    main()
+`;
 
 const GROUPBY =
   '<span class="hljs-meta">&gt;&gt;&gt; </span>df = pd.DataFrame([[<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>], [<span class="hljs-number">4</span>, <span class="hljs-number">5</span>, <span class="hljs-number">6</span>], [<span class="hljs-number">7</span>, <span class="hljs-number">8</span>, <span class="hljs-number">6</span>]], list(<span class="hljs-string">\'abc\'</span>), list(<span class="hljs-string">\'xyz\'</span>))\n' +
@@ -360,20 +372,21 @@ const DIAGRAM_1_B =
   '┗━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┛\n';
 
 const DIAGRAM_2_A =
-  '+--------------------+-----------+-----------+----------+----------+----------+\n' +
-  '|                    |   Number  |  Complex  |   Real   | Rational | Integral |\n' +
-  '+--------------------+-----------+-----------+----------+----------+----------+\n';
+`+--------------------+---------+---------+--------+----------+----------+
+|                    |  Number | Complex |  Real  | Rational | Integral |
++--------------------+---------+---------+--------+----------+----------+`;
 
 const DIAGRAM_2_B =
-  '┏━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━┯━━━━━━━━━━━┯━━━━━━━━━━┯━━━━━━━━━━┯━━━━━━━━━━┓\n' +
-  '┃                    │   Number  │  Complex  │   Real   │ Rational │ Integral ┃\n' +
-  '┠────────────────────┼───────────┼───────────┼──────────┼──────────┼──────────┨\n' +
-  '┃ int                │     ✓     │     ✓     │    ✓     │    ✓     │    ✓     ┃\n' +
-  '┃ fractions.Fraction │     ✓     │     ✓     │    ✓     │    ✓     │          ┃\n' +
-  '┃ float              │     ✓     │     ✓     │    ✓     │          │          ┃\n' +
-  '┃ complex            │     ✓     │     ✓     │          │          │          ┃\n' +
-  '┃ decimal.Decimal    │     ✓     │           │          │          │          ┃\n' +
-  '┗━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━┷━━━━━━━━━━━┷━━━━━━━━━━┷━━━━━━━━━━┷━━━━━━━━━━┛\n';
+`┏━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━┯━━━━━━━━━━┯━━━━━━━━━━┓
+┃                    │  Number │ Complex │  Real   │ Rational │ Integral ┃
+┠────────────────────┼─────────┼─────────┼─────────┼──────────┼──────────┨
+┃ int                │    ✓    │    ✓    │    ✓    │    ✓     │    ✓     ┃
+┃ fractions.Fraction │    ✓    │    ✓    │    ✓    │    ✓     │          ┃
+┃ float              │    ✓    │    ✓    │    ✓    │          │          ┃
+┃ complex            │    ✓    │    ✓    │         │          │          ┃
+┃ decimal.Decimal    │    ✓    │         │         │          │          ┃
+┗━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━┷━━━━━━━━━━┷━━━━━━━━━━┛
+`;
 
 const DIAGRAM_3_A =
   '+---------------+----------+----------+----------+----------+----------+\n';
@@ -390,112 +403,116 @@ const DIAGRAM_3_B =
   '┗━━━━━━━━━━━━━━━┷━━━━━━━━━━┷━━━━━━━━━━┷━━━━━━━━━━┷━━━━━━━━━━┷━━━━━━━━━━┛\n';
 
 const DIAGRAM_4_A =
-  "+--------------+----------------+----------------+----------------+----------------+\n" +
-  "|              |    {<float>}   |   {<float>:f}  |   {<float>:e}  |   {<float>:%}  |\n" +
-  "+--------------+----------------+----------------+----------------+----------------+\n";
+`+---------------+---------------+---------------+---------------+---------------+
+|               |  {<number>}   |   {<num>:f}   |   {<num>:e}   |   {<num>:%}   |
++---------------+---------------+---------------+---------------+---------------+
+`;
 
 const DIAGRAM_4_B =
-  "┏━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┓\n" +
-  "┃              │    {&lt;float&gt;}   │   {&lt;float&gt;:f}  │   {&lt;float&gt;:e}  │   {&lt;float&gt;:%}  ┃\n" +
-  "┠──────────────┼────────────────┼────────────────┼────────────────┼────────────────┨\n" +
-  "┃  0.000056789 │   '5.6789e-05' │    '0.000057'  │ '5.678900e-05' │    '0.005679%' ┃\n" +
-  "┃  0.00056789  │   '0.00056789' │    '0.000568'  │ '5.678900e-04' │    '0.056789%' ┃\n" +
-  "┃  0.0056789   │   '0.0056789'  │    '0.005679'  │ '5.678900e-03' │    '0.567890%' ┃\n" +
-  "┃  0.056789    │   '0.056789'   │    '0.056789'  │ '5.678900e-02' │    '5.678900%' ┃\n" +
-  "┃  0.56789     │   '0.56789'    │    '0.567890'  │ '5.678900e-01' │   '56.789000%' ┃\n" +
-  "┃  5.6789      │   '5.6789'     │    '5.678900'  │ '5.678900e+00' │  '567.890000%' ┃\n" +
-  "┃ 56.789       │  '56.789'      │   '56.789000'  │ '5.678900e+01' │ '5678.900000%' ┃\n" +
-  "┗━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┛\n" +
-  "\n" +
-  "┏━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┓\n" +
-  "┃              │  {&lt;float&gt;:.2}  │  {&lt;float&gt;:.2f} │  {&lt;float&gt;:.2e} │  {&lt;float&gt;:.2%} ┃\n" +
-  "┠──────────────┼────────────────┼────────────────┼────────────────┼────────────────┨\n" +
-  "┃  0.000056789 │    '5.7e-05'   │      '0.00'    │   '5.68e-05'   │      '0.01%'   ┃\n" +
-  "┃  0.00056789  │    '0.00057'   │      '0.00'    │   '5.68e-04'   │      '0.06%'   ┃\n" +
-  "┃  0.0056789   │    '0.0057'    │      '0.01'    │   '5.68e-03'   │      '0.57%'   ┃\n" +
-  "┃  0.056789    │    '0.057'     │      '0.06'    │   '5.68e-02'   │      '5.68%'   ┃\n" +
-  "┃  0.56789     │    '0.57'      │      '0.57'    │   '5.68e-01'   │     '56.79%'   ┃\n" +
-  "┃  5.6789      │    '5.7'       │      '5.68'    │   '5.68e+00'   │    '567.89%'   ┃\n" +
-  "┃ 56.789       │    '5.7e+01'   │     '56.79'    │   '5.68e+01'   │   '5678.90%'   ┃\n" +
-  "┗━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┛\n";
+`┏━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━┓
+┃               │  {&lt;number&gt;}   │   {&lt;num&gt;:f}   │   {&lt;num&gt;:e}   │   {&lt;num&gt;:%}   ┃
+┠───────────────┼───────────────┼───────────────┼───────────────┼───────────────┨
+┃   0.000056789 │   5.6789e-05  │    0.000057   │  5.678900e-05 │    0.005679%  ┃
+┃   0.00056789  │   0.00056789  │    0.000568   │  5.678900e-04 │    0.056789%  ┃
+┃   0.0056789   │   0.0056789   │    0.005679   │  5.678900e-03 │    0.567890%  ┃
+┃   0.056789    │   0.056789    │    0.056789   │  5.678900e-02 │    5.678900%  ┃
+┃   0.56789     │   0.56789     │    0.567890   │  5.678900e-01 │   56.789000%  ┃
+┃   5.6789      │   5.6789      │    5.678900   │  5.678900e+00 │  567.890000%  ┃
+┃  56.789       │  56.789       │   56.789000   │  5.678900e+01 │ 5678.900000%  ┃
+┗━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━┛
+
+┏━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━┓
+┃               │  {&lt;float&gt;:.2} │  {&lt;num&gt;:.2f}  │  {&lt;num&gt;:.2e}  │  {&lt;num&gt;:.2%}  ┃
+┠───────────────┼───────────────┼───────────────┼───────────────┼───────────────┨
+┃   0.000056789 │    5.7e-05    │      0.00     │    5.68e-05   │      0.01%    ┃
+┃   0.00056789  │    0.00057    │      0.00     │    5.68e-04   │      0.06%    ┃
+┃   0.0056789   │    0.0057     │      0.01     │    5.68e-03   │      0.57%    ┃
+┃   0.056789    │    0.057      │      0.06     │    5.68e-02   │      5.68%    ┃
+┃   0.56789     │    0.57       │      0.57     │    5.68e-01   │     56.79%    ┃
+┃   5.6789      │    5.7        │      5.68     │    5.68e+00   │    567.89%    ┃
+┃  56.789       │    5.7e+01    │     56.79     │    5.68e+01   │   5678.90%    ┃
+┗━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━┛
+`;
 
 const DIAGRAM_5_A =
-  "+--------------+----------------+----------------+----------------+----------------+\n" +
-  "|              |  {<float>:.2}  |  {<float>:.2f} |  {<float>:.2e} |  {<float>:.2%} |\n" +
-  "+--------------+----------------+----------------+----------------+----------------+\n";
+`+---------------+---------------+---------------+---------------+---------------+
+|               |  {<float>:.2} |  {<num>:.2f}  |  {<num>:.2e}  |  {<num>:.2%}  |
++---------------+---------------+---------------+---------------+---------------+
+`;
 
 const DIAGRAM_55_A =
-  "+---------------------------+--------------+--------------+----------------+\n";
+  "+-------------------------+--------------+--------------+------------+\n";
 
 const DIAGRAM_55_B =
-  '┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━┓\n' +
-  '┃                           │  func(<span class="hljs-number">1</span>, <span class="hljs-number">2</span>)  │ func(<span class="hljs-number">1</span>, y=<span class="hljs-number">2</span>) │ func(x=<span class="hljs-number">1</span>, y=<span class="hljs-number">2</span>) ┃\n' +
-  '┠───────────────────────────┼──────────────┼──────────────┼────────────────┨\n' +
-  '┃ <span class="hljs-title">func</span>(x, *args, **kwargs): │      ✓       │      ✓       │       ✓        ┃\n' +
-  '┃ <span class="hljs-title">func</span>(*args, y, **kwargs): │              │      ✓       │       ✓        ┃\n' +
-  '┃ <span class="hljs-title">func</span>(*, x, **kwargs):     │              │              │       ✓        ┃\n' +
-  '┗━━━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━┛\n';
+  '┏━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━┯━━━━━━━━━━━━━━┯━━━━━━━━━━━━┓\n' +
+  '┃                         │ fn(x=<span class="hljs-number">1</span>, y=<span class="hljs-number">2</span>) │  fn(<span class="hljs-number">1</span>, y=<span class="hljs-number">2</span>)  │  fn(<span class="hljs-number">1</span>, <span class="hljs-number">2</span>)  ┃\n' +
+  '┠─────────────────────────┼──────────────┼──────────────┼────────────┨\n' +
+  '┃ <span class="hljs-title">fn</span>(x, *args, **kwargs): │      ✓       │      ✓       │     ✓      ┃\n' +
+  '┃ <span class="hljs-title">fn</span>(*args, y, **kwargs): │      ✓       │      ✓       │            ┃\n' +
+  '┃ <span class="hljs-title">fn</span>(*, x, **kwargs):     │      ✓       │              │            ┃\n' +
+  '┗━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━┷━━━━━━━━━━━━━━┷━━━━━━━━━━━━┛\n';
+
 
 const DIAGRAM_6_A =
-  '+------------+------------+------------+------------+--------------+\n' +
-  '|            |  Iterable  | Collection |  Sequence  | abc.Sequence |\n' +
-  '+------------+------------+------------+------------+--------------+\n';
+  '+--------------+------------+------------+------------+--------------+\n' +
+  '|              |  Iterable  | Collection |  Sequence  | abc.Sequence |\n' +
+  '+--------------+------------+------------+------------+--------------+\n';
 
-const DIAGRAM_6_B =
-  '┏━━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━━━┓\n' +
-  '┃            │  Iterable  │ Collection │  Sequence  │ abc.Sequence ┃\n' +
-  '┠────────────┼────────────┼────────────┼────────────┼──────────────┨\n' +
-  '┃ iter()     │     !      │     !      │     ✓      │      ✓       ┃\n' +
-  '┃ contains() │     ✓      │     ✓      │     ✓      │      ✓       ┃\n' +
-  '┃ len()      │            │     !      │     !      │      !       ┃\n' +
-  '┃ getitem()  │            │            │     !      │      !       ┃\n' +
-  '┃ reversed() │            │            │     ✓      │      ✓       ┃\n' +
-  '┃ index()    │            │            │            │      ✓       ┃\n' +
-  '┃ count()    │            │            │            │      ✓       ┃\n' +
-  '┗━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━━━┛\n';
+const DIAGRAM_6_B = `┏━━━━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━━━┓
+┃              │  Iterable  │ Collection │  Sequence  │ abc.Sequence ┃
+┠──────────────┼────────────┼────────────┼────────────┼──────────────┨
+┃ __iter__     │     !      │     !      │     ✓      │      ✓       ┃
+┃ __contains__ │     ✓      │     ✓      │     ✓      │      ✓       ┃
+┃ __len__      │            │     !      │     !      │      !       ┃
+┃ __getitem__  │            │            │     !      │      !       ┃
+┃ __reversed__ │            │            │     ✓      │      ✓       ┃
+┃ index        │            │            │            │      ✓       ┃
+┃ count        │            │            │            │      ✓       ┃
+┗━━━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━━━┛
+`;
 
 const DIAGRAM_7_A =
   'BaseException\n' +
-  ' +-- SystemExit';
+  ' +- SystemExit';
 
 const DIAGRAM_7_B =
   "BaseException\n" +
-  " ├── SystemExit                   <span class='hljs-comment'># Raised by the sys.exit() function (see #Exit for details).</span>\n" +
-  " ├── KeyboardInterrupt            <span class='hljs-comment'># Raised when the user hits the interrupt key (control-c).</span>\n" +
-  " └── Exception                    <span class='hljs-comment'># User-defined exceptions should be derived from this class.</span>\n" +
-  "      ├── ArithmeticError         <span class='hljs-comment'># Base class for arithmetic errors such as ZeroDivisionError.</span>\n" +
-  "      ├── AssertionError          <span class='hljs-comment'># Raised by `assert &lt;exp&gt;` if expression returns false value.</span>\n" +
-  "      ├── AttributeError          <span class='hljs-comment'># Raised when object doesn't have requested attribute/method.</span>\n" +
-  "      ├── EOFError                <span class='hljs-comment'># Is raised by input() when it hits an end-of-file condition.</span>\n" +
-  "      ├── LookupError             <span class='hljs-comment'># Base class for errors when a collection can't find an item.</span>\n" +
-  "      │    ├── IndexError         <span class='hljs-comment'># Raised when index of a sequence (list/str) is out of range.</span>\n" +
-  "      │    └── KeyError           <span class='hljs-comment'># Raised when a dictionary key or a set element is missing.</span>\n" +
-  "      ├── MemoryError             <span class='hljs-comment'># Out of memory. May be too late to start deleting variables.</span>\n" +
-  "      ├── NameError               <span class='hljs-comment'># Raised when nonexistent name (variable/func/class) is used.</span>\n" +
-  "      │    └── UnboundLocalError  <span class='hljs-comment'># Raised when local name is used before it's being defined.</span>\n" +
-  "      ├── OSError                 <span class='hljs-comment'># Errors such as FileExistsError, TimeoutError (see #Open).</span>\n" +
-  "      │    └── ConnectionError    <span class='hljs-comment'># Errors such as BrokenPipeError and ConnectionAbortedError.</span>\n" +
-  "      ├── RuntimeError            <span class='hljs-comment'># Is raised by errors that don't fit into other categories.</span>\n" +
-  "      │    ├── NotImplementedEr…  <span class='hljs-comment'># Can be raised by abstract methods or by unfinished code.</span>\n" +
-  "      │    └── RecursionError     <span class='hljs-comment'># Raised if max recursion depth is exceeded (3k by default).</span>\n" +
-  "      ├── StopIteration           <span class='hljs-comment'># Raised when exhausted (empty) iterator is passed to next().</span>\n" +
-  "      ├── TypeError               <span class='hljs-comment'># When an argument of the wrong type is passed to function.</span>\n" +
-  "      └── ValueError              <span class='hljs-comment'># When argument has the right type but inappropriate value.</span>\n";
+  " ├─ SystemExit                 <span class='hljs-comment'># Raised when `sys.exit()` is called. See #Exit for details.</span>\n" +
+  " ├─ KeyboardInterrupt          <span class='hljs-comment'># Raised when the user hits the interrupt key, i.e. `ctrl-c`.</span>\n" +
+  " └─ Exception                  <span class='hljs-comment'># User-defined exceptions should be derived from this class.</span>\n" +
+  "     ├─ ArithmeticError        <span class='hljs-comment'># Base class for arithmetic errors such as ZeroDivisionError.</span>\n" +
+  "     ├─ AssertionError         <span class='hljs-comment'># Raised by `assert &lt;exp&gt;` if expression returns false value.</span>\n" +
+  "     ├─ AttributeError         <span class='hljs-comment'># Raised when object doesn't have requested attribute/method.</span>\n" +
+  "     ├─ EOFError               <span class='hljs-comment'># Raised by `input()` when it hits an end-of-file condition.</span>\n" +
+  "     ├─ LookupError            <span class='hljs-comment'># Base class for errors when a collection can't find an item.</span>\n" +
+  "     │   ├─ IndexError         <span class='hljs-comment'># Raised when index of a sequence (list/str) is out of range.</span>\n" +
+  "     │   └─ KeyError           <span class='hljs-comment'># Raised when a dictionary's key or a set element is missing.</span>\n" +
+  "     ├─ MemoryError            <span class='hljs-comment'># Out of memory. May be too late to start deleting variables.</span>\n" +
+  "     ├─ NameError              <span class='hljs-comment'># Raised when nonexistent name (variable/func/class) is used.</span>\n" +
+  "     │   └─ UnboundLocalError  <span class='hljs-comment'># Raised when a local name is used before it's being defined.</span>\n" +
+  "     ├─ OSError                <span class='hljs-comment'># Errors such as FileExistsError and TimeoutError. See #Open.</span>\n" +
+  "     │   └─ ConnectionError    <span class='hljs-comment'># Errors such as BrokenPipeError and ConnectionAbortedError.</span>\n" +
+  "     ├─ RuntimeError           <span class='hljs-comment'># Is raised by errors that do not fit into other categories.</span>\n" +
+  "     │   ├─ NotImplementedEr…  <span class='hljs-comment'># Can be raised by abstract methods or by an unfinished code.</span>\n" +
+  "     │   └─ RecursionError     <span class='hljs-comment'># Raised if max recursion depth is exceeded (3k by default).</span>\n" +
+  "     ├─ StopIteration          <span class='hljs-comment'># Raised when exhausted (empty) iterator is passed to next().</span>\n" +
+  "     ├─ TypeError              <span class='hljs-comment'># Raised when argument of wrong type is passed to a function.</span>\n" +
+  "     └─ ValueError             <span class='hljs-comment'># Raised when it has the right type but inappropriate value.</span>\n";
 
 const DIAGRAM_8_A =
   '+-----------+------------+------------+------------+\n' +
-  '|           |    List    |    Set     |    Dict    |\n' +
+  '|           |   <list>   |   <set>    |   <dict>   |\n' +
   '+-----------+------------+------------+------------+\n';
 
-const DIAGRAM_8_B =
-  '┏━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━┓\n' +
-  '┃           │    List    │    Set     │    Dict    ┃\n' +
-  '┠───────────┼────────────┼────────────┼────────────┨\n' +
-  '┃ getitem() │ IndexError │            │  KeyError  ┃\n' +
-  '┃ pop()     │ IndexError │  KeyError  │  KeyError  ┃\n' +
-  '┃ remove()  │ ValueError │  KeyError  │            ┃\n' +
-  '┃ index()   │ ValueError │            │            ┃\n' +
-  '┗━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┛\n';
+const DIAGRAM_8_B = `┏━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━┓
+┃           │   &lt;list&gt;   │   &lt;set&gt;    │   &lt;dict&gt;   ┃
+┠───────────┼────────────┼────────────┼────────────┨
+┃ [i/key]   │ IndexError │            │  KeyError  ┃
+┃ .pop()    │ IndexError │  KeyError  │  KeyError  ┃
+┃ .remove() │ ValueError │  KeyError  │            ┃
+┃ .index()  │ ValueError │            │            ┃
+┗━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━┛
+`;
 
 const DIAGRAM_9_A =
   '+------------------+--------------+--------------+--------------+\n' +
@@ -565,19 +582,20 @@ const DIAGRAM_11_B =
   '┗━━━━━━━━━━━━━┷━━━━━━━━━━━━━┛\n';
 
 const DIAGRAM_115_A =
-  '+--------------+------------+-------------------------------+-------+------+\n' +
-  '| pip3 install |   Target   |          How to run           | Lines | Live |\n' +
-  '+--------------+------------+-------------------------------+-------+------+\n';
+`+--------------+-----------+-------------------------------+-------+------+
+| pip3 install |  Profiles |          How to run           | Lines | Live |
++--------------+-----------+-------------------------------+-------+------+`;
 
 const DIAGRAM_115_B =
-  '┏━━━━━━━━━━━━━━┯━━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━┯━━━━━━┓\n' +
-  '┃ pip3 install │   Target   │          How to run           │ Lines │ Live ┃\n' +
-  '┠──────────────┼────────────┼───────────────────────────────┼───────┼──────┨\n' +
-  '┃ pyinstrument │    CPU     │ pyinstrument test.py          │   ×   │  ×   ┃\n' +
-  '┃ py-spy       │    CPU     │ py-spy top -- python3 test.py │   ×   │  ✓   ┃\n' +
-  '┃ scalene      │ CPU+Memory │ scalene test.py               │   ✓   │  ×   ┃\n' +
-  '┃ memray       │   Memory   │ memray run --live test.py     │   ✓   │  ✓   ┃\n' +
-  '┗━━━━━━━━━━━━━━┷━━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━┷━━━━━━┛\n';
+`┏━━━━━━━━━━━━━━┯━━━━━━━━━━━┯━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┯━━━━━━━┯━━━━━━┓
+┃ pip3 install │  Profiles │          How to run           │ Lines │ Live ┃
+┠──────────────┼───────────┼───────────────────────────────┼───────┼──────┨
+┃ pyinstrument │    CPU    │ pyinstrument test.py          │   ×   │  ×   ┃
+┃ py-spy       │    CPU    │ py-spy top -- python3 test.py │   ×   │  ✓   ┃
+┃ scalene      │ CPU & RAM │ scalene test.py               │   ✓   │  ×   ┃
+┃ memray       │    RAM    │ memray run --live test.py     │   ✓   │  ✓   ┃
+┗━━━━━━━━━━━━━━┷━━━━━━━━━━━┷━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┷━━━━━━━┷━━━━━━┛
+`;
 
 const DIAGRAM_12_A =
   '+-----------+-----------+------+-----------+\n' +
@@ -801,11 +819,18 @@ function main() {
 
 function getMd() {
   var readme = readFile('README.md');
-  var readme = readme.replace("#semaphore-event-barrier", "#semaphoreeventbarrier");
-  var readme = readme.replace("#semaphore-event-barrier", "#semaphoreeventbarrier");
-  var readme = readme.replace("#dataframe-plot-encode-decode", "#dataframeplotencodedecode");
+  var readme = removeHyphensFromLinks(readme);
   const converter = new showdown.Converter();
   return converter.makeHtml(readme);
+}
+
+function removeHyphensFromLinks(md) {
+  return md.replace(/\(#([^)]+)\)/g, (_, anchor) => {
+    const match = anchor.match(/^(.*?)(-\d+)?$/);
+    const main = match[1].replace(/-/g, "");
+    const suffix = match[2] ?? "";
+    return `(#${main}${suffix})`;
+  });
 }
 
 function initDom(html) {
@@ -823,6 +848,7 @@ function modifyPage() {
   addToc();
   insertLinks();
   unindentBanner();
+  enlargeTitleAndBanner();
   updateDiagrams();
   highlightCode();
   fixPandasDiagram();
@@ -868,6 +894,13 @@ function unindentBanner() {
   downloadPraragrapth.addClass('banner');
 }
 
+function enlargeTitleAndBanner() {
+  const librariesTitle = $('#libraries').first();
+  librariesTitle.css({"font-size": "64px"});
+  const montyImg = $('img').first();
+  montyImg.css({"width": "909px"});
+}
+
 function updateDiagrams() {
   $(`code:contains(${DIAGRAM_1_A})`).html(DIAGRAM_1_B);
   $(`code:contains(${DIAGRAM_2_A})`).html(DIAGRAM_2_B);
@@ -904,7 +937,7 @@ function highlightCode() {
 function changeCodeLanguages() {
   setApaches(['<D>', '<T>', '<DT>', '<TD>', '<a>', '<n>']);
   $('code').not('.python').not('.text').not('.bash').not('.apache').addClass('python');
-  $('code:contains(<el>       = <2d>[row_index, col_index])').removeClass().addClass('bash');
+  $('code:contains(<object>   = <2d>[row_index, col_index])').removeClass().addClass('bash');
   $('code:contains(<1d_array> = <2d>[row_indices, col_indices])').removeClass().addClass('bash');
   $('code:contains(<2d_bools> = <2d> > <el/1d/2d>)').removeClass().addClass('bash');
   $('code.perl').removeClass().addClass('python');
@@ -923,22 +956,24 @@ function fixClasses() {
 
 function fixHighlights() {
   $(`code:contains(<int> = 0x<hex>)`).html(BIN_HEX);
-  $(`code:contains( + fib(n)`).html(CACHE);
   $(`code:contains(>>> def add)`).html(SPLAT);
+  $(`code:contains(return n if n < 2)`).html(CACHE);
   $(`code:contains(@debug(print_result=True))`).html(PARAMETRIZED_DECORATOR);
+  $(`code:contains(print(obj))`).html(STR_USE_CASES);
   $(`code:contains(print/str/repr([obj]))`).html(REPR_USE_CASES);
-  $(`code:contains(shutil.copy)`).html(SHUTIL_COPY);
+  $(`code:contains(sh.copy)`).html(SHUTIL_COPY);
   $(`code:contains(os.rename)`).html(OS_RENAME);
   $(`code:contains(\'<n>s\')`).html(STRUCT_FORMAT);
-  $(`code:contains(match <object/expression>:)`).html(MATCH);
+  $(`code:contains(match <obj/expr>:)`).html(MATCH);
   $(`code:contains(>>> match Path)`).html(MATCH_EXAMPLE);
   $(`code:contains(>>> log.basicConfig()`).html(LOGGING_EXAMPLE);
-  $(`code:contains(import asyncio, collections, curses, curses.textpad, enum, random)`).html(COROUTINES);
+  $(`code:contains(import asyncio as ac, collections as co, curses, curses.textpad, enum, random)`).html(COROUTINES);
   $(`code:contains(pip3 install tqdm)`).html(PROGRESS_BAR);
   $(`code:contains(import curses, os)`).html(CURSES);
+  $(`code:contains(np.zeros/ones/empty)`).html(NUMPY);
   $(`code:contains(a_float = max()`).html(AUDIO_1);
-  $(`code:contains(samples_f = (sin(i *)`).html(AUDIO_2);
-  $(`code:contains(collections, dataclasses, enum, io, itertools)`).html(MARIO);
+  $(`code:contains(get_sin = )`).html(AUDIO_2);
+  $(`code:contains(dc, enum, io, itertools, random)`).html(MARIO);
   $(`code:contains(>>> gb = df.groupby)`).html(GROUPBY);
   $(`code:contains(cdef <type> <var_name> [= <obj/var>])`).html(CYTHON_1);
   $(`code:contains(cdef <type> <func_name>(<type> [*]<arg_name>): ...)`).html(CYTHON_2);
@@ -968,8 +1003,8 @@ function fixPageBreaksFile() {
 function fixPageBreaksStruct() {
   const formatDiv = $('#floatingpointtypesstructalwaysusesstandardsizes').parent().parent().parent().parent()
   move(formatDiv, 'floatingpointtypesstructalwaysusesstandardsizes')
-  move(formatDiv, 'integertypesuseacapitalletterforunsignedtypeminimumandstandardsizesareinbrackets')
-  move(formatDiv, 'forstandardsizesstartformatstringwith')
+  move(formatDiv, 'integersunsignedtypesusecapitallettersminimumandstandardsizesareinbrackets')
+  move(formatDiv, 'forstandardtypesizesandmanualalignmentpaddingstartformatstringwith')
 }
 
 function move(anchor_el, el_id) {
@@ -1007,7 +1042,7 @@ function removePlotImages() {
 }
 
 function fixABCSequenceDiv() {
-  $('#abcsequence').parent().insertBefore($('#tableofrequiredandautomaticallyavailablespecialmethods').parent())
+  $('#abcsequence').parent().insertBefore($('#requiredandautomaticallyavailablemethods').parent())
 }
 
 function fixStructFormatDiv() {

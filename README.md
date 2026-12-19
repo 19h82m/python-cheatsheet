@@ -8,14 +8,14 @@ Comprehensive Python Cheatsheet
 
 Contents
 --------
-**&nbsp;&nbsp;&nbsp;** **1. Collections:** **&nbsp;** **[`List`](#list)**__,__ **[`Dictionary`](#dictionary)**__,__ **[`Set`](#set)**__,__ **[`Tuple`](#tuple)**__,__ **[`Range`](#range)**__,__ **[`Enumerate`](#enumerate)**__,__ **[`Iterator`](#iterator)**__,__ **[`Generator`](#generator)**__.__  
-**&nbsp;&nbsp;&nbsp;** **2. Types:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Type`](#type)**__,__ **[`String`](#string)**__,__ **[`Regular_Exp`](#regex)**__,__ **[`Format`](#format)**__,__ **[`Numbers`](#numbers-1)**__,__ **[`Combinatorics`](#combinatorics)**__,__ **[`Datetime`](#datetime)**__.__  
-**&nbsp;&nbsp;&nbsp;** **3. Syntax:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Function`](#function)**__,__ **[`Inline`](#inline)**__,__ **[`Import`](#imports)**__,__ **[`Decorator`](#decorator)**__,__ **[`Class`](#class)**__,__ **[`Duck_Type`](#duck-types)**__,__ **[`Enum`](#enum)**__,__ **[`Except`](#exceptions)**__.__  
-**&nbsp;&nbsp;&nbsp;** **4. System:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Exit`](#exit)**__,__ **[`Print`](#print)**__,__ **[`Input`](#input)**__,__ **[`Command_Line_Arguments`](#command-line-arguments)**__,__ **[`Open`](#open)**__,__ **[`Path`](#paths)**__,__ **[`OS_Commands`](#os-commands)**__.__  
-**&nbsp;&nbsp;&nbsp;** **5. Data:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`JSON`](#json)**__,__ **[`Pickle`](#pickle)**__,__ **[`CSV`](#csv)**__,__ **[`SQLite`](#sqlite)**__,__ **[`Bytes`](#bytes)**__,__ **[`Struct`](#struct)**__,__ **[`Array`](#array)**__,__ **[`Memory_View`](#memory-view)**__,__ **[`Deque`](#deque)**__.__  
-**&nbsp;&nbsp;&nbsp;** **6. Advanced:** **&nbsp;&nbsp;&nbsp;**  **[`Operator`](#operator)**__,__ **[`Match_Stmt`](#match-statement)**__,__ **[`Logging`](#logging)**__,__ **[`Introspection`](#introspection)**__,__ **[`Threading`](#threading)**__,__ **[`Coroutines`](#coroutines)**__.__  
-**&nbsp;&nbsp;&nbsp;** **7. Libraries:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Progress_Bar`](#progress-bar)**__,__ **[`Plot`](#plot)**__,__ **[`Table`](#table)**__,__ **[`Console_App`](#console-app)**__,__ **[`GUI`](#gui-app)**__,__ **[`Scraping`](#scraping)**__,__ **[`Web`](#web-app)**__,__ **[`Profile`](#profiling)**__.__  
-**&nbsp;&nbsp;&nbsp;** **8. Multimedia:** **&nbsp;&nbsp;**  **[`NumPy`](#numpy)**__,__ **[`Image`](#image)**__,__ **[`Animation`](#animation)**__,__ **[`Audio`](#audio)**__,__ **[`Synthesizer`](#synthesizer)**__,__ **[`Pygame`](#pygame)**__,__ **[`Pandas`](#pandas)**__,__ **[`Plotly`](#plotly)**__.__
+**&nbsp;&nbsp;&nbsp;** **1. Collections:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;** **[`List`](#list)**__,__ **[`Dictionary`](#dictionary)**__,__ **[`Set`](#set)**__,__ **[`Tuple`](#tuple)**__,__ **[`Range`](#range)**__,__ **[`Enumerate`](#enumerate)**__,__ **[`Iterator`](#iterator)**__,__ **[`Generator`](#generator)**__.__  
+**&nbsp;&nbsp;&nbsp;** **2. Data Types:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Type`](#type)**__,__ **[`String`](#string)**__,__ **[`Regular_Exp`](#regex)**__,__ **[`Format`](#format)**__,__ **[`Numbers`](#numbers-1)**__,__ **[`Combinatorics`](#combinatorics)**__,__ **[`Datetime`](#datetime)**__.__  
+**&nbsp;&nbsp;&nbsp;** **3. Syntax Rules:** **&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Function`](#function)**__,__ **[`Inline`](#inline)**__,__ **[`Import`](#import)**__,__ **[`Decorator`](#decorator)**__,__ **[`Class`](#class)**__,__ **[`Duck_Type`](#duck-types)**__,__ **[`Enum`](#enum)**__,__ **[`Except`](#exceptions)**__.__  
+**&nbsp;&nbsp;&nbsp;** **4. System Calls:** **&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Exit`](#exit)**__,__ **[`Print`](#print)**__,__ **[`Input`](#input)**__,__ **[`Command_Line_Arguments`](#arguments)**__,__ **[`Open`](#open)**__,__ **[`Path`](#paths)**__,__ **[`OS_Commands`](#os-commands)**__.__  
+**&nbsp;&nbsp;&nbsp;** **5. Data Formats:** **&nbsp;&nbsp;&nbsp;**  **[`JSON`](#json)**__,__ **[`Pickle`](#pickle)**__,__ **[`CSV`](#csv)**__,__ **[`SQLite`](#sqlite)**__,__ **[`Bytes`](#bytes)**__,__ **[`Struct`](#struct)**__,__ **[`Array`](#array)**__,__ **[`Memory_View`](#memory-view)**__,__ **[`Deque`](#deque)**__.__  
+**&nbsp;&nbsp;&nbsp;** **6. Misc Topics:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`Operator`](#operator)**__,__ **[`Match_Statement`](#match-statement)**__,__ **[`Logging`](#logging)**__,__ **[`Introspection`](#introspection)**__,__ **[`Threads`](#threading)**__,__ **[`Asyncio`](#asyncio)**__.__  
+**&nbsp;&nbsp;&nbsp;** **7. Pip Packages:** **&nbsp;&nbsp;&nbsp;**  **[`Progress_Bar`](#progress-bar)**__,__ **[`Plot`](#plot)**__,__ **[`Table`](#table)**__,__ **[`Console_App`](#console-app)**__,__ **[`GUI`](#gui-app)**__,__ **[`Scraping`](#scraping)**__,__ **[`Web`](#web-app)**__,__ **[`Profile`](#profiling)**__.__  
+**&nbsp;&nbsp;&nbsp;** **8. Multimedia:** **&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**  **[`NumPy`](#numpy)**__,__ **[`Image`](#image)**__,__ **[`Animation`](#animation)**__,__ **[`Audio`](#audio)**__,__ **[`Synthesizer`](#synthesizer)**__,__ **[`Pygame`](#pygame)**__,__ **[`Pandas`](#pandas)**__,__ **[`Plotly`](#plotly)**__.__
 
 
 Main
@@ -29,7 +29,7 @@ if __name__ == '__main__':      # Skips indented lines of code if file was impor
 List
 ----
 ```python
-<list> = [<el_1>, <el_2>, ...]  # Creates new list object. E.g. `list_a = [1, 2, 3]`.
+<list> = [<el>, <el>, ...]      # Creates new list object. E.g. `list_a = [1, 2, 3]`.
 ```
 
 ```python
@@ -38,31 +38,31 @@ List
 ```
 
 ```python
-<list>.append(<el>)             # Appends element to the end. Also `<list> += [<el>]`.
-<list>.extend(<collection>)     # Appends multiple elements. Also `<list> += <coll>`.
+<list>.append(<el>)             # Appends element to the end. Or `<list> += [<el>]`.
+<list>.extend(<coll>)           # Appends collection's items. Or `<list> += <coll>`.
 ```
 
 ```python
-<list>.sort(reverse=False)      # Sorts the elements of the list in ascending order.
+<list>.sort()                   # Sorts in ascending order. Accepts `reverse=True`.
 <list>.reverse()                # Reverses the order of elements. Takes linear time.
-<list> = sorted(<collection>)   # Returns a new sorted list. Accepts `reverse=True`.
+<list> = sorted(<coll>)         # Returns a new sorted list. Accepts `reverse=True`.
 <iter> = reversed(<list>)       # Returns reversed iterator. Also list(<iterator>).
 ```
 
 ```python
-<el>  = max(<collection>)       # Returns the largest element. Also min(<el_1>, ...).
-<num> = sum(<collection>)       # Returns a sum of elements. Also math.prod(<coll>).
+<el>  = max(<coll>)             # Returns the largest element. Also min(<el>, <el>).
+<num> = sum(<coll>)             # Returns a sum of elements. Also math.prod(<coll>).
 ```
 
 ```python
 elementwise_sum  = [sum(pair) for pair in zip(list_a, list_b)]
-sorted_by_second = sorted(<collection>, key=lambda el: el[1])
-sorted_by_both   = sorted(<collection>, key=lambda el: (el[1], el[0]))
+sorted_by_second = sorted(<coll>, key=lambda pair: pair[1])
+sorted_by_both   = sorted(<coll>, key=lambda p: (p[1], p[0]))
 flatter_list     = list(itertools.chain.from_iterable(<list>))
 ```
-* **For details about sort(), sorted(), min() and max() see [Sortable](#sortable).**
+* **For details about sort(), sorted(), max() and min() see [Sortable](#sortable).**
 * **Module [operator](#operator) has function itemgetter() that can replace listed [lambdas](#lambda).**
-* **This text uses the term collection instead of iterable. For rationale see [Collection](#collection).**
+* **This text uses the term collection instead of [iterable](#abstract-base-classes). For rationale see [duck types](#iterable-duck-types).**
 
 ```python
 <int> = len(<list/dict/set/…>)  # Returns number of items. Doesn't accept iterators.
@@ -78,74 +78,75 @@ flatter_list     = list(itertools.chain.from_iterable(<list>))
 Dictionary
 ----------
 ```python
-<dict> = {key_1: val_1, key_2: val_2, ...}      # Use `<dict>[key]` to get or assign the value.
+<dict> = {key: val, key: val, ...}            # Use `<dict>[key]` to get or assign the value.
 ```
 
 ```python
-<view> = <dict>.keys()                          # A collection of keys that reflects changes.
-<view> = <dict>.values()                        # A collection of values that reflects changes.
-<view> = <dict>.items()                         # Coll. of key-value tuples that reflects chgs.
+<view> = <dict>.keys()                        # A collection of keys reflecting all changes.
+<view> = <dict>.values()                      # A collection of values that reflects changes.
+<view> = <dict>.items()                       # Coll. of tuples. Each contains key and value.
 ```
 
 ```python
-value  = <dict>.get(key, default=None)          # Returns argument default if key is missing.
-value  = <dict>.setdefault(key, default=None)   # Returns and writes default if key is missing.
-<dict> = collections.defaultdict(<type>)        # Dict with automatic default value `<type>()`.
-<dict> = collections.defaultdict(lambda: 1)     # Dictionary with automatic default value 1.
+value  = <dict>.get(key, default=None)        # Returns 'default' argument if key is missing.
+value  = <dict>.setdefault(key, default)      # Returns/writes 'default' when key is missing.
+<dict> = collections.defaultdict(<type>)      # Dict with automatic default value `<type>()`.
 ```
 
 ```python
-<dict> = dict(<collection>)                     # Creates a dict from coll. of key-value pairs.
-<dict> = dict(zip(keys, values))                # Creates a dictionary from two collections.
-<dict> = dict.fromkeys(keys [, value])          # Creates a dictionary from collection of keys.
+<dict> = dict(<collection>)                   # Creates a dict from coll. of key-value pairs.
+<dict> = dict(zip(keys, values))              # Creates key-value pairs from two collections.
+<dict> = dict.fromkeys(keys [, value])        # Items get value None if only keys are passed.
 ```
 
 ```python
-<dict>.update(<dict>)                           # Adds items. Replaces ones with matching keys.
-value = <dict>.pop(key)                         # Removes item or raises KeyError if missing.
-{k for k, v in <dict>.items() if v == value}    # Returns set of keys that point to the value.
-{k: v for k, v in <dict>.items() if k in keys}  # Returns a dict of items with specified keys.
+<dict>.update(<dict>)                         # Adds items to dict. Passed dict has priority.
+value = <dict>.pop(key)                       # Removes item or raises KeyError when missing.
+{k for k, v in <dict>.items() if v == 123}    # Returns a set of keys whose value equals 123.
+{k: v for k, v in <dict>.items() if k in ks}  # Returns a dict of items with specified keys.
 ```
 
 ### Counter
 ```python
 >>> from collections import Counter
->>> counter = Counter(['blue', 'blue', 'blue', 'red', 'red'])
->>> counter['yellow'] += 1
+>>> counter = Counter(['blue', 'blue', 'red'])
+>>> counter['yellow'] += 3
 >>> print(counter.most_common())
-[('blue', 3), ('red', 2), ('yellow', 1)]
+[('yellow', 3), ('blue', 2), ('red', 1)]
 ```
 
 
 Set
 ---
 ```python
-<set> = {<el_1>, <el_2>, ...}                # Coll. of unique items. Also set(), set(<coll>).
+<set> = {<el>, <el>, ...}           # Coll. of unique items. Also set(), set(<coll>).
 ```
 
 ```python
-<set>.add(<el>)                              # Adds item to the set. Same as `<set> |= {<el>}`.
-<set>.update(<collection> [, ...])           # Adds items to the set. Same as `<set> |= <set>`.
+<set>.add(<el>)                     # Adds item to the set. Same as `<set> |= {<el>}`.
+<set>.update(<coll> [, ...])        # Adds items to the set. Same as `<set> |= <set>`.
 ```
 
 ```python
-<set>  = <set>.union(<coll>)                 # Returns a set of all items. Also <set> | <set>.
-<set>  = <set>.intersection(<coll>)          # Returns all shared items. Also <set> & <set>.
-<set>  = <set>.difference(<coll>)            # Returns set's unique items. Also <set> - <set>.
-<set>  = <set>.symmetric_difference(<coll>)  # Returns non-shared items. Also <set> ^ <set>.
-<bool> = <set>.issuperset(<coll>)            # Returns False if collection has unique items.
-<bool> = <set>.issubset(<coll>)              # Is collection a superset? Also <set> <= <set>.
+<set> = <set>.union(<coll>)         # Returns a set of all items. Also <set> | <set>.
+<set> = <set>.intersection(<coll>)  # Returns every shared item. Also <set> & <set>.
+<set> = <set>.difference(<coll>)    # Returns set's unique items. Also <set> - <set>.
 ```
 
 ```python
-<el> = <set>.pop()                           # Removes and returns an item or raises KeyError.
-<set>.remove(<el>)                           # Removes the item or raises KeyError if missing.
-<set>.discard(<el>)                          # Same as remove() but it doesn't raise an error.
+<bool> = <set>.issuperset(<coll>)   # Returns False when collection has unique items.
+<bool> = <set>.issubset(<coll>)     # Is collection a superset? Also <set> <= <set>.
+```
+
+```python
+<el> = <set>.pop()                  # Removes one of items. Raises KeyError if empty.
+<set>.remove(<el>)                  # Removes the item or raises KeyError if missing.
+<set>.discard(<el>)                 # Same as remove() but it doesn't raise an error.
 ```
 
 ### Frozen Set
-* **Is immutable and hashable.**
-* **That means it can be used as a key in a dictionary or as an item in a set.**
+* **Frozenset is immutable and hashable version of the normal set.**
+* **That means it can be used as a key in a dict or as an item in a set.**
 ```python
 <frozenset> = frozenset(<collection>)
 ```
@@ -156,15 +157,15 @@ Tuple
 **Tuple is an immutable and hashable list.**
 ```python
 <tuple> = ()                        # Returns an empty tuple. Also tuple(), tuple(<coll>).
-<tuple> = (<el>,)                   # Returns a tuple with single element. Same as `<el>,`.
-<tuple> = (<el_1>, <el_2> [, ...])  # Returns a tuple. Same as `<el_1>, <el_2> [, ...]`.
+<tuple> = (<el>,)                   # Returns tuple with one element. Or `<tup.> = <el>,`.
+<tuple> = (<el>, <el> [, ...])      # Returns a tuple. Or `<tuple> = <el>, <el> [, ...]`.
 ```
 
 ### Named Tuple
 **Tuple's subclass with named elements.**
 ```python
->>> from collections import namedtuple
->>> Point = namedtuple('Point', 'x y')
+>>> import collections as co
+>>> Point = co.namedtuple('Point', 'x y')
 >>> p = Point(1, y=2)
 >>> print(p)
 Point(x=1, y=2)
@@ -177,9 +178,9 @@ Range
 -----
 **A sequence of evenly spaced integers.**
 ```python
-<range> = range(stop)                # I.e. range(to_exclusive). Integers from 0 to `stop-1`.
-<range> = range(start, stop)         # I.e. range(from_inc, to_exc). From start to `stop-1`.
-<range> = range(start, stop, ±step)  # I.e. range(from_inclusive, to_exclusive, ±step_size).
+<range> = range(stop)                # I.e. range(to_exclusive). Ints from 0 to `stop-1`.
+<range> = range(start, stop)         # I.e. range(from, to_exc). From start to `stop-1`.
+<range> = range(start, stop, step)   # I.e. range(from_inclusive, to_exclusive, ±step).
 ```
 
 ```python
@@ -187,12 +188,11 @@ Range
 [0, 1, 2]
 ```
 
-
-Enumerate
----------
+### Enumerate
+**Iterator that zips collection with range.**
 ```python
-for i, el in enumerate(<coll>, start=0):   # Returns next element and its index on each pass.
-    ...
+for i, el in enumerate(<coll>):
+    print(f'Element {el} has index {i}.')
 ```
 
 
@@ -201,37 +201,36 @@ Iterator
 **Potentially endless stream of elements.**
 
 ```python
-<iter> = iter(<collection>)                # Iterator that returns coll's elements one by one.
-<iter> = iter(<func>, to_exc)              # Calls `<func>()` until it returns 'to_exc' value.
-<iter> = (<expr> for <name> in <coll>)     # E.g. `(i+1 for i in range(3))`. Evaluates lazily.
-<el>   = next(<iter>)                      # Returns next element. Raises StopIteration on end.
-<list> = list(<iter>)                      # Returns a list of iterator's remaining elements.
-```
-* **For loops call `'iter(<collection>)'` at the start and `'next(<iter>)'` on each pass.**
-* **Calling `'iter(<iter>)'` returns unmodified iterator. For details see [Iterator](#iterator-1) duck type.**
-
-```python
 import itertools as it
 ```
 
 ```python
-<iter> = it.count(start=0, step=1)         # Returns updated value endlessly. Accepts floats.
-<iter> = it.repeat(<el> [, times])         # Returns passed element endlessly or 'times' times.
-<iter> = it.cycle(<collection>)            # Repeats the passed sequence of elements endlessly.
+<iter> = iter(<coll>)                    # Iterator that returns passed elements one by one.
+<iter> = iter(<func>, to_exc)            # Calls `<func>()` until it receives 'to_exc' value.
+<iter> = (<expr> for <name> in <coll>)   # E.g. `(i+1 for i in range(3))`. Evaluates lazily.
+<el>   = next(<iter> [, default])        # Raises StopIteration or returns 'default' on end.
+<list> = list(<iter>)                    # Returns a list of iterator's remaining elements.
 ```
 
 ```python
-<iter> = it.chain(<coll>, <coll> [, ...])  # Empties collections in order (only figuratively).
-<iter> = it.chain.from_iterable(<coll>)    # Empties collections inside a collection in order.
-<iter> = it.islice(<coll>, [start,] stop)  # Also accepts `+step`. Start and stop can be None.
-<iter> = it.product(<coll>, ...)           # Same as `((a, b) for a in arg_1 for b in arg_2)`.
+<iter> = it.count(start=0, step=1)       # Returns updated 'start' endlessly. Accepts floats.
+<iter> = it.repeat(<obj> [, times])      # Returns passed element endlessly or 'times' times.
+<iter> = it.cycle(<coll>)                # Repeats the sequence endlessly. Accepts iterators.
 ```
+
+```python
+<iter> = it.chain(<coll>, <coll>, ...)   # Returns each element of each collection in order.
+<iter> = it.chain.from_iterable(<coll>)  # Accepts collection (i.e. iterable) of collections.
+<iter> = it.islice(<coll>, stop)         # Also accepts 'start' and 'step'. Args can be None.
+<iter> = it.product(<coll>, <coll>)      # Same as `((a, b) for a in arg_1 for b in arg_2)`.
+```
+* **For loops call `'iter(<coll/iter>)'`, latter returning unmodified iterator.**
 
 
 Generator
 ---------
 * **Any function that contains a yield statement returns a generator.**
-* **Generators and iterators are interchangeable.**
+* **Generators and iterators are interchangeable (see [Iterator](#iterator-1) duck type).**
 
 ```python
 def count(start, step):
@@ -249,13 +248,13 @@ def count(start, step):
 
 Type
 ----
-* **Everything in Python is an object.**
+* **All values in Python are objects.**
 * **Every object has a certain type.**
 * **Type and class are synonymous.**
 
 ```python
-<type> = type(<el>)                # Returns object's type. Same as `<el>.__class__`.
-<bool> = isinstance(<el>, <type>)  # Same result as `issubclass(type(<el>), <type>)`.
+<type> = type(<obj>)                   # Object's type. Also `<obj>.__class__`.
+<bool> = isinstance(<obj>, <type>)     # Also `issubclass(type(<obj>), <type>)`.
 ```
 
 ```python
@@ -265,11 +264,11 @@ Type
 
 #### Some types do not have built-in names, so they must be imported:
 ```python
-from types import FunctionType, MethodType, LambdaType, GeneratorType, ModuleType
+from types import FunctionType, MethodType, LambdaType, GeneratorType
 ```
 
 ### Abstract Base Classes
-**Each abstract base class specifies a set of virtual subclasses. These classes are then recognized by isinstance() and issubclass() as subclasses of the ABC, although they are really not. ABC can also manually decide whether or not a specific class is its virtual subclass, usually based on which methods the class has implemented. For instance, Iterable ABC looks for method iter(), while Collection ABC looks for iter(), contains() and len().**
+**Each abstract base class specifies a set of virtual subclasses. These classes are then recognized by isinstance() and issubclass() as [subclasses](#subclass) of the ABC, although they are really not. An ABC can also manually decide whether or not a specific class is its virtual subclass, usually based on which methods that class has implemented. For instance, Iterable ABC looks for method iter(), while Collection ABC looks for iter(), contains() and len().**
 
 ```python
 >>> from collections.abc import Iterable, Collection, Sequence
@@ -294,15 +293,15 @@ True
 ```
 
 ```text
-+--------------------+-----------+-----------+----------+----------+----------+
-|                    |   Number  |  Complex  |   Real   | Rational | Integral |
-+--------------------+-----------+-----------+----------+----------+----------+
-| int                |    yes    |    yes    |   yes    |   yes    |   yes    |
-| fractions.Fraction |    yes    |    yes    |   yes    |   yes    |          |
-| float              |    yes    |    yes    |   yes    |          |          |
-| complex            |    yes    |    yes    |          |          |          |
-| decimal.Decimal    |    yes    |           |          |          |          |
-+--------------------+-----------+-----------+----------+----------+----------+
++--------------------+---------+---------+--------+----------+----------+
+|                    |  Number | Complex |  Real  | Rational | Integral |
++--------------------+---------+---------+--------+----------+----------+
+| int                |   yes   |   yes   |  yes   |   yes    |   yes    |
+| fractions.Fraction |   yes   |   yes   |  yes   |   yes    |          |
+| float              |   yes   |   yes   |  yes   |          |          |
+| complex            |   yes   |   yes   |        |          |          |
+| decimal.Decimal    |   yes   |         |        |          |          |
++--------------------+---------+---------+--------+----------+----------+
 ```
 
 
@@ -310,48 +309,48 @@ String
 ------
 **Immutable sequence of characters.**
 ```python
-<str>  = 'abc'                               # Also "abc". Interprets \n, \t, \x00-\xff, etc.
+<str>  = 'abc'                       # Also "abc". Interprets \n, \t, \x00-\xff, etc.
 ```
 
 ```python
-<str>  = <str>.strip()                       # Strips all whitespace characters from both ends.
-<str>  = <str>.strip('<chars>')              # Strips passed characters. Also lstrip/rstrip().
+<str>  = <str>.strip()               # Strips all whitespace characters from both ends.
+<str>  = <str>.strip('<chars>')      # Strips passed characters. Also lstrip/rstrip().
 ```
 
 ```python
-<list> = <str>.split()                       # Splits it on one or more whitespace characters.
-<list> = <str>.split(sep=None, maxsplit=-1)  # Splits on 'sep' string at most 'maxsplit' times.
-<list> = <str>.splitlines(keepends=False)    # On [\n\r\f\v\x1c-\x1e\x85\u2028\u2029] and \r\n.
-<str>  = <str>.join(<coll_of_strings>)       # Joins items by using the string as a separator.
+<list> = <str>.split()               # Splits it on one or more whitespace characters.
+<list> = <str>.split(<str>)          # Splits on passed string. Also `maxsplit=<int>`.
+<list> = <str>.splitlines()          # On [\n\r\f\v\x1c-\x1e\x85\u2028\u2029] and \r\n.
+<str>  = <str>.join(<coll_of_str>)   # Joins items by using the string as a separator.
 ```
 
 ```python
-<bool> = <sub_str> in <str>                  # Returns True if string contains the substring.
-<bool> = <str>.startswith(<sub_str>)         # Pass tuple of strings to give multiple options.
-<int>  = <str>.find(<sub_str>)               # Returns start index of the first match or -1.
+<bool> = <str> in <str>              # Returns True if string contains the substring.
+<bool> = <str>.startswith(<str>)     # Pass tuple of strings to give multiple options.
+<int>  = <str>.find(<str>)           # Returns start index of the first match or `-1`.
 ```
 
 ```python
-<str>  = <str>.lower()                       # Lowers the case. Also upper/capitalize/title().
-<str>  = <str>.casefold()                    # Lower() that converts ẞ/ß to ss, Σ/ς to σ, etc.
-<str>  = <str>.replace(old, new [, count])   # Replaces 'old' with 'new' at most 'count' times.
-<str>  = <str>.translate(table)              # Use `str.maketrans(<dict>)` to generate table.
+<str>  = <str>.lower()               # Lowers the case. Also upper/capitalize/title().
+<str>  = <str>.casefold()            # Lower() that converts ẞ/ß to ss, Σ/ς to σ, etc.
+<str>  = <str>.replace(old, new)     # Removes occurrences of string old if new is ''.
+<str>  = <str>.translate(table)      # Get table via str.maketrans(<chr_to_str_dict>).
 ```
 
 ```python
-<str>  = chr(<int>)                          # Converts passed integer into Unicode character.
-<int>  = ord(<str>)                          # Converts passed Unicode character into integer.
+<str>  = chr(<int>)                  # Converts passed integer into Unicode character.
+<int>  = ord(<str>)                  # Converts passed Unicode character into integer.
 ```
 * **Use `'unicodedata.normalize("NFC", <str>)'` on strings like `'Motörhead'` before comparing them to other strings, because `'ö'` can be stored as one or two characters.**
 * **`'NFC'` converts such characters to a single character, while `'NFD'` converts them to two.**
 
 ```python
-<bool> = <str>.isdecimal()                   # Checks all chars for [0-9]. Also [०-९], [٠-٩].
-<bool> = <str>.isdigit()                     # Checks for [²³¹…] and isdecimal(). Also [፩-፱].
-<bool> = <str>.isnumeric()                   # Checks for [¼½¾…] and isdigit(). Also [零〇一…].
-<bool> = <str>.isalnum()                     # Checks for [ABC…] and isnumeric(). Also [ªµº…].
-<bool> = <str>.isprintable()                 # Checks for [ !"#$…] and isalnum(). Also emojis.
-<bool> = <str>.isspace()                     # Checks for [ \t\n\r\f\v\x1c\x1d\x1e\x1f\x85…].
+<bool> = <str>.isdecimal()           # Checks all chars for [0-9]. Also [०-९], [٠-٩].
+<bool> = <str>.isdigit()             # Checks for [²³¹…] and isdecimal(). Also [፩-፱].
+<bool> = <str>.isnumeric()           # Checks for [¼½¾…] and isdigit(). Also [零〇一…].
+<bool> = <str>.isalnum()             # Checks for [ABC…] and isnumeric(). Also [ªµº…].
+<bool> = <str>.isprintable()         # Checks for [ !"#…], basic emojis and isalnum().
+<bool> = <str>.isspace()             # Checks for [ \t\n\r\f\v\x1c\x1d\x1e\x1f\x85…].
 ```
 
 
@@ -361,202 +360,200 @@ Regex
 
 ```python
 import re
-<str>   = re.sub(r'<regex>', new, text, count=0)  # Substitutes occurrences with string 'new'.
-<list>  = re.findall(r'<regex>', text)            # Returns every occurrence of the pattern.
-<list>  = re.split(r'<regex>', text, maxsplit=0)  # Add brackets around regex to keep matches.
-<Match> = re.search(r'<regex>', text)             # Returns first occ. of the pattern or None.
-<Match> = re.match(r'<regex>', text)              # Only searches at the start of the 'text'.
-<iter>  = re.finditer(r'<regex>', text)           # Returns all occurrences as Match objects.
+<str>   = re.sub(r'<regex>', new, text)  # Substitutes occurrences with string 'new'.
+<list>  = re.findall(r'<regex>', text)   # Returns all occurrences as string objects.
+<list>  = re.split(r'<regex>', text)     # Add brackets around regex to keep matches.
+<Match> = re.search(r'<regex>', text)    # Returns first occ. of the pattern or None.
+<Match> = re.match(r'<regex>', text)     # Only searches at the start of the 'text'.
+<iter>  = re.finditer(r'<regex>', text)  # Returns all occurrences as Match objects.
 ```
 
-* **Raw string literals do not interpret escape sequences, thus enabling us to use regex-specific escape sequences that cause SyntaxWarning in normal string literals (since 3.12).**
-* **Argument 'new' of re.sub() can be a function that accepts Match object and returns a str.**
+* **Raw string literals do not interpret escape sequences, thus enabling us to use the regex-specific escape sequences that cause SyntaxWarning in normal string literals (since 3.12).**
+* **Argument `'new'` can also be a function that accepts a Match object and returns a string.**
 * **Argument `'flags=re.IGNORECASE'` can be used with all functions that are listed above.**
 * **Argument `'flags=re.MULTILINE'` makes `'^'` and `'$'` match the start/end of each line.**
 * **Argument `'flags=re.DOTALL'` makes `'.'` also accept the `'\n'` (besides all other chars).**
-* **`'re.compile("<regex>")'` returns a Pattern object with methods sub(), findall(), etc.**
+* **`'re.compile(r"<regex>")'` returns a Pattern object with methods sub(), findall(), etc.**
 
 ### Match Object
 ```python
-<str>   = <Match>.group()                         # Returns the whole match. Also group(0).
-<str>   = <Match>.group(1)                        # Returns part inside the first brackets.
-<tuple> = <Match>.groups()                        # Returns all bracketed parts as strings.
-<int>   = <Match>.start()                         # Returns start index of the whole match.
-<int>   = <Match>.end()                           # Returns a match's exclusive end index.
+<str>   = <Match>.group()                # Returns the whole match. Also group(0).
+<str>   = <Match>.group(1)               # Returns part inside the first brackets.
+<tuple> = <Match>.groups()               # Returns all bracketed parts as strings.
+<int>   = <Match>.start()                # Returns start index of the whole match.
+<int>   = <Match>.end()                  # Returns the match's end index plus one.
 ```
 
 ### Special Sequences
 ```python
-'\d' == '[0-9]'                                   # Also [०-९…]. Matches decimal character.
-'\w' == '[a-zA-Z0-9_]'                            # Also [ª²³…]. Matches alphanumeric or _.
-'\s' == '[ \t\n\r\f\v]'                           # Also [\x1c-\x1f…]. Matches whitespace.
+'\d' == '[0-9]'                          # Also [०-९…]. Matches decimal character.
+'\w' == '[a-zA-Z0-9_]'                   # Also [ª²³…]. Matches alphanumeric or _.
+'\s' == '[ \t\n\r\f\v]'                  # Also [\x1c-\x1f…]. Matches whitespace.
 ```
 * **By default, decimal characters and alphanumerics from all alphabets are matched unless `'flags=re.ASCII'` is used. It restricts special sequence matches to the first 128 Unicode characters and also prevents `'\s'` from accepting `'\x1c'`, `'\x1d'`, `'\x1e'` and `'\x1f'` (non-printable characters that divide text into files, tables, rows and fields, respectively).**
-* **Use a capital letter for negation (all non-ASCII characters will be matched when used in combination with ASCII flag).**
+* **Use a capital letter, i.e. `'\D'`, `'\W'` or `'\S'`, for negation. All non-ASCII characters are matched if ASCII flag is used in conjunction with a capital letter.**
 
 
 Format
 ------
+**String formatting mechanisms.**
 ```perl
-<str> = f'{<el_1>}, {<el_2>}'            # Curly brackets can also contain expressions.
-<str> = '{}, {}'.format(<el_1>, <el_2>)  # Same as '{0}, {a}'.format(<el_1>, a=<el_2>).
-<str> = '%s, %s' % (<el_1>, <el_2>)      # Redundant and inferior C-style formatting.
+<str> = f'{<obj>}, {<obj>}'             # Braces can also contain expressions.
+<str> = '{}, {}'.format(<obj>, <obj>)   # Or '{0}, {a}'.format(<obj>, a=<obj>).
+<str> = '%s, %s' % (<obj>, <obj>)       # Old and redundant formatting method.
 ```
 
 ### Example
 ```python
 >>> Person = collections.namedtuple('Person', 'name height')
->>> person = Person('Jean-Luc', 187)
->>> f'{person.name} is {person.height / 100} meters tall.'
+>>> jean = Person('Jean-Luc', 187)
+>>> f'{jean.name} is {jean.height / 100} meters tall.'
 'Jean-Luc is 1.87 meters tall.'
 ```
 
-### General Options
+### Options
 ```python
-{<el>:<10}                               # '<el>      '
-{<el>:^10}                               # '   <el>   '
-{<el>:>10}                               # '      <el>'
-{<el>:.<10}                              # '<el>......'
-{<el>:0}                                 # '<el>'
+{<obj>:<10}                             # '<obj>     '.
+{<obj>:^10}                             # '  <obj>   '.
+{<obj>:>10}                             # '     <obj>'.
+{<obj>:.<10}                            # '<obj>.....'.
+{<obj>:0}                               # '<obj>'.
 ```
-* **Objects are rendered by calling the format() function, e.g. `'format(<el>, "<10")'`.**
-* **Options can be generated dynamically via nested braces: `f'{<el>:{<str/int>}[…]}'`.**
-* **Adding `'='` to the expression prepends it to the output: `f'{1+1=}'` returns `'1+1=2'`.**
-* **Adding `'!r'` to the expression converts object to string by calling its [repr()](#class) method.**
+* **Objects are converted to strings with format() function, e.g. `'format(<obj>, "<10")'`.**
+* **Options can be generated dynamically via nested braces: `f'{<obj>:{<str/int>}[…]}'`.**
+* **Adding `'='` to the expression prepends it to its result, e.g. `f'{1+1=}'` returns `'1+1=2'`.**
+* **Adding `'!r'` to the expression first calls result's [repr()](#class) method and only then format().**
 
 ### Strings
 ```python
-{'abcde':10}                             # 'abcde     '
-{'abcde':10.3}                           # 'abc       '
-{'abcde':.3}                             # 'abc'
-{'abcde'!r:10}                           # "'abcde'   "
+{'abcde':10}                            # 'abcde     '.
+{'abcde':10.3}                          # 'abc       '.
+{'abcde':.3}                            # 'abc'.
+{'abcde'!r:10}                          # "'abcde'   ".
 ```
 
 ### Numbers
 ```python
-{123456:10}                              # '    123456'
-{123456:10,}                             # '   123,456'
-{123456:10_}                             # '   123_456'
-{123456:+10}                             # '   +123456'
-{123456:=+10}                            # '+   123456'
-{123456: }                               # ' 123456'
-{-123456: }                              # '-123456'
+{123456:10}                             # '    123456'.
+{123456:10,}                            # '   123,456'.
+{123456:10_}                            # '   123_456'.
+{123456:+10}                            # '   +123456'.
+{123456:=+10}                           # '+   123456'.
 ```
 
 ### Floats
 ```python
-{1.23456:10.3}                           # '      1.23'
-{1.23456:10.3f}                          # '     1.235'
-{1.23456:10.3e}                          # ' 1.235e+00'
-{1.23456:10.3%}                          # '  123.456%'
+{1.23456:10.3}                          # '      1.23'.
+{1.23456:10.3f}                         # '     1.235'.
+{1.23456:10.3e}                         # ' 1.235e+00'.
+{1.23456:10.3%}                         # '  123.456%'.
 ```
 
 #### Comparison of presentation types:
 ```text
-+--------------+----------------+----------------+----------------+----------------+
-|              |    {<float>}   |   {<float>:f}  |   {<float>:e}  |   {<float>:%}  |
-+--------------+----------------+----------------+----------------+----------------+
-|  0.000056789 |   '5.6789e-05' |    '0.000057'  | '5.678900e-05' |    '0.005679%' |
-|  0.00056789  |   '0.00056789' |    '0.000568'  | '5.678900e-04' |    '0.056789%' |
-|  0.0056789   |   '0.0056789'  |    '0.005679'  | '5.678900e-03' |    '0.567890%' |
-|  0.056789    |   '0.056789'   |    '0.056789'  | '5.678900e-02' |    '5.678900%' |
-|  0.56789     |   '0.56789'    |    '0.567890'  | '5.678900e-01' |   '56.789000%' |
-|  5.6789      |   '5.6789'     |    '5.678900'  | '5.678900e+00' |  '567.890000%' |
-| 56.789       |  '56.789'      |   '56.789000'  | '5.678900e+01' | '5678.900000%' |
-+--------------+----------------+----------------+----------------+----------------+
++---------------+---------------+---------------+---------------+---------------+
+|               |  {<number>}   |   {<num>:f}   |   {<num>:e}   |   {<num>:%}   |
++---------------+---------------+---------------+---------------+---------------+
+|   0.000056789 |   5.6789e-05  |    0.000057   |  5.678900e-05 |    0.005679%  |
+|   0.00056789  |   0.00056789  |    0.000568   |  5.678900e-04 |    0.056789%  |
+|   0.0056789   |   0.0056789   |    0.005679   |  5.678900e-03 |    0.567890%  |
+|   0.056789    |   0.056789    |    0.056789   |  5.678900e-02 |    5.678900%  |
+|   0.56789     |   0.56789     |    0.567890   |  5.678900e-01 |   56.789000%  |
+|   5.6789      |   5.6789      |    5.678900   |  5.678900e+00 |  567.890000%  |
+|  56.789       |  56.789       |   56.789000   |  5.678900e+01 | 5678.900000%  |
++---------------+---------------+---------------+---------------+---------------+
 ```
 
 ```text
-+--------------+----------------+----------------+----------------+----------------+
-|              |  {<float>:.2}  |  {<float>:.2f} |  {<float>:.2e} |  {<float>:.2%} |
-+--------------+----------------+----------------+----------------+----------------+
-|  0.000056789 |    '5.7e-05'   |      '0.00'    |   '5.68e-05'   |      '0.01%'   |
-|  0.00056789  |    '0.00057'   |      '0.00'    |   '5.68e-04'   |      '0.06%'   |
-|  0.0056789   |    '0.0057'    |      '0.01'    |   '5.68e-03'   |      '0.57%'   |
-|  0.056789    |    '0.057'     |      '0.06'    |   '5.68e-02'   |      '5.68%'   |
-|  0.56789     |    '0.57'      |      '0.57'    |   '5.68e-01'   |     '56.79%'   |
-|  5.6789      |    '5.7'       |      '5.68'    |   '5.68e+00'   |    '567.89%'   |
-| 56.789       |    '5.7e+01'   |     '56.79'    |   '5.68e+01'   |   '5678.90%'   |
-+--------------+----------------+----------------+----------------+----------------+
++---------------+---------------+---------------+---------------+---------------+
+|               |  {<float>:.2} |  {<num>:.2f}  |  {<num>:.2e}  |  {<num>:.2%}  |
++---------------+---------------+---------------+---------------+---------------+
+|   0.000056789 |    5.7e-05    |      0.00     |    5.68e-05   |      0.01%    |
+|   0.00056789  |    0.00057    |      0.00     |    5.68e-04   |      0.06%    |
+|   0.0056789   |    0.0057     |      0.01     |    5.68e-03   |      0.57%    |
+|   0.056789    |    0.057      |      0.06     |    5.68e-02   |      5.68%    |
+|   0.56789     |    0.57       |      0.57     |    5.68e-01   |     56.79%    |
+|   5.6789      |    5.7        |      5.68     |    5.68e+00   |    567.89%    |
+|  56.789       |    5.7e+01    |     56.79     |    5.68e+01   |   5678.90%    |
++---------------+---------------+---------------+---------------+---------------+
 ```
-* **`'{<float>:g}'` is `'{<float>:.6}'` with stripped zeros, exponent starting at `'1e+06'`.**
-* **When both rounding up and rounding down are possible, the one that returns result with even last digit is chosen. That makes `'{6.5:.0f}'` a `'6'` and `'{7.5:.0f}'` an `'8'`.**
-* **This rule only effects numbers that can be represented exactly by a float (`.5`, `.25`, …).**
+* **`'{<num>:g}'` is `'{<float>:.6}'` that strips `'.0'` and has exponent starting at `'1e+06'`.**
+* **When both rounding up and rounding down are possible, the one that returns result with even last digit is chosen. Hence `'{6.5:.0f}'` becomes a `'6'`, while `'{7.5:.0f}'` an `'8'`.**
+* **The last rule only effects numbers that can be represented exactly by a float (`.5`, `.25`, …).**
 
 ### Ints
 ```python
-{90:c}                                   # Converts 90 to Unicode character 'Z'.
-{90:b}                                   # Converts 90 to binary number '1011010'.
-{90:X}                                   # Converts 90 to hexadecimal number '5A'.
+{90:x}                                  # Converts 90 to hexadecimal number '5a'.
+{90:b}                                  # Converts 90 to binary number '1011010'.
+{90:c}                                  # Converts 90 to Unicode character 'Z'.
 ```
 
 
 Numbers
 -------
 ```python
-<int>      = int(<float/str/bool>)             # A whole number. Floats get truncated.
-<float>    = float(<int/str/bool>)             # A 64-bit decimal. Also <float>e±<int>.
-<complex>  = complex(real=0, imag=0)           # Complex number. Also <float>±<float>j.
-<Fraction> = fractions.Fraction(<int>, <int>)  # `Fraction(1, 2) / 3 == Fraction(1, 6)`.
-<Decimal>  = decimal.Decimal(<str/int/tuple>)  # `Decimal((1, (2, 3), 4)) == -230_000`.
+<integer> = int(<float/str/bool>)             # A whole number. Truncates floats.
+<float>   = float(<integer/str/bool>)         # 8-byte decimal. Also <fl>e±<int>.
+<complex> = complex(real=0, imag=0)           # Complex number. Also <fl> ± <fl>j.
+<Fract>   = fractions.Fraction(numr, denom)   # `<Fraction> = <Fraction> / <int>`.
+<Decimal> = decimal.Decimal(<str/int/tup>)    # `Decimal((1, (2,), 3)) == -2000`.
 ```
 * **`'int(<str>)'` and `'float(<str>)'` raise ValueError exception if string is malformed.**
 * **Decimal objects store numbers exactly, unlike most floats where `'1.1 + 2.2 != 3.3'`.**
-* **Floats can be compared with: `'math.isclose(<float>, <float>, rel_tol=1e-09)'`.**
+* **Floats can be compared with: `'math.isclose(<float>, <float>, rel_tol=1e-9)'`.**
 * **Precision of decimal operations is set with: `'decimal.getcontext().prec = <int>'`.**
-* **Bools can be used anywhere ints can, because bool is a subclass of int: `'True + 1 == 2'`.**
+* **Bools can be used anywhere ints can, since bool is a subclass of int: `'True + 1 == 2'`.**
 
-### Built-in Functions
+### Built-in
 ```python
-<num> = pow(<num>, <num>)                      # E.g. `pow(2, 3) == 2 ** 3 == 8`.
-<num> = abs(<num>)                             # E.g. `abs(complex(3, 4)) == 5`.
-<num> = round(<num> [, ±ndigits])              # E.g. `round(123.45, -1) == 120`.
-<num> = min(<coll_of_nums>)                    # Also max(<num>, <num> [, ...]).
-<num> = sum(<coll_of_nums>)                    # Also math.prod(<coll_of_nums>).
+<num> = abs(<num>)                            # E.g. `abs(-50) == abs(50) == 50`.
+<num> = pow(<num>, <num>)                     # E.g. `pow(3, 4) == 3 ** 4 == 81`.
+<num> = round(<num> [, ndigits])              # E.g. `round(123.45, -1) == 120`.
+<num> = min(<coll_of_nums>)                   # Also `max(<num>, <num> [, ...])`.
+<num> = sum(<coll_of_nums>)                   # Also `math.prod(<coll_of_nums>)`.
 ```
 
 ### Math
 ```python
-from math import floor, ceil, trunc            # Funcs that convert floats to ints.
-from math import pi, inf, nan, isnan           # `inf*0` and `nan+1` are both nan.
-from math import sqrt, factorial               # `sqrt(-1)` raises ValueError excp.
-from math import sin, cos, tan                 # Also: degrees, radians, asin, etc.
-from math import log, log10, log2              # Base can be passed via second arg.
+import math as mt
+<num> = mt.pi/inf/nan                         # `inf*0` and `nan+1` return `nan`.
+<num> = mt.sqrt/factorial(<num>)              # `sqrt(-1)` will raise ValueError.
+<num> = mt.sin/cos/tan(<num>)                 # Also degrees, radians, asin, etc.
+<num> = mt.log/log10/log2(<num>)              # Log() can accept 'base' argument.
 ```
 
 ### Statistics
 ```python
-from statistics import mean, median, mode      # Mode returns most common element.
-from statistics import variance, stdev         # Also `cuts = quantiles(data, n)`.
+import statistics as st
+<obj>  = st.mean/median(<coll>)               # Mode returns most common element.
+<num>  = st.variance/stdev(<coll>)            # Estimates values from the sample.
+<list> = st.quantiles(<coll>, n=4)            # Estimates cut points from sample.
 ```
 
 ### Random
 ```python
-from random import random, randint, uniform    # Also: gauss, choice, shuffle, etc.
+import random as rd
+<num> = rd.random()                           # Selects random float from [0, 1).
+<num> = rd.randint/uniform(a, b)              # Selects an int/float from [a, b].
+<num> = rd.gauss(mean, stdev)                 # Also triangular(low, high, mode).
+<obj> = rd.choice(<sequence>)                 # Doesn't mutate. Also sample(p, n).
+rd.shuffle(<list>)                            # Works with all mutable sequences.
 ```
 
+### Hex, Bin
 ```python
-<float> = random()                             # Selects random float from [0, 1).
-<num>   = randint/uniform(a, b)                # Selects an int/float from [a, b].
-<float> = gauss(mean, stdev)                   # Also triangular(low, high, mode).
-<el>    = choice(<sequence>)                   # Doesn't modify. Also sample(p, n).
-shuffle(<list>)                                # Works with all mutable sequences.
+<int> = 0x<hex>                               # E.g. `0xFf == 255`. Also 0b<bin>.
+<int> = int('±<hex>', 16)                     # Also int('±0x<hex>/±0b<bin>', 0).
+<str> = hex(<int>)                            # Returns '[-]0x<hex>'. Also bin().
 ```
 
-### Hexadecimal Numbers
+### Bitwise
 ```python
-<int> = 0x<hex>                                # E.g. `0xFf == 255`. Also 0b<bin>.
-<int> = int('±<hex>', 16)                      # Also int('±0x<hex>/±0b<bin>', 0).
-<str> = hex(<int>)                             # Returns '[-]0x<hex>'. Also bin().
-```
-
-### Bitwise Operators
-```python
-<int> = <int> & <int>                          # E.g. `0b1100 & 0b1010 == 0b1000`.
-<int> = <int> | <int>                          # E.g. `0b1100 | 0b1010 == 0b1110`.
-<int> = <int> ^ <int>                          # E.g. `0b1100 ^ 0b1010 == 0b0110`.
-<int> = <int> << n_bits                        # E.g. `0b1111 << 4 == 0b11110000`.
-<int> = ~<int>                                 # E.g. `~0b1 == -(0b1+1) == -0b10`.
+<int> = <int> & <int>                         # E.g. `0b1100 & 0b1010 == 0b1000`.
+<int> = <int> | <int>                         # E.g. `0b1100 | 0b1010 == 0b1110`.
+<int> = <int> ^ <int>                         # E.g. `0b1100 ^ 0b1010 == 0b0110`.
+<int> = <int> << n_bits                       # E.g. `0b1111 << 4 == 0b11110000`.
+<int> = ~<int>                                # E.g. `~100 == -(100+1) == -101`.
 ```
 
 
@@ -590,24 +587,24 @@ import itertools as it
 
 Datetime
 --------
-**Provides 'date', 'time', 'datetime' and 'timedelta' classes. All are immutable and hashable.**
+**Module that provides date, time and datetime objects.**
 
 ```python
 # $ pip3 install python-dateutil
-from datetime import date, time, datetime, timedelta, timezone
+from datetime import *
 import zoneinfo, dateutil.tz
 ```
 
 ```python
-<D>  = date(year, month, day)               # Accepts valid dates between AD 1 and AD 9999.
-<T>  = time(hour=0, minute=0, second=0)     # Also: `microsecond=0, tzinfo=None, fold=0`.
-<DT> = datetime(year, month, day, hour=0)   # Also: `minute=0, second=0, microsecond=0, …`.
-<TD> = timedelta(weeks=0, days=0, hours=0)  # Also: `minutes=0, seconds=0, microseconds=0`.
+<D>  = date(year, month, day)               # Only accepts valid dates between AD 1 and 9999.
+<T>  = time(hour=0, minute=0, second=0)     # Accepts `microsecond=0, tzinfo=None, fold=0`.
+<DT> = datetime(year, month, day, hour=0)   # Accepts `minute=0, second=0, microsecond=0, …`.
+<TD> = timedelta(weeks=0, days=0, hours=0)  # Accepts `minutes=0, seconds=0, microseconds=0`.
 ```
-* **Times and datetimes that have defined timezone are called aware and ones that don't, naive. If time or datetime object is naive, it is presumed to be in the system's timezone!**
+* **Times and datetimes that have defined timezone are called _aware_ and ones that don't, _naive_. If time or datetime object is naive, it is presumed to be in the system's timezone.**
 * **`'fold=1'` means the second pass in case of time jumping back (usually for one hour).**
-* **Timedelta normalizes arguments to ±days, seconds (< 86 400) and microseconds (< 1M). Its str() method returns `'[±D, ]H:MM:SS[.…]'` and total_seconds() a float of all seconds.**
-* **Use `'<D/DT>.weekday()'` to get the day of the week as an integer, with Monday being 0.**
+* **Timedelta normalizes arguments to ±days, seconds (< 86 400) and microseconds (< 1M). Its str() method returns `'[±D, ]H:MM:SS[.…]'` and total_seconds() a float of seconds.**
+* **Use `'<D/DT>.weekday()'` to get the day of the week as an int, with Monday being 0.**
 
 ### Now
 ```python
@@ -616,66 +613,66 @@ import zoneinfo, dateutil.tz
 ```
 * **To extract time use `'<DTn>.time()'`, `'<DTa>.time()'` or `'<DTa>.timetz()'`.**
 
-### Timezones
+### Timezone
 ```python
 <tzinfo> = timezone.utc                     # Coordinated universal time. London without DST.
 <tzinfo> = timezone(<timedelta>)            # Timezone with fixed offset from universal time.
 <tzinfo> = dateutil.tz.tzlocal()            # Local timezone with dynamic offset from the UTC.
 <tzinfo> = zoneinfo.ZoneInfo('<iana_key>')  # 'Continent/City_Name' zone with dynamic offset.
-<DTa>    = <DT>.astimezone([<tzinfo>])      # Converts DT to the passed or local fixed zone.
+<DTa>    = <DT>.astimezone(<tzinfo>)        # Converts to the passed or local fixed timezone.
 <Ta/DTa> = <T/DT>.replace(tzinfo=<tzinfo>)  # Changes the timezone object without conversion.
 ```
-* **Timezones returned by tzlocal(), ZoneInfo() and implicit local timezone of naive objects have offsets that vary through time due to DST and historical changes of the base offset.**
+* **Timezones returned by tzlocal(), ZoneInfo(), and implicit local timezone of naive objects have offsets that vary through time due to DST and historical changes of the base offset.**
 * **To get ZoneInfo() to work on Windows run `'> pip3 install tzdata'`.**
 
 ### Encode
 ```python
-<D/T/DT> = D/T/DT.fromisoformat(<str>)      # Object from an ISO string. Raises ValueError.
-<DT>     = DT.strptime(<str>, '<format>')   # Naive or aware datetime from a custom string.
-<D/DTn>  = D/DT.fromordinal(<int>)          # D or DT from days since the Gregorian NYE 1.
-<DTn>    = DT.fromtimestamp(<float>)        # Local naive DT from seconds since the Epoch.
-<DTa>    = DT.fromtimestamp(<float>, <tz>)  # Aware datetime from seconds since the Epoch.
+<D/T/DT> = D/T/DT.fromisoformat(<str>)      # Object from the ISO string. Raises ValueError.
+<DT>     = DT.strptime(<str>, '<format>')   # Naive or aware datetime from the custom string.
+<D/DTn>  = D/DT.fromordinal(<int>)          # Date or DT from days since the Gregorian NYE 1.
+<DTn>    = DT.fromtimestamp(<float>)        # A local naive DT from seconds since the epoch.
+<DTa>    = DT.fromtimestamp(<float>, <tz>)  # An aware datetime from seconds since the epoch.
 ```
 * **ISO strings come in following forms: `'YYYY-MM-DD'`, `'HH:MM:SS.mmmuuu[±HH:MM]'`, or both separated by an arbitrary character. All parts following the hours are optional.**
-* **Python uses the Unix Epoch: `'1970-01-01 00:00 UTC'`, `'1970-01-01 01:00 CET'`, ...**
+* **Python uses the Unix epoch: `'1970-01-01 00:00 UTC'`, `'1970-01-01 01:00 CET'`, ...**
 
 ### Decode
 ```python
 <str>    = <D/T/DT>.isoformat(sep='T')      # Also `timespec='auto/hours/minutes/seconds/…'`.
 <str>    = <D/T/DT>.strftime('<format>')    # Returns custom string representation of object.
 <int>    = <D/DT>.toordinal()               # Days since NYE 1, ignoring DT's time and zone.
-<float>  = <DTn>.timestamp()                # Seconds since the Epoch, from local naive DT.
-<float>  = <DTa>.timestamp()                # Seconds since the Epoch, from aware datetime.
+<float>  = <DTn>.timestamp()                # Seconds since the epoch from a local naive DT.
+<float>  = <DTa>.timestamp()                # Seconds since the epoch from an aware datetime.
 ```
 
 ### Format
 ```python
->>> dt = datetime.strptime('2025-08-14 23:39:00.00 +0200', '%Y-%m-%d %H:%M:%S.%f %z')
->>> dt.strftime("%dth of %B '%y (%a), %I:%M %p %Z")
+>>> dta = datetime.strptime('2025-08-14 23:39:00.00 +0200', '%Y-%m-%d %H:%M:%S.%f %z')
+>>> dta.strftime("%dth of %B '%y (%a), %I:%M %p %Z")
 "14th of August '25 (Thu), 11:39 PM UTC+02:00"
 ```
 * **`'%z'` accepts `'±HH[:]MM'` and returns `'±HHMM'` or empty string if object is naive.**
-* **`'%Z'` accepts `'UTC/GMT'` and local timezone's code and returns timezone's name, `'UTC[±HH:MM]'` if timezone is nameless, or an empty string if object is naive.**
+* **`'%Z'` accepts `'UTC'`, `'GMT'` or local timezone's code and returns timezone's name, `'UTC[±HH:MM]'` if timezone is nameless, or an empty string if object is naive.**
 
 ### Arithmetics
 ```python
-<bool>   = <D/T/DTn> > <D/T/DTn>            # Ignores time jumps (fold attribute). Also `==`.
-<bool>   = <DTa>     > <DTa>                # Ignores time jumps if they share tzinfo object.
-<TD>     = <D/DTn>   - <D/DTn>              # Ignores jumps. Convert to UTC for actual delta.
-<TD>     = <DTa>     - <DTa>                # Ignores jumps if they share the tzinfo object.
-<D/DT>   = <D/DT>    ± <TD>                 # Returned datetime can fall into a missing hour.
-<TD>     = <TD>      * <float>              # Also `<TD> = <TD> ± <TD>`, `<TD> = abs(<TD>)`.
-<float>  = <TD>      / <TD>                 # Calling divmod(<TD>, <TD>) returns int and TD.
+<bool>  =  <D/DTn>  >  <D/DTn>              # Ignores time jumps (fold attribute). Also `==`.
+<bool>  =  <DTa>    >  <DTa>                # Ignores time jumps if they share tzinfo object.
+<TD>    =  <D/DTn>  -  <D/DTn>              # Ignores jumps. Convert to UTC for actual delta.
+<TD>    =  <DTa>    -  <DTa>                # Ignores jumps if they share the tzinfo object.
+<D/DT>  =  <D/DT>   ±  <TD>                 # Returned datetime can fall into a missing hour.
+<TD>    =  <TD>     ±  <TD>                 # Also `<TD> = abs(<TD>)`, `<num> = <TD> / <TD>`.
 ```
 
 
 Function
 --------
 **Independent block of code that returns a value when called.**
+
 ```python
-def <func_name>(<nondefault_args>): ...                  # E.g. `def func(x, y): ...`.
-def <func_name>(<default_args>): ...                     # E.g. `def func(x=0, y=0): ...`.
-def <func_name>(<nondefault_args>, <default_args>): ...  # E.g. `def func(x, y=0): ...`.
+def my_func(<nondefault_args>): ...                   # E.g. `my_func(x, y):`.
+def my_func(<default_args>): ...                      # E.g. `my_func(x=0, y=0):`.
+def my_func(<nondef_args>, <def_args>): ...           # E.g. `my_func(x, y=0):`.
 ```
 * **Function returns None if it doesn't encounter the `'return <object/expr>'` statement.**
 * **Run `'global <var_name>'` inside the function before assigning to the global variable.**
@@ -685,15 +682,15 @@ def <func_name>(<nondefault_args>, <default_args>): ...  # E.g. `def func(x, y=0
 ### Function Call
 
 ```python
-<obj> = <function>(<positional_args>)                    # E.g. `func(0, 0)`.
-<obj> = <function>(<keyword_args>)                       # E.g. `func(x=0, y=0)`.
-<obj> = <function>(<positional_args>, <keyword_args>)    # E.g. `func(0, y=0)`.
+<obj> = <func>(<positional_args>)                     # E.g. `my_func(0, 0)`.
+<obj> = <func>(<keyword_args>)                        # E.g. `my_func(x=0, y=0)`.
+<obj> = <func>(<pos_args>, <key_args>)                # E.g. `my_func(0, y=0)`.
 ```
 
 
-Splat Operator
---------------
-**Splat expands a collection into positional arguments, while splatty-splat expands a dictionary into keyword arguments.**
+Splat
+-----
+**Splat operator, i.e. `'*'`, expands collection into positional arguments, while splatty-splat, i.e. `'**'`, expands a dictionary into keyword arguments.**
 ```python
 args, kwargs = (1, 2), {'z': 3}
 func(*args, **kwargs)
@@ -704,11 +701,11 @@ func(*args, **kwargs)
 func(1, 2, z=3)
 ```
 
-### Inside Function Definition
+### Inside Function Def
 **Splat combines zero or more positional arguments into a tuple, while splatty-splat combines zero or more keyword arguments into a dictionary.**
 ```python
-def add(*a):
-    return sum(a)
+def add(*args):
+    return sum(args)
 ```
 
 ```python
@@ -716,27 +713,27 @@ def add(*a):
 6
 ```
 
-#### Allowed compositions of arguments and the ways they can be called:
 ```text
-+---------------------------+--------------+--------------+----------------+
-|                           |  func(1, 2)  | func(1, y=2) | func(x=1, y=2) |
-+---------------------------+--------------+--------------+----------------+
-| func(x, *args, **kwargs): |     yes      |     yes      |      yes       |
-| func(*args, y, **kwargs): |              |     yes      |      yes       |
-| func(*, x, **kwargs):     |              |              |      yes       |
-+---------------------------+--------------+--------------+----------------+
++-------------------------+--------------+--------------+------------+
+|                         | fn(x=1, y=2) |  fn(1, y=2)  |  fn(1, 2)  |
++-------------------------+--------------+--------------+------------+
+| fn(x, *args, **kwargs): |     yes      |     yes      |    yes     |
+| fn(*args, y, **kwargs): |     yes      |     yes      |            |
+| fn(*, x, **kwargs):     |     yes      |              |            |
++-------------------------+--------------+--------------+------------+
 ```
 
-### Other Uses
+### Collection Unpacking
 ```python
-<list>  = [*<collection> [, ...]]  # Or: list(<coll>) [+ ...]
-<tuple> = (*<collection>, [...])   # Or: tuple(<coll>) [+ ...]
-<set>   = {*<collection> [, ...]}  # Or: set(<coll>) [| ...]
-<dict>  = {**<dict> [, ...]}       # Or: <dict> | ...
+head, *body, tail = <collection>    # Head or tail can be omitted.
 ```
 
+### Inside Coll Literals
 ```python
-head, *body, tail = <collection>   # Head or tail can be omitted.
+<list>  = [*<coll> [, ...]]         # Same as `list(<coll>) [+ ...]`.
+<tuple> = (*<coll>, [...])          # Same as `tuple(<coll>) [+ ...]`.
+<set>   = {*<coll> [, ...]}         # Same as `set(<coll>) [| ...]`.
+<dict>  = {**<dict> [, ...]}        # Last dict has priority. Also |.
 ```
 
 
@@ -744,21 +741,21 @@ Inline
 ------
 ### Lambda
 ```python
-<func> = lambda: <return_value>                     # A single statement function.
-<func> = lambda <arg_1>, <arg_2>: <return_value>    # Also allows default arguments.
+<func> = lambda: <return_val>                     # A single statement function.
+<func> = lambda <arg> [, ...]: <return_val>       # Also allows default arguments.
 ```
 
 ### Comprehensions
 ```python
-<list> = [i+1 for i in range(10)]                   # Returns `[1, 2, 3, 4, ..., 10]`.
-<iter> = (i for i in range(10) if i > 5)            # Returns `iter([6, 7, 8, 9])`.
-<set>  = {i+5 for i in range(10)}                   # Returns `{5, 6, 7, 8, ..., 14}`.
-<dict> = {i: i*2 for i in range(1, 10)}             # Returns `{1: 2, 2: 4, ..., 9: 18}`.
+<list> = [i+1 for i in range(5)]                  # Returns `[1, 2, 3, 4, 5]`.
+<iter> = (i for i in range(10) if i > 5)          # Returns `iter([6, 7, 8, 9])`.
+<set>  = {i+5 for i in range(5)}                  # Returns `{5, 6, 7, 8, 9}`.
+<dict> = {i: i**2 for i in range(1, 4)}           # Returns `{1: 1, 2: 4, 3: 9}`.
 ```
 
 ```python
->>> [l+r for l in 'abc' for r in 'abc']             # Inner loop is on the right side.
-['aa', 'ab', 'ac', ..., 'cc']
+>>> [l+r for l in 'abc' for r in '123']           # Inner loop is on right side.
+['a1', 'a2', 'a3', ..., 'c3']
 ```
 
 ### Map, Filter, Reduce
@@ -767,74 +764,74 @@ from functools import reduce
 ```
 
 ```python
-<iter> = map(lambda x: x + 1, range(10))            # Returns `iter([1, 2, ..., 10])`.
-<iter> = filter(lambda x: x > 5, range(10))         # Returns `iter([6, 7, 8, 9])`.
-<obj>  = reduce(lambda out, x: out + x, range(10))  # Returns 45. Accepts 'initial'.
+<iter> = map(lambda x: x + 1, range(5))           # Returns `iter([1, 2, 3, 4, 5])`.
+<iter> = filter(lambda x: x > 5, range(10))       # Returns `iter([6, 7, 8, 9])`.
+<obj>  = reduce(lambda out, x: out+x, range(5))   # Returns 10. Accepts 'initial'.
 ```
 
 ### Any, All
 ```python
-<bool> = any(<collection>)                          # Is `bool(<el>)` True for any el?
-<bool> = all(<collection>)                          # True for all? Also True if empty.
+<bool> = any(<collection>)                        # Is bool(<el>) True for any el?
+<bool> = all(<collection>)                        # Is it True for all (or empty)?
 ```
 
-### Conditional Expression
+### Conditional Exp
 ```python
-<obj> = <exp> if <condition> else <exp>             # Only one expression is evaluated.
+<obj> = <exp> if <condition> else <exp>           # Evaluates only one expression.
 ```
 
 ```python
->>> [i if i else 'zero' for i in (0, 1, 2, 3)]      # `any([0, '', [], None]) == False`.
-['zero', 1, 2, 3]
+>>> [i if i else 'zero' for i in (0, 1, 2)]       # `any(['', [], None])` is False.
+['zero', 1, 2]
 ```
 
 ### And, Or
 ```python
-<obj> = <exp> and <exp> [and ...]                   # Returns first false or last obj.
-<obj> = <exp> or <exp> [or ...]                     # Returns first true or last obj.
+<obj> = <exp> and <exp> [and ...]                 # Returns first false or last obj.
+<obj> = <exp> or <exp> [or ...]                   # Returns first true or last obj.
 ```
 
 ### Walrus Operator
 ```python
->>> [i for ch in '0123' if (i := int(ch)) > 0]      # Assigns to var in mid-sentence.
+>>> [i for ch in '0123' if (i := int(ch))]        # Assigns to var in mid-sentence.
 [1, 2, 3]
 ```
 
 ### Named Tuple, Enum, Dataclass
 ```python
 from collections import namedtuple
-Point = namedtuple('Point', 'x y')                  # Creates tuple's subclass.
-point = Point(0, 0)                                 # Returns its instance.
+Point = namedtuple('Point', 'x y')                # Creates tuple's subclass.
+point = Point(0, 0)                               # Returns its instance.
 
 from enum import Enum
-Direction = Enum('Direction', 'N E S W')            # Creates an enumeration.
-direction = Direction.N                             # Returns its member.
+Direction = Enum('Direction', 'N E S W')          # Creates an enumeration.
+direction = Direction.N                           # Returns its member.
 
 from dataclasses import make_dataclass
-Player = make_dataclass('Player', ['loc', 'dir'])   # Creates a normal class.
-player = Player(point, direction)                   # Returns its instance.
+Player = make_dataclass('Player', ['p', 'd'])     # Creates a normal class.
+player = Player(point, direction)                 # Returns its instance.
 ```
 
 
-Imports
--------
+Import
+------
 **Mechanism that makes code in one file available to another file.**
 
 ```python
-import <module>                # Imports a built-in or '<module>.py'.
-import <package>               # Imports a built-in or '<package>/__init__.py'.
-import <package>.<module>      # Imports a built-in or '<package>/<module>.py'.
+import <module>                      # Imports a built-in module or `<module>.py`.
+import <package>                     # Built-in package or `<package>/__init__.py`.
+import <package>.<module>            # Package's module or `<package>/<module>.py`.
+from <pkg/mod>[.…] import <obj>      # Imports a module, class, func or variable.
 ```
-* **Package is a collection of modules, but it can also define its own functions, classes, etc.**
-* **On a filesystem this corresponds to a directory of Python files with an optional init script.**
-* **Running `'import <package>'` does not automatically provide access to the package's modules unless they are explicitly imported in the `'<package>/__init__.py'` script.**
-* **Directory of the file that is passed to python command serves as a root of local imports.**
-* **For relative imports use `'from .[…][<pkg/module>[.…]] import <obj>'`.**
+* **Package is a collection of modules, but it can also define its own functions, variables, etc. On a filesystem this corresponds to a directory of Python files with an optional init script.**
+* **`'import <package>'` only exposes modules that are imported inside `'__init__.py'`.**
+* **Directory of the file that is passed to python command serves as the root of local imports.**
+* **Use relative imports, i.e. `'from .[…][<pkg/mod>[.…]] import <obj>'`, if project has scattered entry points. Another option is to install the whole project by moving its code into 'src' dir, adding ['pyproject.toml'](https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#basic-information) to its root, and running `'$ pip3 install -e .'`.**
 
 
 Closure
 -------
-**We have/get a closure in Python when a nested function references a value of its enclosing function and then the enclosing function returns its nested function.**
+**We have/get a closure in Python when a nested function references a value of its enclosing function and then the enclosing function returns its nested function (any value that is ref&shy;erenced from within multiple nested functions gets shared).**
 
 ```python
 def get_multiplier(a):
@@ -844,29 +841,28 @@ def get_multiplier(a):
 ```
 
 ```python
->>> multiply_by_3 = get_multiplier(3)
->>> multiply_by_3(10)
+>>> mul_by_3 = get_multiplier(3)
+>>> mul_by_3(10)
 30
 ```
-* **Any value that is referenced from within multiple nested functions gets shared.**
 
 ### Partial
+**Partial transforms a function by storing some (or all) of its arguments. It is useful when a function needs to be passed as an argument, e.g. `'collections.defaultdict(<func>)'`, `'iter(<func>, to_exc)'` and `'dataclasses.field(default_factory=<func>)'`.**
+
 ```python
-from functools import partial
-<function> = partial(<function> [, <arg_1> [, ...]])
+def mul(a, b):
+    return a * b
 ```
 
 ```python
->>> def multiply(a, b):
-...     return a * b
->>> multiply_by_3 = partial(multiply, 3)
->>> multiply_by_3(10)
+>>> import functools as ft
+>>> mul_by_3 = ft.partial(mul, 3)
+>>> mul_by_3(10)
 30
 ```
-* **Partial is also useful in cases when a function needs to be passed as an argument because it enables us to set its arguments beforehand (`'collections.defaultdict(<func>)'`, `'iter(<func>, to_exc)'` and `'dataclasses.field(default_factory=<func>)'`).**
 
 ### Non-Local
-**If variable is being assigned to anywhere in the scope, it is regarded as a local variable, unless it is declared as a 'global' or a 'nonlocal'.**
+**If variable is being assigned to anywhere in the scope (i.e., body of a function), it is treated as&nbsp;a local variable unless it is declared `'global'` or `'nonlocal'` before its first usage.**
 
 ```python
 def get_counter():
@@ -891,12 +887,12 @@ Decorator
 
 ```python
 @decorator_name
-def function_that_gets_passed_to_decorator():
+def func_that_is_passed_to_dec():
     ...
 ```
 
-### Debugger Example
-**Decorator that prints function's name every time _that_ function is called.**
+### Debugger
+**Prints function's name every time function is called. It uses `'@wraps'` decorator to move the&nbsp;metadata from func() into out(). Without it, `'add.__name__'` would return `'out'`.**
 
 ```python
 from functools import wraps
@@ -912,10 +908,9 @@ def debug(func):
 def add(x, y):
     return x + y
 ```
-* **Wraps is a helper decorator that copies the metadata of the passed function (func) to the function it is decorating (out). Without it, `'add.__name__'` would return `'out'`.**
 
 ### Cache
-**Decorator that caches function's return values. All function's arguments must be hashable.**
+**Stores function's return values and reuses them later. To clear stored return values run `'<func>.cache_clear()'`, or use `'@lru_cache(maxsize=<int>)'` decorator instead.**
 
 ```python
 from functools import cache
@@ -924,11 +919,11 @@ from functools import cache
 def fibonacci(n):
     return n if n < 2 else fibonacci(n-2) + fibonacci(n-1)
 ```
-* **Potential problem with cache is that it can grow indefinitely. To clear stored values run `'<func>.cache_clear()'`, or use `'@lru_cache(maxsize=<int>)'` decorator instead.**
-* **CPython interpreter limits recursion depth to 3000 by default. To increase the limit run `'sys.setrecursionlimit(<int>)'`.**
+* **CPython interpreter limits recursion depth to 3000 by default.**
+* **To increase this limit run `'sys.setrecursionlimit(<int>)'`.**
 
-### Parametrized Decorator
-**A decorator that accepts arguments and returns a normal decorator that accepts a function.**
+### Debug with Args
+**Decorator that prints function's name and optionally also it's result.**
 ```python
 from functools import wraps
 
@@ -936,9 +931,11 @@ def debug(print_result=False):
     def decorator(func):
         @wraps(func)
         def out(*args, **kwargs):
-            result = func(*args, **kwargs)
-            print(func.__name__, result if print_result else '')
-            return result
+            print(func.__name__)
+            res = func(*args, **kwargs)
+            if print_result:
+                print(res)
+            return res
         return out
     return decorator
 
@@ -946,7 +943,7 @@ def debug(print_result=False):
 def add(x, y):
     return x + y
 ```
-* **Using only `'@debug'` to decorate the add() function would not work here, because debug would then receive the add() function as a 'print_result' argument. Decorators can how&shy;ever manually check if the argument they received is a function and act accordingly.**
+* **Using `'@debug'` without arguments won't work here because add() is then passed via&nbsp;'print_result' argument. To fix this issue use `'def debug(fn=None, *, ...)'` in&nbsp;def&nbsp;and `'return decorator(fn) if fn else decorator'` as the last line.**
 
 
 Class
@@ -973,28 +970,29 @@ class MyClass:
 >>> obj.a, str(obj), repr(obj)
 (1, '1', 'MyClass(1)')
 ```
-* **Methods whose names start and end with two underscores are called special methods. They are executed when object is passed to a built-in function or used as an operand, for&nbsp;example, `'print(a)'` calls `'a.__str__()'` and `'a + b'` calls `'a.__add__(b)'`.**
-* **Methods decorated with `'@staticmethod'` receive neither 'self' nor 'cls' argument.**
-* **Return value of str() special method should be readable and of repr() unambiguous. If only repr() is defined, it will also be used for str().**
+* **Methods whose names start and end with two underscores are called special methods.**
+* **They are executed when object is passed to a built-in function or used as an operand. For&nbsp;example, `'print(a)'` calls `'a.__str__()'` and `'a + b'` calls `'a.__add__(b)'`.**
+* **See module [operator](#operator) to get names of all special methods that are called by operators.**
+* **Methods that are decorated with `'@staticmethod'` receive neither 'self' nor 'cls' arg.**
+* **Return value of str() special method should be readable and of repr() unambiguous.<br>All calls to str() special method are dispatched to repr() when only repr() is provided.**
 
-#### Expressions that call object's str() special method:
+#### Expressions that call str() special method:
 ```python
-print(obj)
 f'{obj}'
-logging.warning(obj)
-csv.writer(<file>).writerow([obj])
+str(obj)
+print(obj)
 ```
 
-#### Expressions that call object's repr() special method:
+#### Expressions that call repr() special method:
 ```python
-print/str/repr([obj])
-print/str/repr({obj: obj})
 f'{obj!r}'
-Z = make_dataclass('Z', ['a']); print/str/repr(Z(obj))
+str/repr/print([obj])
+str/repr/print({obj: obj})
+str/repr/print(MyDataClass(obj))
 ```
 
 ### Subclass
-* **Inheritance is a mechanism that enables a class to extend some other class (that is, subclass to extend its parent), and by doing so inherit all of its methods and attributes.**
+* **Inheritance is a mechanism that enables a class to extend some other class (i.e. sub&shy;class&nbsp;to extend its parent) and by doing so inherit all of its methods and attributes.**
 * **Subclass can then add its own methods and attributes or override inherited ones by reusing their names.**
 
 ```python
@@ -1015,42 +1013,44 @@ class Employee(Person):
 ```
 
 ```python
->>> people = {Person('Ann'), Employee('Bob', 0)}
+>>> people = [Person('Bob'), Employee('Ann', 0)]
 >>> sorted(people)
-[Person('Ann'), Employee('Bob', 0)]
+[Employee('Ann', 0), Person('Bob')]
 ```
 
 ### Type Annotations
-* **They add type hints to variables, arguments and functions (`'def f() -> <type>:'`).**
-* **Hints are used by type checkers like [mypy](https://pypi.org/project/mypy/), data validation libraries such as [Pydantic](https://pypi.org/project/pydantic/) and lately also by [Cython](https://pypi.org/project/Cython/) compiler. However, they are not enforced by CPython interpreter.**
+**They are used by type checkers like [mypy](https://pypi.org/project/mypy/) and [Pydantic](https://pypi.org/project/pydantic/), however they are not enforced by CPython interpreter. To annotate a function use `'def f(a: int = 0) -> int: ...'`.**
 ```python
-from collections import abc
+from collections.abc import *
 
 <name>: <type> [| ...] [= <obj>]
-<name>: list/set/abc.Iterable/abc.Sequence[<type>] [= <obj>]
+<name>: list/set/Iterable/Sequence[<type>] [= <obj>]
 <name>: tuple/dict[<type>, ...] [= <obj>]
 ```
 
 ### Dataclass
-**Decorator that uses class variables to generate init(), repr() and eq() special methods.**
+**It uses class variables to generate init(), repr() and eq() special methods.**
 ```python
-from dataclasses import dataclass, field, make_dataclass
+import dataclasses as dc
+```
 
-@dataclass(order=False, frozen=False)
-class <class_name>:
+```python
+@dc.dataclass(order=False, frozen=False)
+class MyClass:
     <attr_name>: <type>
-    <attr_name>: <type> = <default_value>
-    <attr_name>: list/dict/set = field(default_factory=list/dict/set)
+    <attr_name>: <type> = <obj>
+    <attr_name>: list = dc.field(default_factory=list)
 ```
 * **Objects can be made [sortable](#sortable) with `'order=True'` and immutable with `'frozen=True'`.**
-* **For object to be [hashable](#hashable), all attributes must be hashable and 'frozen' must be True.**
-* **Function field() is needed because `'<attr_name>: list = []'` would make a list that is shared among all instances. Its 'default_factory' argument accepts any [callable](#callable) object.**
-* **For attributes of arbitrary type use `'typing.Any'`.**
+* **For object to be [hashable](#hashable), all attributes must be hashable and `'frozen'` must be `'True'`.**
+* **Function field() is needed because `'<attr_name>: list = []'` would make a list that is&nbsp;shared among all instances. Its 'default_factory' argument accepts any [callable](#callable) object.**
+* **For attributes and arguments of arbitrary type use `'<attr_name>: typing.Any'`.**
 
+#### Inline:
 ```python
-P = make_dataclass('P', ['x', 'y'])
-P = make_dataclass('P', [('x', float), ('y', float)])
-P = make_dataclass('P', [('x', float, 0), ('y', float, 0)])
+P = dc.make_dataclass('P', ['x', 'y'])
+P = dc.make_dataclass('P', [('x', float), ('y', float)])
+P = dc.make_dataclass('P', [('x', float, 0), ('y', float, 0)])
 ```
 
 ### Property
@@ -1074,13 +1074,11 @@ class Person:
 ```
 
 ### Slots
-**Mechanism that restricts objects to attributes listed in 'slots'.**
+**Mechanism restricting objects to listed attributes.**
 
 ```python
-class MyClassWithSlots:
-    __slots__ = ['a']
-    def __init__(self):
-        self.a = 1
+class Point:
+    __slots__ = ('x', 'y')
 ```
 
 ### Copy
@@ -1092,12 +1090,12 @@ from copy import copy, deepcopy
 
 Duck Types
 ----------
-**A duck type is an implicit type that prescribes a set of special methods. Any object that has those methods defined is considered a member of that duck type.**
+**A duck type is an implicit type that prescribes a set of special methods. Any object that pos&shy;sesses all of the duck type's prescribed methods is considered a member of that duck type.**
 
 ### Comparable
 * **If eq() method is not overridden, it returns `'id(self) == id(other)'`, which is the same as `'self is other'`. That means all user-defined objects compare not equal by default (because id() returns object's memory address that is guaranteed to be unique).**
 * **Only the left side object has eq() method called, unless it returns NotImplemented, in which case the right object is consulted. Result is False if both return NotImplemented.**
-* **Ne() automatically works on any object that has eq() defined.**
+* **Method ne() (called by `'!='`) automatically works on any object that has eq() defined.**
 
 ```python
 class MyComparable:
@@ -1110,8 +1108,8 @@ class MyComparable:
 ```
 
 ### Hashable
-* **Hashable object needs both hash() and eq() methods and its hash value must not change.**
-* **Hashable objects that compare equal must have the same hash value, meaning default hash() that returns `'id(self)'` will not do. That is why Python automatically makes classes unhashable if you only implement eq().**
+* **Hashable object needs hash() and eq() methods and its hash value must never change.**
+* **Hashable objects that compare equal must have the same hash value, meaning default hash() that returns `'id(self)'` will not do. That is why Python automatically makes classes unhashable if you only implement the eq() method.**
 
 ```python
 class MyHashable:
@@ -1129,9 +1127,9 @@ class MyHashable:
 ```
 
 ### Sortable
-* **With 'total_ordering' decorator, you only need to provide eq() and one of lt(), gt(), le() or ge() special methods (used by <, >, <=, >=) and the rest will be automatically generated.**
-* **Functions sorted() and min() only require lt() method, while max() only requires gt(). However, it is best to define them all so that confusion doesn't arise in other contexts.**
-* **When two lists, strings or dataclasses are compared, their values get compared in order until a pair of unequal values is found. The comparison of this two values is then re&shy;turned. The shorter sequence is considered smaller in case of all values being equal.**
+* **With 'total_ordering' decorator, you only need to provide eq() and one of lt(), gt(), le() or ge() special methods (called by <, >, <=, >=) and the rest will be automatically generated.**
+* **Built-in functions sorted() and min() only require lt() method, while max() only requires gt(). However, it's best to define them all so that confusion doesn't arise in other context.**
+* **When two lists, strings, or data classes are compared, their values get compared one by one until a pair of unequal values is found. The comparison of this two values is then re&shy;turned. The shorter sequence is considered smaller in case of all their values being equal.**
 * **To sort collection of strings in proper alphabetical order pass `'key=locale.strxfrm'` to sorted() after running `'locale.setlocale(locale.LC_COLLATE, "en_US.UTF-8")'`.**
 
 ```python
@@ -1152,10 +1150,10 @@ class MySortable:
 ```
 
 ### Iterator
-* **Any object that has methods next() and iter() is an iterator.**
-* **Next() should return next item or raise StopIteration exception.**
-* **Iter() should return unmodified iterator, i.e. the 'self' argument.**
-* **Any object that has iter() method can be used in a for loop.**
+* **Any object that has special methods next() and iter() is an iterator.**
+* **Next() should return the next item or raise StopIteration exception.**
+* **Iter() should return an unmodified iterator, i.e. the 'self' argument.**
+* **Any object that has iter() special method can be used in a for loop.**
 ```python
 class Counter:
     def __init__(self):
@@ -1174,36 +1172,35 @@ class Counter:
 ```
 
 #### Python has many different iterator objects:
-* **Sequence iterators returned by the [iter()](#iterator) function, such as list\_iterator, etc.**
-* **Objects returned by the [itertools](#itertools) module, such as count, repeat and cycle.**
-* **Generators returned by the [generator functions](#generator) and [generator expressions](#comprehensions).**
-* **File objects returned by the [open()](#open) function, etc.**
+* **Sequence iterators returned by the [iter()](#iterator) function, such as 'list\_iterator'.**
+* **Objects returned by the [itertools](#iterator) module, such as count, repeat and cycle.**
+* **Generator objects returned by the generator [functions](#generator) and [expressions](#comprehensions).**
+* **File objects returned by the [open()](#open) function, [SQLite](#sqlite) cursor objects, etc.**
 
 ### Callable
 * **All functions and classes have a call() method that is executed when they are called.**
-* **Use `'callable(<obj>)'` or `'isinstance(<obj>, collections.abc.Callable)'` to check if object is callable. You can also call the object and check if it raised TypeError.**
-* **When this cheatsheet uses `'<function>'` as an argument, it means `'<callable>'`.**
+* **Use `'callable(<obj>)'` or `'isinstance(<obj>, collections.abc.Callable)'` to&nbsp;check if object is callable and `'inspect.signature(<obj>)'` for info about args.**
+* **When this text uses `'<function>'` as an argument, it actually means `'<callable>'`.**
 ```python
 class Counter:
     def __init__(self):
         self.i = 0
-    def __call__(self):
-        self.i += 1
+    def __call__(self, step):
+        self.i += step
         return self.i
 ```
 
 ```python
 >>> counter = Counter()
->>> counter(), counter(), counter()
+>>> counter(1), counter(1), counter(1)
 (1, 2, 3)
 ```
 
 ### Context Manager
 * **With statements only work on objects that have enter() and exit() special methods.**
-* **Enter() should lock the resources and optionally return an object (file, lock, etc.).**
-* **Exit() should release the resources (for example close a file, release a lock, etc.).**
-* **Any exception that happens inside the with block is passed to the exit() method.**
-* **The exit() method can suppress the exception by returning a true value.**
+* **Enter() should lock the resources and optionally return an object (file, socket, etc.).**
+* **Exit() should release the resources (for example close the file, release the lock, etc.).**
+* **Any exception that happens inside the with block is passed to exit() method. Exit() can&nbsp;then suppress this exception by returning a true value (not None, False, 0, etc.).**
 ```python
 class MyOpen:
     def __init__(self, filename):
@@ -1227,8 +1224,8 @@ Hello World!
 Iterable Duck Types
 -------------------
 ### Iterable
-* **Only required method is iter(). It should return an iterator of object's items.**
-* **Contains() automatically works on any object that has iter() defined.**
+* **Only required special method is iter(). It should return an iterator of object's items.**
+* **Special method contains() automatically works on any object that has iter() defined.**
 ```python
 class MyIterable:
     def __init__(self, a):
@@ -1248,9 +1245,8 @@ True
 ```
 
 ### Collection
-* **Only required methods are iter() and len(). Len() should return the number of items.**
-* **This cheatsheet actually means `'<iterable>'` when it uses the `'<collection>'`.**
-* **I chose not to use the name 'iterable' because it sounds scarier and more vague than 'collection'. The main drawback of this decision is that the reader could think a certain function doesn't accept iterators when it does, since iterators are the only built-in objects that are iterable but are not collections.**
+* **Only required methods are iter() and len(). Len() should return the length of collection.**
+* **This text refers to all iterable objects as collections, which is technically incorrect. The term _iterable_ was avoided because it sounds scarier and more vague than _collection_. The main drawback of this decision is that the reader could think a certain function doesn't accept iterators when it actually does, since iterators are the only built-in objects that are&nbsp;iterable but are not collections.**
 ```python
 class MyCollection:
     def __init__(self, a):
@@ -1264,9 +1260,9 @@ class MyCollection:
 ```
 
 ### Sequence
-* **Only required methods are getitem() and len(). Getitem() should return the item at the passed index or raise IndexError (it may also support negative indices and/or slices).**
-* **Iter() and contains() automatically work on any object that has getitem() defined.**
-* **Reversed() automatically works on any object that has getitem() and len() defined. It returns reversed iterator of object's items.**
+* **Only required methods are len() and getitem(). Getitem() should return an item at the passed index or raise IndexError (it may also support negative indices and/or slices).**
+* **Iter() and contains() automatically work on any object with defined getitem() method.**
+* **Reversed() automatically works on any object that has len() and getitem() defined. It returns reversed iterator of object's items.**
 ```python
 class MySequence:
     def __init__(self, a):
@@ -1284,13 +1280,13 @@ class MySequence:
 ```
 
 #### Discrepancies between glossary definitions and abstract base classes:
-* **Python's glossary defines iterable as any object with special methods iter() and/or getitem() and sequence as any object with getitem() and len(). It doesn't define collection.**
-* **Passing ABC Iterable to isinstance() or issubclass() only checks whether object/class has special method iter(), while ABC Collection checks for iter(), contains() and len().**
+* **Python's [glossary](https://docs.python.org/3/glossary.html) defines iterable as any object with special methods iter() or getitem(), and sequence as any object with getitem() and len(). It doesn't define the term _collection_.**
+* **Using [ABC](#abstract-base-classes) Iterable with isinstance() or issubclass() only checks whether object/class has special method iter(), while ABC Collection checks for iter(), contains() and len().**
 
 ### ABC Sequence
-* **It's a richer interface than the basic sequence that also requires just getitem() and len().**
+* **It's a richer interface than the basic sequence that also requires just len() and getitem().**
 * **Extending it generates iter(), contains(), reversed(), index() and count() special methods.**
-* **Unlike `'abc.Iterable'` and `'abc.Collection'`, it is not a duck type. That is why `'issubclass(MySequence, abc.Sequence)'` would return False even if MySequence had all the methods defined. It however recognizes list, tuple, range, str, bytes, bytearray, array, memoryview and deque, since they are registered as Sequence's virtual subclasses.**
+* **Unlike `'abc.Iterable'` and `'abc.Collection'`, it is not a duck type. That is why exp. `'issubclass(MySequence, abc.Sequence)'` would return False even if MySequence had all methods defined. It however recognizes list, tuple, range, string, bytes, bytearray, array, memoryview and deque, since they are registered as Sequence's virtual subclasses.**
 ```python
 from collections import abc
 
@@ -1303,22 +1299,22 @@ class MyAbcSequence(abc.Sequence):
         return self.a[i]
 ```
 
-#### Table of required and automatically available special methods:
+#### Required and automatically available methods:
 ```text
-+------------+------------+------------+------------+--------------+
-|            |  Iterable  | Collection |  Sequence  | abc.Sequence |
-+------------+------------+------------+------------+--------------+
-| iter()     |    REQ     |    REQ     |    Yes     |     Yes      |
-| contains() |    Yes     |    Yes     |    Yes     |     Yes      |
-| len()      |            |    REQ     |    REQ     |     REQ      |
-| getitem()  |            |            |    REQ     |     REQ      |
-| reversed() |            |            |    Yes     |     Yes      |
-| index()    |            |            |            |     Yes      |
-| count()    |            |            |            |     Yes      |
-+------------+------------+------------+------------+--------------+
++--------------+------------+------------+------------+--------------+
+|              |  Iterable  | Collection |  Sequence  | abc.Sequence |
++--------------+------------+------------+------------+--------------+
+| __iter__     |    REQ     |    REQ     |    Yes     |     Yes      |
+| __contains__ |    Yes     |    Yes     |    Yes     |     Yes      |
+| __len__      |            |    REQ     |    REQ     |     REQ      |
+| __getitem__  |            |            |    REQ     |     REQ      |
+| __reversed__ |            |            |    Yes     |     Yes      |
+| index        |            |            |            |     Yes      |
+| count        |            |            |            |     Yes      |
++--------------+------------+------------+------------+--------------+
 ```
-* **Method iter() is required for `'isinstance(<obj>, abc.Iterable)'` to return True, however any object with getitem() will work with any code expecting an iterable.**
-* **MutableSequence, Set, MutableSet, Mapping and MutableMapping ABCs are also extendable. Use `'<abc>.__abstractmethods__'` to get names of required methods.**
+* **Method iter() is required for `'isinstance(<obj>, abc.Iterable)'` to return True, however any object with getitem() method works with any code expecting an iterable.**
+* **MutableSequence, Set, MutableSet, Mapping and MutableMapping ABCs are also ex&shy;tendable. Use `'<abc>.__abstractmethods__'` to get names of required methods.**
 
 
 Enum
@@ -1330,32 +1326,32 @@ from enum import Enum, auto
 ```
 
 ```python
-class <enum_name>(Enum):
-    <member_name> = auto()              # An increment of last numeric value or 1.
-    <member_name> = <value>             # Values don't have to be hashable/unique.
-    <member_name> = <el_1>, <el_2>      # Value can be a collection, e.g. tuple.
+class MyEnum(Enum):
+    <member_name> = auto()             # An increment of last numeric value or 1.
+    <member_name> = <value>            # Values don't have to be hashable/unique.
+    <member_name> = <el>, <el>, ...    # Value can be a collection, e.g. a tuple.
 ```
 * **Methods receive the member they were called on as the 'self' argument.**
-* **Accessing a member named after a reserved keyword causes SyntaxError.**
+* **Accessing a member named after a reserved keyword raises SyntaxError.**
 
 ```python
-<member> = <enum>.<member_name>         # Accesses a member via enum's attribute.
-<member> = <enum>['<member_name>']      # Returns the member or raises KeyError.
-<member> = <enum>(<value>)              # Returns the member or raises ValueError.
-<str>    = <member>.name                # Returns the member's name as a string.
-<obj>    = <member>.value               # Value can't be a user-defined function.
+<memb> = <enum>.<member_name>          # Accesses a member via enum's attribute.
+<memb> = <enum>['<member_name>']       # Returns the member or raises KeyError.
+<memb> = <enum>(<value>)               # Returns the member or raises ValueError.
+<str>  = <member>.name                 # Returns the member's name as a string.
+<obj>  = <member>.value                # Value can't be a user-defined function.
 ```
 
 ```python
-<list>   = list(<enum>)                 # Returns a list of the enum's members.
-<list>   = <enum>._member_names_        # Returns a list of the member names.
-<list>   = [m.value for m in <enum>]    # Returns a list of the member values.
+<list> = list(<enum>)                  # Returns a list containing every member.
+<list> = <enum>._member_names_         # Returns a list containing member names.
+<list> = [m.value for m in <enum>]     # Returns a list containing member values.
 ```
 
 ```python
-<enum>   = type(<member>)               # Returns an enum. Also <memb>.__class__.
-<iter>   = itertools.cycle(<enum>)      # Returns an endless iterator of members.
-<member> = random.choice(list(<enum>))  # Randomly selects one of the members.
+<enum> = type(<member>)                # Returns an enum. Also <memb>.__class__.
+<iter> = itertools.cycle(<enum>)       # Returns an endless iterator of members.
+<memb> = random.choice(list(<enum>))   # Randomly selects one of enum's members.
 ```
 
 ### Inline
@@ -1367,9 +1363,10 @@ Cutlery = Enum('Cutlery', {'FORK': 1, 'KNIFE': 2, 'SPOON': 3})
 
 #### User-defined functions cannot be values, so they must be wrapped:
 ```python
-from functools import partial
-LogicOp = Enum('LogicOp', {'AND': partial(lambda l, r: l and r),
-                           'OR':  partial(lambda l, r: l or r)})
+import functools as ft
+and_ = ft.partial(lambda l, r: l and r)
+or_ = ft.partial(lambda l, r: l or r)
+LogicOp = Enum('LogicOp', {'AND': and_, 'OR': or_})
 ```
 
 
@@ -1382,7 +1379,7 @@ except <exception>:
     <code>
 ```
 
-### Complex Example
+### Full Try Statement
 ```python
 try:
     <code_1>
@@ -1398,20 +1395,19 @@ finally:
 * **Code inside the `'else'` block will only be executed if `'try'` block had no exceptions.**
 * **Code inside the `'finally'` block will always be executed (unless a signal is received).**
 * **All variables that are initialized in executed blocks are also visible in all subsequent blocks, as well as outside the try statement (only the function block delimits scope).**
-* **To catch signals use `'signal.signal(signal_number, handler_function)'`.**
+* **To catch signals use `'signal.signal(signal_number, my_handler_function)'`.**
 
 ### Catching Exceptions
 ```python
 except <exception>: ...
 except <exception> as <name>: ...
-except (<exception>, [...]): ...
-except (<exception>, [...]) as <name>: ...
+except (<exception>, ...) [as <name>]: ...
 ```
-* **It also catches subclasses, e.g. `'ArithmeticError'` is caught by `'except Exception:'`.**
+* **Except clause catches all subclasses, e.g. `'OSError'` is caught by `'except Exception:'`.**
 * **Use `'traceback.print_exc()'` to print the full error message to standard error stream.**
-* **Use `'print(<name>)'` to print just the cause of the exception (that is, its arguments).**
-* **Use `'logging.exception(<str>)'` to log the passed message, followed by the full error message of the caught exception. For details about setting up the logger see [Logging](#logging).**
-* **Use `'sys.exc_info()'` to get exception type, object, and traceback of caught exception.**
+* **Use `'print(<name>)'` to print just the cause of the exception (its arguments) to stdout.**
+* **Use `'logging.exception(<str>)'` to log the passed message followed by the full error message of the caught exception. For details about how to set up the logger see [Logging](#logging).**
+* **`'sys.exc_info()'` returns type, object and traceback of the caught exception as a tuple.**
 
 ### Raising Exceptions
 ```python
@@ -1441,45 +1437,45 @@ error_msg = ''.join(traceback.format_exception(*sys.exc_info()))
 ### Built-in Exceptions
 ```text
 BaseException
- +-- SystemExit                   # Raised by the sys.exit() function (see #Exit for details).
- +-- KeyboardInterrupt            # Raised when the user hits the interrupt key (control-c).
- +-- Exception                    # User-defined exceptions should be derived from this class.
-      +-- ArithmeticError         # Base class for arithmetic errors such as ZeroDivisionError.
-      +-- AssertionError          # Raised by `assert <exp>` if expression returns false value.
-      +-- AttributeError          # Raised when object doesn't have requested attribute/method.
-      +-- EOFError                # Is raised by input() when it hits an end-of-file condition.
-      +-- LookupError             # Base class for errors when a collection can't find an item.
-      |    +-- IndexError         # Raised when index of a sequence (list/str) is out of range.
-      |    +-- KeyError           # Raised when a dictionary key or a set element is missing.
-      +-- MemoryError             # Out of memory. May be too late to start deleting variables.
-      +-- NameError               # Raised when nonexistent name (variable/func/class) is used.
-      |    +-- UnboundLocalError  # Raised when local name is used before it's being defined.
-      +-- OSError                 # Errors such as FileExistsError, TimeoutError (see #Open).
-      |    +-- ConnectionError    # Errors such as BrokenPipeError and ConnectionAbortedError.
-      +-- RuntimeError            # Is raised by errors that don't fit into other categories.
-      |    +-- NotImplementedEr…  # Can be raised by abstract methods or by unfinished code.
-      |    +-- RecursionError     # Raised if max recursion depth is exceeded (3k by default).
-      +-- StopIteration           # Raised when exhausted (empty) iterator is passed to next().
-      +-- TypeError               # When an argument of the wrong type is passed to function.
-      +-- ValueError              # When argument has the right type but inappropriate value.
+ +- SystemExit                  # Raised when `sys.exit()` is called. See #Exit for details.
+ +- KeyboardInterrupt           # Raised when the user hits the interrupt key, i.e. `ctrl-c`.
+ +- Exception                   # User-defined exceptions should be derived from this class.
+      +- ArithmeticError        # Base class for arithmetic errors such as ZeroDivisionError.
+      +- AssertionError         # Raised by `assert <exp>` if expression returns false value.
+      +- AttributeError         # Raised when object doesn't have requested attribute/method.
+      +- EOFError               # Raised by `input()` when it hits an end-of-file condition.
+      +- LookupError            # Base class for errors when a collection can't find an item.
+      |   +- IndexError         # Raised when index of a sequence (list/str) is out of range.
+      |   +- KeyError           # Raised when a dictionary's key or a set element is missing.
+      +- MemoryError            # Out of memory. May be too late to start deleting variables.
+      +- NameError              # Raised when nonexistent name (variable/func/class) is used.
+      |   +- UnboundLocalError  # Raised when a local name is used before it's being defined.
+      +- OSError                # Errors such as FileExistsError and TimeoutError. See #Open.
+      |   +- ConnectionError    # Errors such as BrokenPipeError and ConnectionAbortedError.
+      +- RuntimeError           # Is raised by errors that do not fit into other categories.
+      |   +- NotImplementedEr…  # Can be raised by abstract methods or by an unfinished code.
+      |   +- RecursionError     # Raised if max recursion depth is exceeded (3k by default).
+      +- StopIteration          # Raised when exhausted (empty) iterator is passed to next().
+      +- TypeError              # Raised when argument of wrong type is passed to a function.
+      +- ValueError             # Raised when it has the right type but inappropriate value.
 ```
 
-#### Collections and their exceptions:
+#### Exceptions raised by collections:
 ```text
 +-----------+------------+------------+------------+
-|           |    List    |    Set     |    Dict    |
+|           |   <list>   |   <set>    |   <dict>   |
 +-----------+------------+------------+------------+
-| getitem() | IndexError |            |  KeyError  |
-| pop()     | IndexError |  KeyError  |  KeyError  |
-| remove()  | ValueError |  KeyError  |            |
-| index()   | ValueError |            |            |
+| [i/key]   | IndexError |            |  KeyError  |
+| .pop()    | IndexError |  KeyError  |  KeyError  |
+| .remove() | ValueError |  KeyError  |            |
+| .index()  | ValueError |            |            |
 +-----------+------------+------------+------------+
 ```
 
 #### Useful built-in exceptions:
 ```python
-raise TypeError('Passed argument is of the wrong type!')
-raise ValueError('Argument has the right type but its value is off!')
+raise TypeError('Function received argument of the wrong type!')
+raise ValueError('Argument has right type but its value is off!')
 raise RuntimeError('I am too lazy to define my own exception!')
 ```
 
@@ -1504,18 +1500,18 @@ sys.exit(<obj>)                # Prints to stderr and exits with 1.
 Print
 -----
 ```python
-print(<el_1>, ..., sep=' ', end='\n', file=sys.stdout, flush=False)
+print(<obj>, ..., sep=' ', end='\n', file=sys.stdout, flush=False)
 ```
 * **Use `'file=sys.stderr'` or `'sys.stderr.write(<str>)'` for messages about errors.**
-* **Stdout and stderr streams hold output in a buffer until they receive a string containing '\n' or '\r', buffer reaches 4096 characters, `'flush=True'` is used, or program exits.**
+* **Stdout and stderr streams hold output in a buffer until they receive a string containing '\n' or '\r', buffer reaches 4096 characters, `'flush=True'` is used, or the program exits.**
 
 ### Pretty Print
 ```python
 from pprint import pprint
-pprint(<collection>, width=80, depth=None, compact=False, sort_dicts=True)
+pprint(<collection>, width=80, depth=None, compact=False)
 ```
 * **Each item is printed on its own line if collection exceeds 'width' characters.**
-* **Nested collections that are 'depth' levels deep get printed as '...'.**
+* **Nested collections that are `'depth=<int>'` levels deep get printed as `'...'`.**
 
 
 Input
@@ -1525,11 +1521,11 @@ Input
 ```
 * **Reads a line from the user input or pipe if present (trailing newline gets stripped).**
 * **If argument is passed, it gets printed to the standard output before input is read.**
-* **EOFError is raised if user hits EOF (ctrl-d/ctrl-z⏎) or if stream is already exhausted.**
+* **EOFError is raised if user hits EOF (ctrl-d/ctrl-z⏎) or stream is already exhausted.**
 
 
-Command Line Arguments
-----------------------
+Arguments
+---------
 ```python
 import sys
 scripts_path = sys.argv[0]
@@ -1539,18 +1535,17 @@ arguments    = sys.argv[1:]
 ### Argument Parser
 ```python
 from argparse import ArgumentParser
-p = ArgumentParser(description=<str>)                             # Returns a parser object.
-p.add_argument('-<short_name>', '--<name>', action='store_true')  # Flag (defaults to False).
-p.add_argument('-<short_name>', '--<name>', type=<type>)          # Option (defaults to None).
-p.add_argument('<name>', type=<type>, nargs=1)                    # Mandatory first argument.
-p.add_argument('<name>', type=<type>, nargs='+')                  # Mandatory remaining args.
-p.add_argument('<name>', type=<type>, nargs='?')                  # Optional argument. Also *.
-args  = p.parse_args()                                            # Exits on parsing error.
-<obj> = args.<name>                                               # Returns `<type>(<arg>)`.
+p = ArgumentParser(description=<str>)                      # Also accepts 'usage' str.
+p.add_argument('-<chr>', '--<name>', action='store_true')  # Flag (defaults to False).
+p.add_argument('-<chr>', '--<name>', type=<type>)          # Option (defaults to None).
+p.add_argument('<name>', type=<type>, nargs=1)             # Mandatory first argument.
+p.add_argument('<name>', type=<type>, nargs='+')           # Mandatory remaining args.
+p.add_argument('<name>', type=<type>, nargs='?')           # Optional argument. Also *.
+args  = p.parse_args()                                     # Exits on a parsing error.
+<obj> = args.<name>                                        # Returns `<type>(<arg>)`.
 ```
-
-* **Use `'help=<str>'` to set argument description that will be displayed in help message.**
-* **Use `'default=<obj>'` to override None as option's or optional argument's default value.**
+* **Use `'help=<str>'` to set argument description that is used by `'-h'`.**
+* **Use `'default=<obj>'` to set option's or argument's default value.**
 
 
 Open
@@ -1560,47 +1555,47 @@ Open
 ```python
 <file> = open(<path>, mode='r', encoding=None, newline=None)
 ```
-* **`'encoding=None'` means that the default encoding is used, which is platform dependent. Best practice is to use `'encoding="utf-8"'` until it becomes the default (Python 3.15).**
-* **`'newline=None'` means all different end of line combinations are converted to '\n' on read, while on write all '\n' characters are converted to system's default line separator.**
+* **`'encoding=None'` means that a default encoding is used, which is platform dependent. Best practice is to use `'encoding="utf-8"'` until it becomes the default (Python 3.15).**
+* **`'newline=None'` means that all different end of line combinations are converted to '\n' on read, while on write all '\n' characters are converted to the system's default separator.**
 * **`'newline=""'` means no conversions take place, but input is still broken into chunks by readline() on every '\n', '\r' and '\r\n'. Passing `'newline="\n"'` breaks input only on '\n'.**
-* **`'newline="\r\n"'` converts every '\n' to '\r\n' on write and breaks input only on '\r\n'.**
+* **`'newline="\r\n"'` breaks input only on '\r\n' and converts every '\n' to '\r\n' on write.**
 
 ### Modes
-* **`'r'`  - Read text from the file (the default option).**
-* **`'w'`  - Write to the file. Deletes existing contents.**
-* **`'x'`  - Write or raise FileExistsError if file exists.**
-* **`'a'`  - Append. Creates new file if it doesn't exist.**
-* **`'w+'` - Read and write. Deletes existing contents.**
-* **`'r+'` - Read and write from the start of the file.**
-* **`'a+'` - Read and write from the end of the file.**
-* **`'rb'` - Read bytes from the file. Also `'wb'`, etc.**
+* **`'r'`  - Reads text from the file (the default option).**
+* **`'w'`  - Writes to the file. Deletes existing contents.**
+* **`'x'`  - Writes or raises FileExistsError if file exists.**
+* **`'a'`  - Appends. Creates new file if it doesn't exist.**
+* **`'w+'` - Reads and writes. Deletes existing contents.**
+* **`'r+'` - Reads and writes from the start of the file.**
+* **`'a+'` - Reads and writes from the end of the file.**
+* **`'rb'` - Reads [bytes objects](#bytes). Also `'wb'`, `'xb'`, etc.**
 
 ### Exceptions
 * **`'FileNotFoundError'` can be raised when reading with `'r'` or `'r+'`.**
 * **`'FileExistsError'` exception can be raised when writing with `'x'`.**
-* **`'IsADirectoryError'` and `'PermissionError'` can be raised by any.**
-* **`'OSError'` is the parent class of all listed exceptions.**
+* **`'IsADirectoryError'`, `'PermissionError'` can be raised by any.**
+* **`'except OSError [as <name>]: …'` catches all listed exceptions.**
 
 ### File Object
 ```python
-<file>.seek(0)                      # Moves current position to the start of file.
-<file>.seek(offset)                 # Moves 'offset' chars/bytes from the start.
-<file>.seek(0, 2)                   # Moves current position to the end of file.
-<bin_file>.seek(±offset, origin)    # Origin: 0 start, 1 current position, 2 end.
+<file>.seek(0)                    # Moves current position to the file's start.
+<file>.seek(offset)               # Moves 'offset' chars/bytes from the start.
+<file>.seek(0, 2)                 # Moves current position to the end of file.
+<b_file>.seek(±offset, origin)    # Origin: 0 start, 1 current position, 2 end.
 ```
 
 ```python
-<str/bytes> = <file>.read(size=-1)  # Reads 'size' chars/bytes or until the EOF.
-<str/bytes> = <file>.readline()     # Returns a line or empty string/bytes on EOF.
-<list>      = <file>.readlines()    # Returns remaining lines. Also list(<file>).
-<str/bytes> = next(<file>)          # Returns a line using a read-ahead buffer.
+<obj>  = <file>.read(size=-1)     # Reads 'size' chars/bytes or until the EOF.
+<obj>  = <file>.readline()        # Returns a line or empty string/bytes on EOF.
+<list> = <file>.readlines()       # Returns remaining lines. Also list(<file>).
+<obj>  = next(<file>)             # Returns a line using the read-ahead buffer.
 ```
 
 ```python
-<file>.write(<str/bytes>)           # Writes a str or bytes object to write buffer.
-<file>.writelines(<collection>)     # Writes a coll. of strings or bytes objects.
-<file>.flush()                      # Flushes write buffer. Runs every 4096/8192 B.
-<file>.close()                      # Closes the file after flushing write buffer.
+<file>.write(<obj>)               # Writes str or bytes object to write buffer.
+<file>.writelines(<coll>)         # Writes a coll. of strings or bytes objects.
+<file>.flush()                    # Flushes write buff. Runs every 4096/8192 B.
+<file>.close()                    # Closes a file after flushing write buffer.
 ```
 * **Methods do not add or strip trailing newlines, not even writelines().**
 
@@ -1627,9 +1622,9 @@ from pathlib import Path
 ```
 
 ```python
-<str>  = os.getcwd()                # Returns working dir. Starts as shell's $PWD.
-<str>  = os.path.join(<path>, ...)  # Uses os.sep to join strings or Path objects.
-<str>  = os.path.realpath(<path>)   # Resolves symlinks and calls path.abspath().
+<str>  = os.getcwd()                # Returns working dir. Starts as shell's `$PWD`.
+<str>  = os.path.join(<path>, ...)  # Uses `os.sep` to join strings or Path objects.
+<str>  = os.path.realpath(<path>)   # Resolves symlinks and calls os.path.abspath().
 ```
 
 ```python
@@ -1639,19 +1634,19 @@ from pathlib import Path
 ```
 
 ```python
-<list> = os.listdir(path='.')       # Returns all file/dirnames located at the path.
+<list> = os.listdir(path='.')       # Returns all file/dir names located at 'path'.
 <list> = glob.glob('<pattern>')     # Returns paths matching the wildcard pattern.
 ```
 
 ```python
 <bool> = os.path.exists(<path>)     # Checks if path exists. Also <Path>.exists().
-<bool> = os.path.isfile(<path>)     # Also <Path>.is_file() and <DirEntry>.is_file().
+<bool> = os.path.isfile(<path>)     # Also <Path>.is_file(), <DirEntry>.is_file().
 <bool> = os.path.isdir(<path>)      # Also <Path>.is_dir() and <DirEntry>.is_dir().
 ```
 
 ```python
 <stat> = os.stat(<path>)            # A status object. Also <Path/DirEntry>.stat().
-<num>  = <stat>.st_size/st_mtime/…  # Returns size in bytes, modification time, etc.
+<num>  = <stat>.st_size/st_mtime/…  # Returns size in bytes, modification time, ...
 ```
 
 ### DirEntry
@@ -1660,14 +1655,14 @@ from pathlib import Path
 ```python
 <iter> = os.scandir(path='.')       # Returns DirEntry objects located at the path.
 <str>  = <DirEntry>.path            # Is absolute if 'path' argument was absolute.
-<str>  = <DirEntry>.name            # Returns path's final component as a string.
+<str>  = <DirEntry>.name            # Returns the path's final component as string.
 <file> = open(<DirEntry>)           # Opens the file and returns its file object.
 ```
 
 ### Path Object
 ```python
 <Path> = Path(<path> [, ...])       # Accepts strings, Paths, and DirEntry objects.
-<Path> = <path> / <path> [/ ...]    # First or second path must be a Path object.
+<Path> = <path> / <path> [/ ...]    # First or second object must be a Path object.
 <Path> = <Path>.resolve()           # Returns absolute path with resolved symlinks.
 ```
 
@@ -1675,88 +1670,93 @@ from pathlib import Path
 <Path> = Path()                     # Returns current working dir. Also Path('.').
 <Path> = Path.cwd()                 # Returns absolute CWD. Also Path().resolve().
 <Path> = Path.home()                # Returns the user's absolute home directory.
-<Path> = Path(__file__).resolve()   # Returns module's path if CWD wasn't changed.
+<Path> = Path(__file__)             # Use resolve() to get module's absolute path.
 ```
 
 ```python
 <Path> = <Path>.parent              # Returns the path without its final component.
-<str>  = <Path>.name                # Returns final component (filename or dirname).
-<str>  = <Path>.suffix              # Returns the name's last extension, e.g. '.gz'.
+<str>  = <Path>.name                # Returns final component (i.e. file/dirname).
+<str>  = <Path>.suffix              # Returns the name's last extension with a dot.
 <str>  = <Path>.stem                # Returns the name without its last extension.
-<tup.> = <Path>.parts               # Returns a tuple of all components as strings.
+<tup.> = <Path>.parts               # Starts with '/' or 'C:\' if path is absolute.
 ```
 
 ```python
 <iter> = <Path>.iterdir()           # Returns directory contents as Path objects.
-<iter> = <Path>.glob('<pattern>')   # Returns Paths matching the wildcard pattern.
+<iter> = <Path>.glob('<patt>')      # Returns Paths matching the wildcard pattern.
 ```
 
 ```python
 <str>  = str(<Path>)                # Returns path as string. Also <Path>.as_uri().
-<file> = open(<Path>)               # Also <Path>.read_text/write_bytes(<args>).
+<file> = open(<Path>)               # Also <Path>.read_text/write_bytes/…(<args>).
 ```
 
 
 OS Commands
 -----------
 ```python
-import os, shutil, subprocess
+import os, shutil as sh
 ```
 
 ```python
-os.chdir(<path>)                 # Changes the current working directory (CWD).
-os.mkdir(<path>, mode=0o777)     # Creates a directory. Permissions are in octal.
-os.makedirs(<path>, mode=0o777)  # Creates all path's dirs. Also `exist_ok=False`.
+os.chdir(<path>)               # Changes the current working directory (or CWD).
+os.mkdir(<path>)               # Creates dir. Set permissions with `mode=0o777`.
+os.makedirs(<path>)            # Creates all path's dirs. Also `exist_ok=False`.
 ```
 
 ```python
-shutil.copy(from, to)            # Copies the file ('to' can exist or be a dir).
-shutil.copy2(from, to)           # Also copies creation and modification time.
-shutil.copytree(from, to)        # Copies the directory ('to' must not exist).
+sh.copy(from, to)              # Copies file (arg. 'to' can exist or be a dir).
+sh.copy2(from, to)             # Also copies the creation and modification time.
+sh.copytree(from, to)          # Copies directory (arg. 'to' should not exist).
 ```
 
 ```python
-os.rename(from, to)              # Renames or moves the file or directory 'from'.
-os.replace(from, to)             # Same, but overwrites file 'to' even on Windows.
-shutil.move(from, to)            # Rename() that moves into 'to' if it's a dir.
+os.rename(from, to)            # Renames or moves the file or directory 'from'.
+os.replace(from, to)           # Same, but overwrites file 'to' even on Windows.
+sh.move(from, to)              # `rename()` that moves into 'to' if it's a dir.
 ```
 
 ```python
-os.remove(<path>)                # Deletes file. Also `$ pip3 install send2trash`.
-os.rmdir(<path>)                 # Deletes the empty directory or raises OSError.
-shutil.rmtree(<path>)            # Deletes the directory and all of its contents.
+os.remove(<path>)              # Deletes file. Also `$ pip3 install send2trash`.
+os.rmdir(<path>)               # Deletes empty dir. Raises OSError if it's not.
+sh.rmtree(<path>)              # Deletes the directory and all of its contents.
 ```
-* **Paths can be either strings, Path objects, or DirEntry objects.**
-* **Functions report OS related errors by raising OSError or one of its [subclasses](#exceptions-1).**
+* **Passed paths can be either strings, Path objects, or DirEntry objects.**
+* **Functions report errors by raising OSError or one of its [subclasses](#exceptions-1).**
 
-### Shell Commands
+
+Shell Commands
+--------------
 ```python
-<pipe> = os.popen('<commands>')  # Executes commands in sh/cmd. Also os.system().
-<str>  = <pipe>.read(size=-1)    # Returns a combined stdout. Also readline/s().
-<int>  = <pipe>.close()          # Returns None if last command exited with 0.
+import os, subprocess as sp
 ```
 
-#### Sends "1 + 1" to the basic calculator and captures its output:
 ```python
->>> subprocess.run('bc', input='1 + 1\n', capture_output=True, text=True)
+<int>  = os.system('<cmds>')    # Runs commands in sh/cmd shell. Prints results.
+<proc> = sp.run(<str/list>)     # For parameters see examples. Prints by default.
+<pipe> = os.popen('<cmds>')     # Prints only stderr. Soft deprecated since 3.14.
+<str>  = <pipe>.read()          # Returns combined stdout. Provides readline/s().
+<int>  = <pipe>.close()         # Returns None if last command had returncode 0.
+```
+
+#### Sends "1+1" to the basic calculator and captures its stdout and stderr streams:
+```python
+>>> sp.run('bc', input='1+1\n', capture_output=True, text=True)
 CompletedProcess(args='bc', returncode=0, stdout='2\n', stderr='')
 ```
 
-#### Sends test.in to the basic calculator running in standard mode and saves its output to test.out:
+#### Sends test.in to \`bc\` running in standard mode and saves its stdout to test.out:
 ```python
->>> from shlex import split
->>> os.popen('echo 1 + 1 > test.in')
->>> subprocess.run(split('bc -s'), stdin=open('test.in'), stdout=open('test.out', 'w'))
-CompletedProcess(args=['bc', '-s'], returncode=0)
->>> open('test.out').read()
-'2\n'
+>>> if os.system('echo 1+1 > test.in') == 0:
+...     with open('test.in') as in_, open('test.out', 'w') as out:
+...         sp.run(shlex.split('bc -s'), stdin=in_, stdout=out)
+...     print(open('test.out').read())
+2
 ```
 
 
 JSON
 ----
-**Text file format for storing collections of strings and numbers.**
-
 ```python
 import json
 <str>  = json.dumps(<list/dict>)  # Converts collection to JSON string.
@@ -1772,16 +1772,14 @@ def read_json_file(filename):
 
 ### Write Collection to JSON File
 ```python
-def write_to_json_file(filename, collection):
+def write_to_json_file(filename, coll):
     with open(filename, 'w', encoding='utf-8') as file:
-        json.dump(collection, file, ensure_ascii=False, indent=2)
+        json.dump(coll, file, ensure_ascii=False, indent=2)
 ```
 
 
 Pickle
 ------
-**Binary file format for storing Python objects.**
-
 ```python
 import pickle
 <bytes>  = pickle.dumps(<object>)  # Converts object to bytes object.
@@ -1812,33 +1810,32 @@ import csv
 ```
 
 ```python
-<file>   = open(<path>, newline='')             # Opens the CSV (text) file for reading.
-<reader> = csv.reader(<file>, dialect='excel')  # Also `delimiter=','`. See Parameters.
-<list>   = next(<reader>)                       # Returns next row as a list of strings.
-<list>   = list(<reader>)                       # Returns a list of all remaining rows.
+<file> = open(<path>, newline='')              # Opens the text file for reading.
+<read> = csv.reader(<file>, 'excel')           # Also `delimiter=','`. See Params.
+<list> = next(<read>)                          # Returns a row as list of strings.
+<list> = list(<read>)                          # Returns list of remaining rows.
 ```
-* **Without the `'newline=""'` argument, every '\r\n' sequence that is embedded inside a quoted field will get converted to '\n'! For details about newline argument see [Open](#open).**
-* **To print the spreadsheet to the console use either [Tabulate](#table) or PrettyTable library.**
-* **For XML and binary Excel files (extensions xlsx, xlsm and xlsb) use [Pandas](#fileformats) library.**
-* **Reader accepts any iterator (or collection) of strings, not just text files.**
+* **For XML and binary Excel files (with extensions xlsx, xlsm and xlsb) use [Pandas](#file-formats) library.**
+* **To nicely print the spreadsheet to the console use either [Tabulate](#table) or PrettyTable library.**
+* **Reader can consume any iterator or collection of strings, not just text files.**
 
 ### Write
 ```python
-<file>   = open(<path>, mode='a', newline='')   # Opens the CSV (text) file for writing.
-<writer> = csv.writer(<file>, dialect='excel')  # Also `delimiter=','`. See Parameters.
-<writer>.writerow(<collection>)                 # Encodes each object using `str(<el>)`.
-<writer>.writerows(<coll_of_coll>)              # Appends multiple rows to opened file.
+<file>  = open(<path>, 'a', newline='')        # Opens the text file for writing.
+<write> = csv.writer(<file>, 'excel')          # Also `delimiter=','`. See Params.
+<write>.writerow(<collection>)                 # Encodes objects using str(<obj>).
+<write>.writerows(<coll_of_coll>)              # Appends rows to the opened file.
 ```
-* **If file is opened without the `'newline=""'` argument, '\r' will be added in front of every '\n' on platforms that use '\r\n' line endings (i.e., newlines may get doubled on Windows)!**
+* **Always pass `'newline=""'` argument to open(), or newlines embedded inside quoted fields will flip between '\n' and '\r\n' (in some cases '\r\n' may even change to '\r\r\n'). Also&nbsp;rows won't be terminated with passed or dialect's `'lineterminator'` parameter.**
 * **Open existing file with `'mode="a"'` to append to it or `'mode="w"'` to overwrite it.**
 
-### Parameters
-* **`'dialect'` - Master parameter that sets the default values. String or a 'csv.Dialect' object.**
-* **`'delimiter'` - A one-character string that separates fields (comma, tab, semicolon, etc.).**
+### Params
+* **`'dialect'` - Master parameter that sets the default values. String or a _csv.Dialect_ object.**
+* **`'delimiter'` - A one-character string that separates fields. Comma, tab, semicolon, etc.**
 * **`'lineterminator'` - Sets how writer terminates rows. Reader looks for '\n', '\r' and '\r\n'.**
 * **`'quotechar'` - Character for quoting fields containing delimiters, quotechars, '\n' or '\r'.**
-* **`'escapechar'` - Character for escaping quotechars (not needed if doublequote is True).**
-* **`'doublequote'` - Whether quotechars inside fields are/get doubled instead of escaped.**
+* **`'escapechar'` - Character for escaping quotechars. Can be None if doublequote is True.**
+* **`'doublequote'` - Whether quotechars inside fields are/get doubled (instead of escaped).**
 * **`'quoting'` - 0: As necessary, 1: All, 2: All but numbers which are read as floats, 3: None.**
 * **`'skipinitialspace'` - Is space character at the start of the field stripped by the reader.**
 
@@ -1879,58 +1876,58 @@ SQLite
 
 ```python
 import sqlite3
-<conn> = sqlite3.connect(<path>)               # Opens existing or new file. Also ':memory:'.
-<conn>.close()                                 # Closes connection. Discards uncommitted data.
+<con> = sqlite3.connect(<path>)        # Opens existing or new file. Also ':memory:'.
+<con>.close()                          # Closes connection. Discards uncommitted data.
 ```
 
 ### Read
 ```python
-<cursor> = <conn>.execute('<query>')           # Can raise a subclass of the sqlite3.Error.
-<tuple>  = <cursor>.fetchone()                 # Returns the next row. Also next(<cursor>).
-<list>   = <cursor>.fetchall()                 # Returns remaining rows. Also list(<cursor>).
+<cursor> = <con>.execute('SELECT …')   # Can raise a subclass of the `sqlite3.Error`.
+<tuple>  = <cursor>.fetchone()         # Returns the next row. Same as next(<cursor>).
+<list>   = <cursor>.fetchall()         # Returns remaining rows. Also list(<cursor>).
 ```
 
 ### Write
 ```python
-<conn>.execute('<query>')                      # Can raise a subclass of the sqlite3.Error.
-<conn>.commit()                                # Saves all changes since the last commit.
-<conn>.rollback()                              # Discards all changes since the last commit.
+<con>.execute('INSERT …')              # Can raise a subclass of the `sqlite3.Error`.
+<con>.commit()                         # Saves all the changes since the last commit.
+<con>.rollback()                       # Discards all changes since the last commit.
 ```
 
 #### Or:
 ```python
-with <conn>:                                   # Exits the block with commit() or rollback(),
-    <conn>.execute('<query>')                  # depending on whether any exception occurred.
+with <con>:                            # Exits the block with commit() or rollback(),
+    <con>.execute('INSERT …')          # depending on whether any exception occurred.
 ```
 
-### Placeholders
+### Params
 ```python
-<conn>.execute('<query>', <list/tuple>)        # Replaces every question mark with an item.
-<conn>.execute('<query>', <dict/namedtuple>)   # Replaces every :<key> with a matching value.
-<conn>.executemany('<query>', <coll_of_coll>)  # Executes the query once for each collection.
+<con>.execute(<sql>, <list/tuple>)     # Replaces every '?' with corresponding item.
+<con>.execute(<sql>, <dict/namedtup>)  # Replaces every ':<key>' with matching value.
+<con>.executemany(<sql>, <colls>)      # Executes statement once for each collection.
 ```
-* **Passed values can be of type str, int, float, bytes, None, or bool (stored as 1 or 0).**
-* **SQLite does not restrict columns to any type unless table is declared as strict.**
+* **Accepts strings, ints, floats, bytes, None objects, and bools (stored as 1 or 0).**
+* **Columns are not restricted to any specific type unless table is declared strict.**
 
 ### Example
-**Values are not actually saved in this example because `'conn.commit()'` is omitted!**
+**Values are not actually saved in this example because `'con.commit()'` is omitted!**
 ```python
->>> conn = sqlite3.connect('test.db')
->>> conn.execute('CREATE TABLE person (name TEXT, height INTEGER) STRICT')
->>> conn.execute('INSERT INTO person VALUES (?, ?)', ('Jean-Luc', 187))
->>> conn.execute('SELECT rowid, * FROM person').fetchall()
+>>> con = sqlite3.connect('test.db')
+>>> con.execute('CREATE TABLE person (name TEXT, height INTEGER) STRICT')
+>>> con.execute('INSERT INTO person VALUES (?, ?)', ('Jean-Luc', 187))
+>>> con.execute('SELECT rowid, * FROM person').fetchall()
 [(1, 'Jean-Luc', 187)]
 ```
 
 ### SQLAlchemy
-**Library for interacting with various DB systems via SQL, method chaining, or ORM.**
+**Library for interacting with various DB systems via SQL, [method chaining](https://docs.sqlalchemy.org/en/latest/tutorial/data_select.html#the-select-sql-expression-construct) or [ORM](https://docs.sqlalchemy.org/en/latest/orm/quickstart.html#simple-select).**
 ```python
 # $ pip3 install sqlalchemy
-from sqlalchemy import create_engine, text
-<engine> = create_engine('<url>')              # Url: 'dialect://user:password@host/dbname'.
-<conn>   = <engine>.connect()                  # Creates a connection. Also <conn>.close().
-<cursor> = <conn>.execute(text('<query>'), …)  # `<dict>`. Replaces every :<key> with value.
-with <conn>.begin(): ...                       # Exits the block with a commit or rollback.
+import sqlalchemy as sa
+<eng> = sa.create_engine(<url>)        # Url: 'dialect://user:password@host/dbname'.
+<con> = <eng>.connect()                # Creates new connection. Also <con>.close().
+<cur> = <con>.execute(sa.text(<sql>))  # Add dict to execute() to replace ':<key>'s.
+with <con>.begin(): ...                # Exits the block with a commit or rollback.
 ```
 
 ```text
@@ -1947,30 +1944,31 @@ with <conn>.begin(): ...                       # Exits the block with a commit o
 
 Bytes
 -----
-**A bytes object is an immutable sequence of single bytes. Mutable version is called bytearray.**
+**An immutable sequence of single bytes. Mutable version is called bytearray.**
 
 ```python
-<bytes> = b'<str>'                       # Only accepts ASCII chars and [\x00-\xff].
-<int>   = <bytes>[index]                 # Returns an integer in range from 0 to 255.
-<bytes> = <bytes>[<slice>]               # Returns bytes even if it has one element.
-<bytes> = <bytes>.join(<coll_of_bytes>)  # Joins elements using bytes as a separator.
+<bytes> = b'<str>'                   # Accepts ASCII characters and \x00 to \xff.
+<int>   = <bytes>[index]             # Returns the byte as int between 0 and 255.
+<bytes> = <bytes>[<slice>]           # Returns bytes even if it has one element.
+<bytes> = <bytes>.join(<coll>)       # Joins bytes objects using bytes as a sep.
 ```
 
 ### Encode
 ```python
-<bytes> = bytes(<coll_of_ints>)          # Integers must be in range from 0 to 255.
-<bytes> = bytes(<str>, 'utf-8')          # Encodes the string. Also <str>.encode().
-<bytes> = bytes.fromhex('<hex>')         # Hex pairs can be separated by whitespace.
-<bytes> = <int>.to_bytes(n_bytes, …)     # `byteorder='big/little', signed=False`.
+<bytes> = bytes(<ints>)              # Accepts coll of integers between 0 and 255.
+<bytes> = bytes(<str>, 'utf-8')      # Encodes the string. Same as <str>.encode().
+<bytes> = bytes.fromhex('<hex>')     # Hex pairs can be separated by whitespaces.
+<bytes> = <int>.to_bytes(n_bytes)    # Accepts `byteorder='little', signed=True`.
 ```
 
 ### Decode
 ```python
-<list>  = list(<bytes>)                  # Returns integers in range from 0 to 255.
-<str>   = str(<bytes>, 'utf-8')          # Returns a string. Also <bytes>.decode().
-<str>   = <bytes>.hex()                  # Returns hex pairs. Accepts `sep=<str>`.
-<int>   = int.from_bytes(<bytes>, …)     # `byteorder='big/little', signed=False`.
+<list>  = list(<bytes>)              # Returns a list of ints between 0 and 255.
+<str>   = str(<bytes>, 'utf-8')      # Returns a string. Same as <bytes>.decode().
+<str>   = <bytes>.hex()              # Returns hex pairs separated by `sep=<str>`.
+<int>   = int.from_bytes(<bytes>)    # Accepts `byteorder='little', signed=True`.
 ```
+
 
 ### Read Bytes from File
 ```python
@@ -1989,20 +1987,20 @@ def write_bytes(filename, bytes_obj):
 
 Struct
 ------
-* **Module that performs conversions between a sequence of numbers and a bytes object.**
+* **Performs conversions between a sequence of numbers and a bytes object.**
 * **System’s type sizes, byte order, and alignment rules are used by default.**
 
 ```python
 from struct import pack, unpack
 
-<bytes> = pack('<format>', <el_1> [, ...])  # Packs numbers according to format string.
-<tuple> = unpack('<format>', <bytes>)       # Use iter_unpack() to get iter of tuples.
+<bytes> = pack('<format>', <num>, ...)  # Packs numbers according to format.
+<tuple> = unpack('<format>', <bytes>)   # Use `iter_unpack()` to get tuples.
 ```
 
 ```python
 >>> pack('>hhl', 1, 2, 3)
 b'\x00\x01\x00\x02\x00\x00\x00\x03'
->>> unpack('>hhl', b'\x00\x01\x00\x02\x00\x00\x00\x03')
+>>> unpack('bhh', b'\x01\x00\x02\x00\x03\x00')
 (1, 2, 3)
 ```
 
@@ -2012,11 +2010,11 @@ b'\x00\x01\x00\x02\x00\x00\x00\x03'
 * **`'<'` - Little-endian (i.e. least significant byte first).**
 * **`'>'` - Big-endian (also `'!'`).**
 
-#### Besides numbers, pack() and unpack() also support bytes objects as a part of the sequence:
+#### Besides numbers, pack() and unpack() also support bytes objects as part of the sequence:
 * **`'c'` - A bytes object with a single element. For pad byte use `'x'`.**
 * **`'<n>s'` - A bytes object with n elements (not effected by byte order).**
 
-#### Integer types. Use a capital letter for unsigned type. Minimum and standard sizes are in brackets:
+#### Integers. Unsigned types use capital letters. Minimum and standard sizes are in brackets:
 * **`'b'` - char (1/1)**
 * **`'h'` - short (2/2)**
 * **`'i'` - int (2/4)**
@@ -2030,22 +2028,22 @@ b'\x00\x01\x00\x02\x00\x00\x00\x03'
 
 Array
 -----
-**List that can only hold numbers of a predefined type. Available types and their minimum sizes in bytes are listed above. Type sizes and byte order are always determined by the sys&shy;tem,&nbsp;however bytes of each element can be reversed (by calling the byteswap() method).**
+**List that can only hold numbers that fit into selected C type. Available types and their min&shy;imum sizes in bytes are listed above. Type sizes and byte order are always determined by the system, however bytes of each element can be reversed by calling the byteswap() method.**
 
 ```python
 from array import array
 ```
 
 ```python
-<array> = array('<typecode>' [, <coll>])  # Creates array. Accepts collection of numbers.
-<array> = array('<typecode>', <bytes>)    # Copies passed bytes into the array's memory.
-<array> = array('<typecode>', <array>)    # Treats passed array as a sequence of numbers.
-<array>.fromfile(<file>, n_items)         # Appends file contents to the array's memory.
+<array> = array('<ctype>' [, <coll>])  # Creates array. Accepts collection of numbers.
+<array> = array('<ctype>', <bytes>)    # Copies passed bytes into the array's memory.
+<array> = array('<ctype>', <array>)    # Treats passed array as a sequence of numbers.
+<array>.fromfile(<file>, n_items)      # Appends file contents to the array's memory.
 ```
 
 ```python
-<bytes> = bytes(<array>)                  # Returns a copy of array's memory as bytes.
-<file>.write(<array>)                     # Appends array's memory to the binary file.
+<bytes> = bytes(<array>)               # Returns copy of the memory as a bytes object.
+<file>.write(<array>)                  # Appends the array's memory to a binary file.
 ```
 
 
@@ -2054,24 +2052,24 @@ Memory View
 **A sequence object that points to the memory of another bytes-like object. Each element can reference a single or multiple consecutive bytes, depending on format. Order and number of elements can be changed with slicing.**
 
 ```python
-<mview> = memoryview(<bytes/array>)       # Returns mutable memoryview if array is passed.
-<obj>   = <mview>[index]                  # Returns an int/float. Bytes if format is 'c'.
-<mview> = <mview>[<slice>]                # Returns memoryview with rearranged elements.
-<mview> = <mview>.cast('<typecode>')      # Only works between B/b/c and the other types.
-<mview>.release()                         # Releases the memory buffer of the base object.
+<mview> = memoryview(<bytes/array>)  # Returns mutable memoryview if array is passed.
+<obj>   = <mview>[index]             # Returns an int/float. Bytes if format is 'c'.
+<mview> = <mview>[<slice>]           # Returns a memoryview with rearranged elements.
+<mview> = <mview>.cast('<ctype>')    # Only works between B/b/c and the other types.
+<mview>.release()                    # Releases the memory buffer of the base object.
 ```
 
 ```python
-<bytes> = bytes(<mview>)                  # Returns a new bytes object. Also bytearray().
-<bytes> = <bytes>.join(<coll_of_mviews>)  # Joins memoryviews using bytes as a separator.
-<array> = array('<typecode>', <mview>)    # Treats passed mview as a sequence of numbers.
-<file>.write(<mview>)                     # Appends `bytes(<mview>)` to the binary file.
+<bytes> = bytes(<mview>)             # Returns a new bytes object. Also bytearray().
+<bytes> = <bytes>.join(<coll>)       # Joins memoryviews using bytes as a separator.
+<array> = array('<ctype>', <mview>)  # Treats passed mview as a sequence of numbers.
+<file>.write(<mview>)                # Appends `bytes(<mview>)` to the binary file.
 ```
 
 ```python
-<list>  = list(<mview>)                   # Returns list of ints, floats or bytes objects.
-<str>   = str(<mview>, 'utf-8')           # Treats passed memoryview as `bytes(<mview>)`.
-<str>   = <mview>.hex()                   # Returns hexadecimal pairs. Also `sep=<str>`.
+<list>  = list(<mview>)              # Returns list of ints, floats or bytes objects.
+<str>   = str(<mview>, 'utf-8')      # Treats passed memoryview as `bytes(<mview>)`.
+<str>   = <mview>.hex()              # Returns hex pairs separated with `sep=<str>`.
 ```
 
 
@@ -2084,39 +2082,40 @@ from collections import deque
 ```
 
 ```python
-<deque> = deque(<collection>)     # Use `maxlen=<int>` to set size limit.
-<deque>.appendleft(<el>)          # Opposite element is dropped if full.
-<deque>.extendleft(<collection>)  # Prepends reversed coll. to the deque.
-<deque>.rotate(n=1)               # Last element becomes the first one.
-<el> = <deque>.popleft()          # Raises IndexError if deque is empty.
+<deque> = deque(<coll>)           # Pass `maxlen=<int>` to set the size limit.
+<deque>.appendleft(<el>)          # Drops last element if maxlen is exceeded.
+<deque>.extendleft(<coll>)        # Prepends reversed collection to the deque.
+<deque>.rotate(n=1)               # Moves last element to the start of deque.
+<el> = <deque>.popleft()          # Removes and returns deque's first element.
 ```
 
 
 Operator
 --------
-**Module of functions that provide the functionality of operators. Functions are grouped by operator precedence, from least to most binding. Functions and operators in first, third and fifth line are also ordered by precedence within a group.**
+**Module of functions that provide the functionality of operators. Functions are grouped by operator precedence, from least to most binding. Functions/operators in first and third line are also ordered by precedence within a line.**
 ```python
 import operator as op
 ```
 
 ```python
-<bool> = op.not_(<obj>)                                        # or, and, not (or/and missing)
-<bool> = op.eq/ne/lt/ge/is_/is_not/contains(<obj>, <obj>)      # ==, !=, <, >=, is, is not, in
-<obj>  = op.or_/xor/and_(<int/set>, <int/set>)                 # |, ^, & (sorted by precedence)
-<int>  = op.lshift/rshift(<int>, <int>)                        # <<, >> (i.e. <int> << n_bits)
-<obj>  = op.add/sub/mul/truediv/floordiv/mod(<obj>, <obj>)     # +, -, *, /, //, % (two groups)
-<num>  = op.neg/invert(<num>)                                  # -, ~ (negate and bitwise not)
-<num>  = op.pow(<num>, <num>)                                  # ** (pow() accepts 3 arguments)
-<func> = op.itemgetter/attrgetter/methodcaller(<obj> [, ...])  # [index/key], .name, .name([…])
+<bool> = op.not_(<obj>)                                    # or, and, not (or/and missing).
+<bool> = op.eq/ne/lt/ge/is_/is_not/contains(<obj>, <obj>)  # ==, !=, <, >=, is, is not, in.
+<obj>  = op.or_/xor/and_(<int/set>, <int/set>)             # |, ^, & (sorted by precedence).
+<int>  = op.lshift/rshift(<int>, <int>)                    # <<, >> (i.e. <int> << n_bits).
+<obj>  = op.add/sub(<obj>, <obj>)                          # +, - (e.g. 'a' + 'b' == 'ab').
+<obj>  = op.mul/truediv/floordiv/mod(<obj>, <obj>)         # *, /, //, % (evaluated l to r).
+<num>  = op.neg/invert(<num>)                              # -, ~ (negate and bitwise not).
+<num>  = op.pow(<num>, <num>)                              # ** (pow() accepts 3 arguments).
+<func> = op.itemgetter/attrgetter/methodcaller(<obj>, …)   # [i/key], .attr_name, .name(…).
 ```
 
 ```python
 elementwise_sum  = map(op.add, list_a, list_b)
 sorted_by_second = sorted(<coll>, key=op.itemgetter(1))
 sorted_by_both   = sorted(<coll>, key=op.itemgetter(1, 0))
-first_element    = op.methodcaller('pop', 0)(<list>)
 ```
 * **Most operators call the object's special method that is named after them (second object is passed as an argument), while logical operators call their own code that relies on bool().**
+* **`'and/or'` can't be emulated by a function because they might not evaluate all operands.**
 * **Comparisons can be chained: `'x < y < z'` gets converted to `'(x < y) and (y < z)'`.**
 
 
@@ -2125,39 +2124,38 @@ Match Statement
 **Executes the first block with matching pattern.**
 
 ```python
-match <object/expression>:
-    case <pattern> [if <condition>]:
+match <obj/expr>:
+    case <pattern> [if <cond>]:
         <code>
     ...
 ```
 
 ### Patterns
 ```python
-<value_pattern> = 1/'abc'/True/None/math.pi        # Matches the literal or attribute's value.
-<class_pattern> = <type>()                         # Matches any object of that type (or ABC).
-<wildcard_patt> = _                                # Matches any object. Useful in last case.
-<capture_patt>  = <name>                           # Matches any object and binds it to name.
-<as_pattern>    = <pattern> as <name>              # Binds match to name. Also <type>(<name>).
-<or_pattern>    = <pattern> | <pattern> [| ...]    # Matches if any of listed patterns match.
-<sequence_patt> = [<pattern>, ...]                 # Matches a sequence. All items must match.
-<mapping_patt>  = {<value_pattern>: <patt>, ...}   # Matches a dict if it has matching items.
-<class_pattern> = <type>(<attr_name>=<patt>, ...)  # Matches object that has matching attrbs.
+<val_patt> = 1/'a'/True/None/math.pi     # Matches the literal or attribute's value.
+<cls_patt> = <type>()                    # Matches any object of that type (or ABC).
+<wildcard> = _                           # Matches any object. Useful in last case.
+<capture>  = <name>                      # Matches any object and binds it to name.
+<as_patt>  = <pattern> as <name>         # Binds match to name. Also <type>(<name>).
+<or_patt>  = <pattern> | ...             # Matches if any of listed patterns match.
+<seq_patt> = [<pattern>, ...]            # Matches a sequence. All items must match.
+<map_patt> = {<val_patt>: <patt>, ...}   # Matches a dict if it has matching items.
+<cls_patt> = <type>(<name>=<patt>, ...)  # Matches object with matching attributes.
 ```
-* **Sequence pattern can also be written as a tuple, either with or without the brackets.**
+* **The sequence pattern can also be written as a tuple, either with or without the brackets.**
 * **Use `'*<name>'` and `'**<name>'` in sequence/mapping patterns to bind remaining items.**
-* **Sequence pattern must match all items of the collection, while mapping pattern does not.**
-* **Patterns can be surrounded with brackets to override their precedence: `'|'` > `'as'` > `','`. For example, `'[1, 2]'` is matched by the `'case 1|2, 2|3 as x if x == 2:'` block.**
+* **Patterns can be surrounded with brackets to override their precedence: `'|'` > `'as'` > `','`. For example, `'[1, 2]'` is matched by expression `'case 1|2, 2|3 as y if y == 2:'`.**
 * **All names that are bound in the matching case, as well as variables initialized in its body, are visible after the match statement (only function block delimits scope).**
 
 ### Example
 ```python
 >>> from pathlib import Path
->>> match Path('/home/gto/python-cheatsheet/README.md'):
+>>> match Path('/home/bwk/documents/README.md'):
 ...     case Path(
-...         parts=['/', 'home', user, *_]
-...     ) as p if p.name.lower().startswith('readme') and p.is_file():
-...         print(f'{p.name} is a readme file that belongs to user {user}.')
-README.md is a readme file that belongs to user gto.
+...         parts=['/', 'home', user, *_, name]
+...     ) as p if p.is_file() and 'readme' in name.lower():
+...         print(f"{name} is {user}'s readme file.")
+README.md is bwk's readme file.
 ```
 
 
@@ -2168,217 +2166,215 @@ import logging as log
 ```
 
 ```python
-log.basicConfig(filename=<path>, level='DEBUG')   # Configures the root logger (see Setup).
-log.debug/info/warning/error/critical(<str>)      # Sends passed message to the root logger.
-<Logger> = log.getLogger(__name__)                # Returns a logger named after the module.
-<Logger>.<level>(<str>)                           # Sends the message. Same levels as above.
-<Logger>.exception(<str>)                         # Error() that appends caught exception.
+log.basicConfig(filename=<path>)                # Configures the root logger (see Setup).
+log.debug/info/warning/error/critical(<str>)    # Sends passed message to the root logger.
+<Logger> = log.getLogger(__name__)              # Returns a logger named after the module.
+<Logger>.<level>(<str>)                         # Sends the message. Same levels as above.
+<Logger>.exception(<str>)                       # `error()` that appends caught exception.
 ```
 
 ### Setup
 ```python
 log.basicConfig(
-    filename=None,                                # Prints to stderr or appends to file.
-    format='%(levelname)s:%(name)s:%(message)s',  # Add '%(asctime)s' for local datetime.
-    level=log.WARNING,                            # Drops messages with a lower priority.
-    handlers=[log.StreamHandler(sys.stderr)]      # Uses FileHandler if filename is set.
+  filename=None,                                # Prints to stderr when filename is None.
+  filemode='a',                                 # Use mode 'w' to overwrite existing file.
+  format='%(levelname)s:%(name)s:%(message)s',  # Using '%(asctime)s' adds local datetime.
+  level=log.WARNING,                            # Drops messages that have lower priority.
+  handlers=[log.StreamHandler(sys.stderr)]      # Uses FileHandler when 'filename' is set.
 )
 ```
 
 ```python
-<Formatter> = log.Formatter('<format>')           # Formats messages according to format.
-<Handler> = log.FileHandler(<path>, mode='a')     # Appends to file. Also `encoding=None`.
-<Handler>.setFormatter(<Formatter>)               # Only outputs bare messages by default.
-<Handler>.setLevel(<int/str>)                     # Prints/saves every message by default.
-<Logger>.addHandler(<Handler>)                    # Logger can have more than one handler.
-<Logger>.setLevel(<int/str>)                      # What's sent to its/ancestors' handlers.
-<Logger>.propagate = <bool>                       # Cuts off ancestors' handlers if False.
+<Formatr> = log.Formatter('<format>')           # Formats messages using the format str.
+<Handler> = log.FileHandler(<path>, mode='a')   # Appends to file. Also `encoding=None`.
+<Handler>.setFormatter(<Formatter>)             # Only outputs bare messages by default.
+<Handler>.setLevel(<str/int>)                   # Prints/saves every message by default.
+<Logger>.addHandler(<Handler>)                  # Loggers can have more than one handler.
+<Logger>.setLevel(<str/int>)                    # What's sent to its/ancestors' handlers.
+<Logger>.propagate = <bool>                     # Cuts off ancestors' handlers if False.
 ```
-* **Parent logger can be specified by naming the child logger `'<parent>.<name>'`.**
-* **If logger doesn't have a set level, it inherits it from the first ancestor that does.**
-* **Formatter also accepts: pathname, filename, funcName, lineno, thread and process.**
-* **RotatingFileHandler creates and deletes files based on 'maxBytes', 'backupCount' args.**
+* **Parent logger can be specified by naming the child logger `'<parent_name>.<name>'`.**
+* **Logger will inherit the level from its parent if you don't set it via the setLevel() method.**
+* **Format string can contain: pathname, filename, funcName, lineno, thread and process.**
+* **RotatingFileHandler rotates files according to 'maxBytes' and 'backupCount' arguments.**
 * **An object with `'filter(<LogRecord>)'` method (or the method itself) can be added to loggers and handlers via addFilter(). Message is dropped if filter() returns a false value.**
+* **Logging messages generated by libraries are passed to the root's handlers. Level of the library's logger can be set with `'log.getLogger("<library>").setLevel(<str>)'`.**
 
-#### Creates a logger that writes all messages to a file and sends them to the root's handler that prints warnings or higher:
+#### Logger that writes messages to a file and sends them to the root's handler that prints warnings or higher:
 ```python
 >>> logger = log.getLogger('my_module')
 >>> handler = log.FileHandler('test.log', encoding='utf-8')
->>> handler.setFormatter(log.Formatter('%(asctime)s %(levelname)s:%(name)s:%(message)s'))
+>>> format_str = '%(asctime)s %(levelname)s:%(name)s:%(message)s'
+>>> handler.setFormatter(log.Formatter(format_str))
 >>> logger.addHandler(handler)
 >>> logger.setLevel('DEBUG')
 >>> log.basicConfig()
->>> log.root.handlers[0].setLevel('WARNING')
->>> logger.critical('Running out of disk space.')
-CRITICAL:my_module:Running out of disk space.
+>>> stream_handler = log.root.handlers[0]
+>>> stream_handler.setLevel('WARNING')
+>>> logger.critical('Missing config file.')
+CRITICAL:my_module:Missing config file.
 >>> print(open('test.log').read())
-2023-02-07 23:21:01,430 CRITICAL:my_module:Running out of disk space.
+2023-02-07 23:21:01,430 CRITICAL:my_module:Missing config file.
 ```
 
 
 Introspection
 -------------
 ```python
-<list> = dir()                      # Local names of variables, functions, classes and modules.
-<dict> = vars()                     # Dict of local names and their objects. Same as locals().
-<dict> = globals()                  # Dict of global names and their objects, e.g. __builtin__.
+<list> = dir()                       # Local names of objects, incl. functions/classes.
+<dict> = vars()                      # Local names and their objects. Same as locals().
+<dict> = globals()                   # Global names and their objects. E.g. __builtin__.
 ```
 
 ```python
-<list> = dir(<obj>)                 # Returns names of object's attributes (including methods).
-<dict> = vars(<obj>)                # Returns dict of writable attributes. Also <obj>.__dict__.
-<bool> = hasattr(<obj>, '<name>')   # Checks if object possesses attribute of the passed name.
-value  = getattr(<obj>, '<name>')   # Returns the object's attribute or raises AttributeError.
-setattr(<obj>, '<name>', value)     # Sets attribute. Only works on objects with __dict__ attr.
-delattr(<obj>, '<name>')            # Deletes attribute from __dict__. Also `del <obj>.<name>`.
-```
-
-```python
-<Sig>  = inspect.signature(<func>)  # Returns Signature object of the passed function or class.
-<dict> = <Sig>.parameters           # Returns dict of Parameters. Also <Sig>.return_annotation.
-<memb> = <Param>.kind               # Returns ParameterKind member (Parameter.KEYWORD_ONLY, …).
-<type> = <Param>.annotation         # Returns Parameter.empty if missing. Also <Param>.default.
+<list> = dir(<obj>)                  # Names of object's attributes, including methods.
+<dict> = vars(<obj>)                 # Dict of writable attributes. Or <obj>.__dict__.
+<bool> = hasattr(<obj>, '<name>')    # Checks if object possesses attr. of passed name.
+value  = getattr(<obj>, '<name>')    # Returns object's attr. or raises AttributeError.
+setattr(<obj>, '<name>', value)      # Only works on objects with `__dict__` attribute.
+delattr(<obj>, '<name>')             # Deletes from __dict__. Also `del <obj>.<name>`.
 ```
 
 
 Threading
 ---------
-**CPython interpreter can only run a single thread at a time. Using multiple threads won't result in a faster execution, unless at least one of the threads contains an I/O operation.**
+**Threads are functions that run concurrently. Things can get messy when they share objects. `'$ uv init --python 3.15t'` installs interpreter that can run threads on multiple cores.**
+
 ```python
-from threading import Thread, Lock, RLock, Semaphore, Event, Barrier
-from concurrent.futures import ThreadPoolExecutor, as_completed
+import threading as th, queue as qu
+import concurrent.futures as cf
 ```
 
 ### Thread
 ```python
-<Thread> = Thread(target=<function>)           # Use `args=<collection>` to set the arguments.
-<Thread>.start()                               # Starts the thread. Also <Thread>.is_alive().
-<Thread>.join()                                # Waits until the thread has finished executing.
+<Thread> = th.Thread(target=<func>)     # Use `args=<coll>` to set function's arguments.
+<Thread>.start()                        # Runs function in background. Also is_alive().
+<Thread>.join()                         # Waits until the function finishes executing.
 ```
-* **Use `'kwargs=<dict>'` to pass keyword arguments to the function.**
-* **Use `'daemon=True'`, or the program won't be able to exit while the thread is alive.**
+* **Use `'kwargs=<dict>'` to pass keyword arguments to the function, i.e. thread.**
+* **Use `'daemon=True'`, or the program won't be able to exit while thread is alive.**
 
 ### Lock
 ```python
-<lock> = Lock/RLock()                          # RLock can only be released by acquirer thread.
-<lock>.acquire()                               # Blocks (waits) until lock becomes available.
-<lock>.release()                               # Releases the lock so it can be acquired again.
+<lock> = th.Lock/RLock()                # RLock can only be released by acquirer thread.
+<lock>.acquire()                        # Waits/blocks until the lock becomes available.
+<lock>.release()                        # Releases the lock so it can be acquired again.
 ```
 
 #### Or:
 ```python
-with <lock>:                                   # Enters the block by calling method acquire().
-    ...                                        # Exits it by calling release(), even on error.
+with <lock>:                            # Enters the block by calling method acquire().
+    ...                                 # Exits it by calling release(), even on error.
 ```
 
-### Semaphore, Event, Barrier
+### Sync Objects
 ```python
-<Semaphore> = Semaphore(value=1)               # Lock that can be acquired by 'value' threads.
-<Event>     = Event()                          # Method wait() blocks until set() is called.
-<Barrier>   = Barrier(<int>)                   # Wait() blocks until it is called int times.
+<Semaphr> = th.Semaphore(value=1)       # A lock that can be acquired by value threads.
+<Event>   = th.Event()                  # `<Event>.wait()` blocks until set() is called.
+<Barrier> = th.Barrier(parties)         # Wait() blocks until it's called parties times.
 ```
 
 ### Queue
 ```python
-<Queue> = queue.Queue(maxsize=0)               # A first-in-first-out queue. It's thread safe.
-<Queue>.put(<obj>)                             # The call blocks until queue stops being full.
-<Queue>.put_nowait(<obj>)                      # Raises queue.Full exception if queue is full.
-<obj> = <Queue>.get()                          # The call blocks until queue stops being empty.
-<obj> = <Queue>.get_nowait()                   # Raises queue.Empty exception if it is empty.
+<Queue> = qu.Queue(maxsize=0)           # A first-in-first-out queue. It's thread safe.
+<Queue>.put(<obj>)                      # The call blocks until queue stops being full.
+<Queue>.put_nowait(<obj>)               # Raises the qu.Full exception if queue is full.
+<obj> = <Queue>.get()                   # The call blocks until queue stops being empty.
+<obj> = <Queue>.get_nowait()            # Raises the qu.Empty exception if it is empty.
 ```
 
-### Thread Pool Executor
+### Thread Executor
 ```python
-<Exec> = ThreadPoolExecutor(max_workers=None)  # Also `with ThreadPoolExecutor() as <name>: …`.
-<iter> = <Exec>.map(<func>, <args_1>, ...)     # Multithreaded and non-lazy map(). Keeps order.
-<Futr> = <Exec>.submit(<func>, <arg_1>, ...)   # Creates a thread and returns its Future obj.
-<Exec>.shutdown()                              # Waits for all the threads to finish executing.
+<Exec> = cf.ThreadPoolExecutor()        # Or use `with ThreadPoolExecutor() as <name>:`.
+<iter> = <Exec>.map(<fn>, <args>, …)    # Multithreaded and non-lazy map(). Keeps order.
+<Futr> = <Exec>.submit(<fn>, <arg>, …)  # Queues function for execution. Returns Future.
+<Exec>.shutdown()                       # Waits until all submitted tasks are completed.
 ```
 
 ```python
-<bool> = <Future>.done()                       # Checks if the thread has finished executing.
-<obj>  = <Future>.result(timeout=None)         # Raises TimeoutError after 'timeout' seconds.
-<bool> = <Future>.cancel()                     # Cancels or returns False if running/finished.
-<iter> = as_completed(<coll_of_Futures>)       # `next(<iter>)` returns next completed Future.
+<iter> = cf.as_completed(<Futrs>)       # `next(<iter>)` returns next completed Future.
+<obj>  = <Future>.result()              # Raises TimeoutError if `timeout=<fl>` is used.
+<bool> = <Future>.done()                # Returns True if function has finished running.
+<bool> = <Future>.cancel()              # Just returns False if func is already running.
 ```
-* **Map() and as\_completed() also accept 'timeout'. It causes futures.TimeoutError when next() is called/blocking. Map() times from original call and as_completed() from first call to next(). As\_completed() fails if next() is called too late, even if all threads are done.**
-* **Exceptions that happen inside threads are raised when map iterator's next() or Future's result() are called. Future's exception() method returns an exception object or None.**
-* **ProcessPoolExecutor provides true parallelism but: everything sent to/from workers must be [pickable](#pickle), queues must be sent using executor's 'initargs' and 'initializer' parameters, and executor should only be reachable via `'if __name__ == "__main__": ...'`.**
+* **Map() and as\_completed() also accept 'timeout' arg. It causes _futures.TimeoutError_ when next() is called or blocking. Map() times from original call and as_completed() from first call to next(). As\_completed() fails if next() is called too late, even if all tasks are done.**
+* **Exceptions that happen inside threads are raised when map's next() or Future's result() method is called. Future's exception() method returns caught exception object or None.**
+* **ProcessPoolExecutor provides true parallelism but: everything sent to and from workers must be [pickable](#pickle), queues must be sent using executor's 'initargs' and 'initializer' param&shy;eters, and executor should only be reachable via `'if __name__ == "__main__": …'`.**
 
 
-Coroutines
-----------
+Asyncio
+-------
 * **Coroutines have a lot in common with threads, but unlike threads, they only give up control when they call another coroutine and they don’t consume as much memory.**
 * **Coroutine definition starts with `'async'` keyword and its call with `'await'` keyword.**
-* **Use `'asyncio.run(<coroutine>)'` to start the first/main coroutine.**
+* **Execute `'asyncio.run(<coroutine>)'` to start running the first/main coroutine.**
 
 ```python
-import asyncio as aio
+import asyncio as ac
 ```
 
 ```python
-<coro> = <async_function>(<args>)          # Creates a coroutine by calling async def function.
-<obj>  = await <coroutine>                 # Starts the coroutine. Returns its result or None.
-<task> = aio.create_task(<coroutine>)      # Schedules it for execution. Always keep the task.
-<obj>  = await <task>                      # Returns coroutine's result. Also <task>.cancel().
+<coro> = <async_function>(<args>)        # Creates a coroutine by calling async func.
+<obj>  = await <coroutine>               # Starts coroutine. Returns result or None.
+<task> = ac.create_task(<coroutine>)     # Schedules coroutine. Always keep the task.
+<obj>  = await <task>                    # Returns the result. Also <task>.cancel().
 ```
 
 ```python
-<coro> = aio.gather(<coro/task>, ...)      # Schedules coros. Returns list of results on await.
-<coro> = aio.wait(<tasks>, return_when=…)  # `'ALL/FIRST_COMPLETED'`. Returns (done, pending).
-<iter> = aio.as_completed(<coros/tasks>)   # Iter of coros. Each returns next result on await.
+<coro> = ac.gather(<coro/task>, ...)     # Schedules coros. Returns list of results.
+<iter> = ac.as_completed(<coros/tasks>)  # `await next(<iter>)` returns next result.
+<coro> = ac.wait(<tasks>)                # Accepts `return_when=ac.FIRST_COMPLETED`.
 ```
 
 #### Runs a terminal game where you control an asterisk that must avoid numbers:
 ```python
-import asyncio, collections, curses, curses.textpad, enum, random
+import asyncio as ac, collections as co, curses, curses.textpad, enum, random
 
-P = collections.namedtuple('P', 'x y')     # Position (x and y coordinates).
-D = enum.Enum('D', 'n e s w')              # Direction (north, east, etc.).
-W, H = 15, 7                               # Width and height of the field.
+P = co.namedtuple('P', 'x y')            # Position (x and y coordinates).
+D = enum.Enum('D', 'n e s w')            # Direction (north, east, etc.).
+W, H = 15, 7                             # Width and height of the field.
 
 def main(screen):
-    curses.curs_set(0)                     # Makes the cursor invisible.
-    screen.nodelay(True)                   # Makes getch() non-blocking.
-    asyncio.run(main_coroutine(screen))    # Starts running asyncio code.
+    curses.curs_set(0)                   # Makes the cursor invisible.
+    screen.nodelay(True)                 # Makes getch() non-blocking.
+    ac.run(main_coroutine(screen))       # Starts running asyncio code.
 
-async def main_coroutine(screen):
-    moves = asyncio.Queue()
-    state = {'*': P(0, 0)} | {id_: P(W//2, H//2) for id_ in range(10)}
-    ai    = [random_controller(id_, moves) for id_ in range(10)]
-    mvc   = [controller(screen, moves), model(moves, state), view(state, screen)]
-    tasks = [asyncio.create_task(coro) for coro in ai + mvc]
-    await asyncio.wait(tasks, return_when=asyncio.FIRST_COMPLETED)
+async def main_coroutine(scr):
+    moves = ac.Queue()
+    state = {'*': P(0, 0)} | dict.fromkeys(range(10), P(W//2, H//2))
+    ai = [random_controller(id_, moves) for id_ in range(10)]
+    mvc = [controller(scr, moves), model(moves, state), view(state, scr)]
+    tasks = [ac.create_task(coro) for coro in ai + mvc]
+    await ac.wait(tasks, return_when=ac.FIRST_COMPLETED)
 
 async def random_controller(id_, moves):
     while True:
         d = random.choice(list(D))
         moves.put_nowait((id_, d))
-        await asyncio.sleep(random.triangular(0.01, 0.65))
+        await ac.sleep(random.triangular(0.01, 0.65))
 
-async def controller(screen, moves):
+async def controller(scr, moves):
     while True:
         key_mappings = {258: D.s, 259: D.n, 260: D.w, 261: D.e}
-        if d := key_mappings.get(screen.getch()):
+        if d := key_mappings.get(scr.getch()):
             moves.put_nowait(('*', d))
-        await asyncio.sleep(0.005)
+        await ac.sleep(0.005)
 
 async def model(moves, state):
     while state['*'] not in (state[id_] for id_ in range(10)):
         id_, d = await moves.get()
-        deltas = {D.n: P(0, -1), D.e: P(1, 0), D.s: P(0, 1), D.w: P(-1, 0)}
-        state[id_] = P((state[id_].x + deltas[d].x) % W, (state[id_].y + deltas[d].y) % H)
+        dx, dy = (d == D.e) - (d == D.w), (d == D.s) - (d == D.n)
+        state[id_] = P((state[id_].x + dx) % W, (state[id_].y + dy) % H)
 
-async def view(state, screen):
-    offset = P(curses.COLS//2 - W//2, curses.LINES//2 - H//2)
+async def view(state, scr):
+    x, y = curses.COLS//2 - W//2, curses.LINES//2 - H//2
     while True:
-        screen.erase()
-        curses.textpad.rectangle(screen, offset.y-1, offset.x-1, offset.y+H, offset.x+W)
+        scr.erase()
+        curses.textpad.rectangle(scr, y-1, x-1, y+H, x+W)
         for id_, p in state.items():
-            screen.addstr(offset.y + (p.y - state['*'].y + H//2) % H,
-                          offset.x + (p.x - state['*'].x + W//2) % W, str(id_))
-        screen.refresh()
-        await asyncio.sleep(0.005)
+            dx, dy = p.x - state['*'].x + W//2, p.y - state['*'].y + H//2
+            scr.addstr(y + (dy % H), x + (dx % W), str(id_))
+        scr.refresh()
+        await ac.sleep(0.005)
 
 if __name__ == '__main__':
     curses.wrapper(main)
@@ -2406,11 +2402,11 @@ Plot
 # $ pip3 install matplotlib
 import matplotlib.pyplot as plt
 
-plt.plot/bar/scatter(x_data, y_data [, label=<str>])  # Also plt.plot(y_data).
-plt.legend()                                          # Adds a legend of labels.
-plt.title/xlabel/ylabel(<str>)                        # Adds title or axis label.
-plt.show()                                            # Also plt.savefig(<path>).
-plt.clf()                                             # Clears the plot (figure).
+plt.plot/bar/scatter(x_data, y_data, label=None)  # Accepts plt.plot(y_data).
+plt.legend()                                      # Adds a legend of labels.
+plt.title/xlabel/ylabel(<str>)                    # Adds title or axis label.
+plt.show()                                        # Also plt.savefig(<path>).
+plt.clf()                                         # Clears the plot (figure).
 ```
 
 
@@ -2460,19 +2456,19 @@ if __name__ == '__main__':
 
 GUI App
 -------
-#### Runs a desktop app for converting weights from metric units into pounds:
+#### Runs a desktop app for converting metric weights into pounds:
 
 ```python
 # $ pip3 install FreeSimpleGUI
 import FreeSimpleGUI as sg
 
-text_box = sg.Input(default_text='100', enable_events=True, key='QUANTITY')
-dropdown = sg.InputCombo(['g', 'kg', 't'], 'kg', readonly=True, enable_events=True, k='UNIT')
-label    = sg.Text('100 kg is 220.462 lbs.', key='OUTPUT')
-window   = sg.Window('Weight Converter', [[text_box, dropdown], [label], [sg.Button('Close')]])
+field = sg.Input(default_text='100', enable_events=True, key='QUANTITY')
+menu = sg.Drop(['g', 'kg', 't'], 'kg', readonly=True, enable_events=True, k='UNIT')
+text = sg.Text('is 220.462 lbs.', key='RESULT')
+win = sg.Window('GUI App', [[field, menu], [text], [sg.Button('Close')]])
 
 while True:
-    event, values = window.read()
+    event, values = win.read()
     if event in [sg.WIN_CLOSED, 'Close']:
         break
     try:
@@ -2481,8 +2477,8 @@ while True:
         continue
     unit = values['UNIT']
     lbs = quantity * {'g': 0.001, 'kg': 1, 't': 1000}[unit] / 0.45359237
-    window['OUTPUT'].update(value=f'{quantity} {unit} is {lbs:g} lbs.')
-window.close()
+    win['RESULT'].update(value=f'is {lbs:g} lbs.')
+win.close()
 ```
 
 
@@ -2497,7 +2493,7 @@ get = lambda url: requests.get(url, headers={'User-Agent': 'cpc-bot'})
 response = get('https://en.wikipedia.org/wiki/Python_(programming_language)')
 document = bs4.BeautifulSoup(response.text, 'html.parser')
 table = document.find('table', class_='infobox vevent')
-python_url = table.find('th', text='Website').next_sibling.a['href']
+python_url = table.find('th', string='Website').next_sibling.a['href']
 logo_url = table.find('img')['src']
 filename = os.path.basename(logo_url)
 with open(filename, 'wb') as file:
@@ -2513,41 +2509,41 @@ from selenium import webdriver
 ```
 
 ```python
-<Drv> = webdriver.Chrome/Firefox/Safari/Edge()  # Opens the browser. Also <Driver>.quit().
-<Drv>.implicitly_wait(seconds)                  # Sets timeout for find_element/s() methods.
-<Drv>.get('<url>')                              # Blocks until browser fires the load event.
-<str> = <Drv>.page_source                       # Returns HTML of the page's current state.
-<El>  = <Drv/El>.find_element('xpath', <str>)   # Accepts '//<tag>[@<attr_name>="<val>"]…'.
-<str> = <El>.get_attribute('<name>')            # Returns attribute or property if exists.
-<El>.click/clear()                              # Also <El>.text and <El>.send_keys(<str>).
+<Drv> = webdriver.Chrome/Firefox/Safari()      # Opens the browser. Also `<Driver>.quit()`.
+<Drv>.implicitly_wait(seconds)                 # Sets timeout for find_element/s() methods.
+<Drv>.get('<url>')                             # Blocks until browser fires the load event.
+<str> = <Drv>.page_source                      # Returns HTML of the page's current state.
+<El>  = <Drv/El>.find_element('xpath', <str>)  # Accepts '//<tag>[@<attr_name>="<val>"]…'.
+<str> = <El>.get_attribute('<name>')           # Returns attribute or a property if exists.
+<El>.click/clear()                             # Also <El>.text and <El>.send_keys(<str>).
 ```
 
-#### XPath — also available in lxml, Scrapy, and browser's console via `'$x("<xpath>")'`:
+#### XPath — available in browser's console via `'$x("<xpath>")'`:
 ```python
-<xpath>     = //<element>[/ or // <element>]    # E.g. …/child, …//descendant, …/../sibling.
-<xpath>     = //<element>/following::<element>  # Next element. Also preceding::, parent::.
-<element>   = <tag><conditions><index>          # Tag accepts */a/…. Use [1/2/…] for index.
-<condition> = [<sub_cond> [and/or <sub_cond>]]  # Use not(<sub_cond>) to negate condition.
-<sub_cond>  = @<attr>[="<val>"]                 # `text()=` and `.=` match (complete) text.
-<sub_cond>  = contains(@<attr>, "<val>")        # Is <val> a substring of attribute's value?
-<sub_cond>  = [//]<element>                     # Has matching child? Descendant if //<el>.
+<xpath>   = //<element>[/ or // <element>]     # E.g. …/child, …//descendant, …/../sibling.
+<xpath>   = //<el>/following-sibling::<el>     # Looks under first element. Also parent::.
+<element> = <tag><conditions><index>           # Tag accepts */a/…. Use [1/2/…] for index.
+<condit.> = [<sub_con> [and/or <sub_con>]]     # Use not(<sub_con>) to negate subcondition.
+<sub_con> = @<attr>[="<val>"]                  # `text()=` and `.=` match (complete) text.
+<sub_con> = contains(@<attr>, "<val>")         # Is <val> a substring of attribute's value?
+<sub_con> = <element>                          # Has matching child? Descendant if //<el>.
 ```
 
 
 Web App
 -------
-**Flask is a micro web framework/server. If you just want to open a html file in a web browser use `'webbrowser.open(<path>)'` instead.**
+**Flask is a micro web framework that also includes a simple WSGI/HTTP server. If you just want to open a HTML file in a web browser use `'webbrowser.open(<path>)'` instead.**
 ```python
 # $ pip3 install flask
 import flask as fl
 ```
 
 ```python
-app = fl.Flask(__name__)                   # Returns the app object. Put at the top.
-app.run(host=None, port=None, debug=None)  # Same as `$ flask --app FILE run --ARG=VAL`.
+app = fl.Flask(__name__)                   # Returns app object. Put at the top.
+app.run(host=None, port=None, debug=None)  # Or `$ flask --app FILE run --ARG=…`.
 ```
 * **Starts the app at `'http://localhost:5000'`. Use `'host="0.0.0.0"'` to run externally.**
-* **Install a WSGI server like [Waitress](https://flask.palletsprojects.com/en/latest/deploying/waitress/) and a HTTP server such as [Nginx](https://flask.palletsprojects.com/en/latest/deploying/nginx/) for better security.**
+* **Install a [WSGI](https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface) server like [Waitress](https://flask.palletsprojects.com/en/latest/deploying/waitress/) and a HTTP server such as [Nginx](https://flask.palletsprojects.com/en/latest/deploying/nginx/) to get better security.**
 * **Debug mode restarts the app whenever script changes and displays errors in the browser.**
 
 ### Serving Files
@@ -2561,12 +2557,12 @@ def serve_file(filename):
 ```python
 @app.route('/<sport>')
 def serve_html(sport):
-    return fl.render_template_string('<h1>{{title}}</h1>', title=sport)
+    return fl.render_template_string('<h1>{{t}}</h1>', t=sport)
 ```
 * **`'fl.render_template(filename, <kwargs>)'` renders a file located in 'templates' dir.**
 * **`'fl.abort(<int>)'` returns error code and `'return fl.redirect(<url>)'` redirects.**
 * **`'fl.request.args[<str>]'` returns parameter from query string (URL part right of '?').**
-* **`'fl.session[<str>] = <obj>'` stores session data. It requires secret key to be set at the startup with `'app.secret_key = <str>'`.**
+* **`'fl.session[<str>] = <obj>'` stores session data and `'fl.session.clear()'` clears it. A session cookie key needs to be set at the startup with `'app.secret_key = <str>'`.**
 
 ### Serving JSON
 ```python
@@ -2582,9 +2578,9 @@ def serve_json(sport):
 >>> import threading, requests
 >>> threading.Thread(target=app.run, daemon=True).start()
 >>> url = 'http://localhost:5000/football/odds'
->>> response = requests.post(url, data={'team': 'arsenal f.c.'})
->>> response.json()
-{'team': 'arsenal f.c.', 'odds': [2.09, 3.74, 3.68]}
+>>> resp = requests.post(url, data={'team': 'Arsenal FC'})
+>>> resp.json()
+{'team': 'Arsenal FC', 'odds': [2.09, 3.74, 3.68]}
 ```
 
 
@@ -2595,13 +2591,13 @@ Profiling
 from time import perf_counter
 start_time = perf_counter()
 ...
-duration_in_seconds = perf_counter() - start_time
+seconds = perf_counter() - start_time
 ```
 
 ### Timing a Snippet
 ```python
 >>> from timeit import timeit
->>> timeit('list(range(10000))', number=1000, globals=globals(), setup='pass')
+>>> timeit('list(range(10_000))', number=1000, globals=globals())
 0.19373
 ```
 
@@ -2610,44 +2606,44 @@ duration_in_seconds = perf_counter() - start_time
 $ pip3 install line_profiler
 $ echo '@profile
 def main():
-    a = list(range(10000))
-    b = set(range(10000))
+    a = list(range(10_000))
+    b = set(range(10_000))
 main()' > test.py
 $ kernprof -lv test.py
 Line #      Hits         Time  Per Hit   % Time  Line Contents
 ==============================================================
      1                                           @profile
      2                                           def main():
-     3         1        253.4    253.4     32.2      a = list(range(10000))
-     4         1        534.1    534.1     67.8      b = set(range(10000))
+     3         1        253.4    253.4     32.2      a = list(range(10_000))
+     4         1        534.1    534.1     67.8      b = set(range(10_000))
 ```
 
-### Call and Flame Graphs
+### Visualizations
 ```bash
-$ apt/brew install graphviz && pip3 install gprof2dot snakeviz  # Or download installer.
-$ tail --lines=+2 test.py > test.py                             # Removes the first line.
-$ python3 -m cProfile -o test.prof test.py                      # Runs a tracing profiler.
-$ gprof2dot --format=pstats test.prof | dot -T png -o test.png  # Generates a call graph.
-$ xdg-open/open test.png                                        # Displays the call graph.
-$ snakeviz test.prof                                            # Displays a flame graph.
+$ apt install graphviz && pip3 install gprof2dot snakeviz  # Or install graphviz.exe.
+$ tail -n +2 test.py > test.tmp && mv test.tmp test.py     # Removes the first line.
+$ python3 -m cProfile -o test.prof test.py                 # Runs a tracing profiler.
+$ gprof2dot -f pstats test.prof | dot -T png -o test.png   # Generates a call graph.
+$ xdg-open test.png                                        # Displays the call graph.
+$ snakeviz test.prof                                       # Displays a flame graph.
 ```
 
-### Sampling and Memory Profilers
+### Sampling Profilers
 ```text
-+--------------+------------+-------------------------------+-------+------+
-| pip3 install |   Target   |          How to run           | Lines | Live |
-+--------------+------------+-------------------------------+-------+------+
-| pyinstrument |    CPU     | pyinstrument test.py          |  No   | No   |
-| py-spy       |    CPU     | py-spy top -- python3 test.py |  No   | Yes  |
-| scalene      | CPU+Memory | scalene test.py               |  Yes  | No   |
-| memray       |   Memory   | memray run --live test.py     |  Yes  | Yes  |
-+--------------+------------+-------------------------------+-------+------+
++--------------+-----------+-------------------------------+-------+------+
+| pip3 install |  Profiles |          How to run           | Lines | Live |
++--------------+-----------+-------------------------------+-------+------+
+| pyinstrument |    CPU    | pyinstrument test.py          |  No   | No   |
+| py-spy       |    CPU    | py-spy top -- python3 test.py |  No   | Yes  |
+| scalene      | CPU & RAM | scalene test.py               |  Yes  | No   |
+| memray       |    RAM    | memray run --live test.py     |  Yes  | Yes  |
++--------------+-----------+-------------------------------+-------+------+
 ```
 
 
 NumPy
 -----
-**Array manipulation mini-language. It can run up to one hundred times faster than the equivalent Python code. An even faster alternative that runs on a GPU is called CuPy.**
+**Array manipulation library. Can run hundred times faster than equivalent Python code.**
 
 ```python
 # $ pip3 install numpy
@@ -2655,78 +2651,82 @@ import numpy as np
 ```
 
 ```python
-<array> = np.array(<list/list_of_lists/…>)            # NumPy array of one or more dimensions.
-<array> = np.zeros/ones/empty(shape)                  # Pass a tuple of ints (dimension sizes).
-<array> = np.arange(from_inc, to_exc, ±step)          # Also np.linspace(start, stop, length).
-<array> = np.random.randint(from_inc, to_exc, shape)  # Also random.uniform(low, high, shape).
+<array> = np.array(<list/list_of_lists/…>)          # NumPy array. Accepts `dtype=np.int64`.
+<array> = np.load(<path/file>)                      # Save array with np.save(<path>, <arr>).
 ```
 
 ```python
-<view>  = <array>.reshape(shape)                      # Also `<array>.shape = (<int>, [...])`.
-<array> = <array>.flatten()                           # Returns 1d copy. Also <array>.ravel().
-<view>  = <array>.transpose()                         # Flips the table over its main diagonal.
+<array> = np.zeros/ones/empty(shape)                # Pass a tuple of ints (dimension sizes).
+<array> = np.arange(from, to_exc, ±step)            # Also np.linspace(start, stop, length).
+<array> = np.random.randint(from, to_exc, shape)    # Also random.uniform(low, high, shape).
 ```
 
 ```python
-<array> = np.copy/abs/sqrt/log/int64(<array>)         # Returns a new array of the same shape.
-<array> = <array>.sum/max/mean/argmax/all(axis)       # Aggregates dimension with passed index.
-<array> = np.apply_along_axis(<func>, axis, <array>)  # Func can return a scalar or an array.
+<view>  = <array>.reshape(shape)                    # Also `<array>.shape = (<int>, [...])`.
+<array> = <array>.flatten()                         # Returns 1d copy. Also <array>.ravel().
 ```
 
 ```python
-<array> = np.concatenate(<list_of_arrays>, axis=0)    # Links arrays along first axis (rows).
-<array> = np.vstack/column_stack(<list_of_arrays>)    # A 1d array is treated as a row/column.
-<array> = np.tile/repeat(<array>, <int/s> [, axis])   # Tiles the array or repeats elements.
+<array> = np.abs/sqrt/log/copy(<array>)             # Returns a new array of the same shape.
+<array> = <array>.sum/max/mean/argmax(axis)         # Aggregates dimension with passed index.
+<array> = np.apply_along_axis(<func>, axis, <arr>)  # Func. can return a scalar or an array.
+```
+
+```python
+<array> = np.concat(<arrays>, axis=0)               # Links arrays along first axis (rows).
+<array> = np.vstack/column_stack(<arrays>)          # A 1d array is treated as a row/column.
+<array> = np.tile/repeat(<arr>, <int/s> [, axis])   # Tiles whole array or repeats elements.
 ```
 * **Shape is a tuple of dimension sizes. A 100x50 RGB image has shape (50, 100, 3).**
-* **Axis is an index of a dimension. Leftmost dimension has index 0. Summing the RGB image along axis 2 will return a greyscale image with shape (50, 100).**
+* **Axis is an index of a dimension. Leftmost dimension has index 0. Summing the RGB&nbsp;image along axis 2 will return a greyscale image with shape (50, 100).**
 
 ### Indexing
 ```perl
-<el>       = <2d>[row_index, col_index]               # Also `<3d>[<int>, <int>, <int>]`.
-<1d_view>  = <2d>[row_index]                          # Also `<3d>[<int>, <int>, <slice>]`.
-<1d_view>  = <2d>[:, col_index]                       # Also `<3d>[<int>, <slice>, <int>]`.
-<2d_view>  = <2d>[from:to_row_i, from:to_col_i]       # Also `<3d>[<int>, <slice>, <slice>]`.
+<object>   = <2d>[row_index, col_index]             # Or <3d>[<int>, <int>, <int>].
+<1d_view>  = <2d>[row_index]                        # Or <3d>[<int>, <int>, <slice>].
+<1d_view>  = <2d>[:, col_index]                     # Or <3d>[<int>, <slice>, <int>].
+<2d_view>  = <2d>[row_i:to_exc, col_i:to_exc]       # Or <3d>[<int>, <slice>, <slice>].
 ```
 
 ```perl
-<1d_array> = <2d>[row_indices, col_indices]           # Also `<3d>[<int/1d>, <1d>, <1d>]`.
-<2d_array> = <2d>[row_indices]                        # Also `<3d>[<int/1d>, <1d>, <slice>]`.
-<2d_array> = <2d>[:, col_indices]                     # Also `<3d>[<int/1d>, <slice>, <1d>]`.
-<2d_array> = <2d>[np.ix_(row_indices, col_indices)]   # Also `<3d>[<int/1d/2d>, <2d>, <2d>]`.
+<1d_array> = <2d>[row_indices, col_indices]         # Or <3d>[<int/1d>, <1d>, <1d>].
+<2d_array> = <2d>[row_indices]                      # Or <3d>[<int/1d>, <1d>, <slice>].
+<2d_array> = <2d>[:, col_indices]                   # Or <3d>[<int/1d>, <slice>, <1d>].
+<2d_array> = <2d>[np.ix_(row_is, col_is)]           # Or <3d>[<int/1d/2d>, <2d>, <2d>].
 ```
 
 ```perl
-<2d_bools> = <2d> > <el/1d/2d>                        # A 1d object must be a size of a row.
-<1/2d_arr> = <2d>[<2d/1d_bools>]                      # A 1d object must be a size of a col.
+<2d_bools> = <2d> > <el/1d/2d>                      # A 1d object must be size of row.
+<1/2d_arr> = <2d>[<2d/1d_bools>]                    # A 1d object must be size of col.
 ```
-* **`':'` returns a slice of all dimension's indices. Omitted dimensions default to `':'`.**
-* **Python converts `'obj[i, j]'` to `'obj[(i, j)]'`. This makes `'<2d>[row_i, col_i]'` and `'<2d>[row_indices]'` indistinguishable to NumPy if tuple of two indices is passed!**
-* **`'ix_([1, 2], [3, 4])'` returns `'[[1], [2]]'` and `'[[3, 4]]'`. Due to broadcasting rules, this is the same as using `'[[1, 1], [2, 2]]'` and `'[[3, 4], [3, 4]]'`.**
+* **`':'` returns a slice of all dimension's indices. If dimension is omitted, it defaults to `':'`.**
+* **Passing two slices (line 4) works the same as when a slice and 1d array are passed (line 7).**
+* **Python converts `'obj[i, j]'` to `'obj[(i, j)]'`. This makes `'<2d>[row_i, col_i]'` and `'<2d>[row_indices]'` indistinguishable to NumPy if tuple of two indices is passed.**
+* **`'ix_([1, 2], [3, 4])'` returns `'[[1], [2]]'` and `'[[3, 4]]'`. Due to broadcasting rules, this is the same as indexing via `'[[1, 1], [2, 2]]'` and `'[[3, 4], [3, 4]]'`.**
 * **Any value that is broadcastable to the indexed shape can be assigned to the selection.**
 
 ### Broadcasting
-**A set of rules by which NumPy functions operate on arrays of different shapes.**
+**Array reshaping procedure used by arithmetic operations, etc.**
 ```python
-left  = np.array([0.1,  0.6,  0.8])                   # I.e. `left.shape  == (3,)`.
-right = np.array([[0.1], [0.6], [0.8]])               # I.e. `right.shape == (3, 1)`.
+array_a = np.array([0.1,  0.6,  0.8])               # I.e. `array_a.shape == (3,)`.
+array_b = np.array([[0.1], [0.6], [0.8]])           # I.e. `array_b.shape == (3, 1)`.
 ```
 
 #### 1. If array shapes differ in length, left-pad the shorter shape with ones:
 ```python
-left  = np.array([[0.1,  0.6,  0.8]])                 # I.e. `left.shape  == (1, 3)`.
-right = np.array([[0.1], [0.6], [0.8]])               # I.e. `right.shape == (3, 1)`.
+array_a = np.array([[0.1,  0.6,  0.8]])             # I.e. `array_a.shape == (1, 3)`.
+array_b = np.array([[0.1], [0.6], [0.8]])           # I.e. `array_b.shape == (3, 1)`.
 ```
 
-#### 2. If any dimensions differ in size, expand the ones that have size 1 by duplicating their elements:
+#### 2. Expand dimensions with size 1 by duplicating their elements/arrays:
 ```python
-left  = np.array([[0.1,  0.6,  0.8],                  # I.e. `left.shape  == (3, 3)`.
-                  [0.1,  0.6,  0.8],
-                  [0.1,  0.6,  0.8]])
+array_a = np.array([[0.1,  0.6,  0.8],              # I.e. `array_a.shape == (3, 3)`.
+                    [0.1,  0.6,  0.8],
+                    [0.1,  0.6,  0.8]])
 
-right = np.array([[0.1,  0.1,  0.1],                  # I.e. `right.shape == (3, 3)`.
-                  [0.6,  0.6,  0.6],
-                  [0.8,  0.8,  0.8]])
+array_b = np.array([[0.1,  0.1,  0.1],              # I.e. `array_b.shape == (3, 3)`.
+                    [0.6,  0.6,  0.6],
+                    [0.8,  0.8,  0.8]])
 ```
 
 ### Example
@@ -2761,33 +2761,33 @@ from PIL import Image
 ```
 
 ```python
-<Image> = Image.new('RGB', (width, height))   # Creates an image. Also `color=<tuple_of_ints>`.
-<Image> = Image.open(<path>)                  # Identifies format based on the file's contents.
-<Image> = <Image>.convert('<mode>')           # Converts the image to the new mode (see Modes).
-<Image>.save(<path>)                          # Also `quality=<int>` if extension is jpg/jpeg.
-<Image>.show()                                # Displays image in system's default preview app.
+<Image> = Image.new('RGB', (width, heig))  # Creates an image. Also `color=<tuple_of_ints>`.
+<Image> = Image.open(<path>)               # Identifies format based on the file's contents.
+<Image> = <Image>.convert('<mode>')        # Converts the image to the new mode (see Modes).
+<Image>.save(<path>)                       # Also `quality=<int>` if extension is jpg/jpeg.
+<Image>.show()                             # Displays image in system's default preview app.
 ```
 
 ```python
-<int/tup> = <Image>.getpixel((x, y))          # Returns the pixel's value, that is, its color.
-<ImgCore> = <Image>.getdata()                 # Returns a flattened view of the pixel values.
-<Image>.putpixel((x, y), <int/tuple>)         # Updates pixel's value. Clips passed integer/s.
-<Image>.putdata(<list/ImgCore>)               # Updates pixels with a copy of passed sequence.
-<Image>.paste(<Image>, (x, y))                # Draws passed image at the specified location.
+<int/tup> = <Image>.getpixel((x, y))       # Returns the pixel's value, that is, its color.
+<ImgCore> = <Image>.getdata()              # Returns a flattened view of the pixel values.
+<Image>.putpixel((x, y), <int/tuple>)      # Updates pixel's value. Clips passed integer/s.
+<Image>.putdata(<list/ImgCore>)            # Updates pixels with a copy of passed sequence.
+<Image>.paste(<Image>, (x, y))             # Draws passed image at the specified location.
 ```
 
 ```python
-<Image> = <Image>.filter(<Filter>)            # E.g. `<Image>.filter(ImageFilter.FIND_EDGES)`.
-<Image> = <Enhance>.enhance(<float>)          # E.g. `ImageEnhance.Color(<Image>).enhance(2)`.
+<Image> = <Image>.filter(<Filter>)         # Accepts ImageFilter.BLUR/SHARPEN/FIND_EDGES/….
+<Image> = <Enhance>.enhance(<float>)       # E.g. `ImageEnhance.Contrast/Color/…(<Image>)`.
 ```
 
 ```python
-<array> = np.array(<Image>)                   # Creates a 2d or 3d NumPy array from the image.
-<Image> = Image.fromarray(np.uint8(<array>))  # Use `<array>.clip(0, 255)` to clip the values.
+<array> = numpy.array(<Image>)             # Creates a 2d or 3d NumPy array from the image.
+<Image> = Image.fromarray(<array>)         # Clip values with np.uint8(<arr>.clip(0, 255)).
 ```
 
 ### Modes
-* **`'L'` - Lightness (greyscale image). Each pixel is an integer between 0 and 255.**
+* **`'L'` - Lightness (greyscale image). Each pixel is stored as an int between 0 and 255.**
 * **`'RGB'` - Red, green, blue (true color image). Each pixel is a tuple of three integers.**
 * **`'RGBA'` - RGB with alpha. Low alpha (i.e. fourth int) makes pixel more transparent.**
 * **`'HSV'` - Hue, saturation, value. Three ints representing color in HSV color space.**
@@ -2796,10 +2796,10 @@ from PIL import Image
 ### Examples
 #### Creates a PNG image of a rainbow gradient:
 ```python
-WIDTH, HEIGHT = 100, 100
-n_pixels = WIDTH * HEIGHT
+W, H = 100, 100
+n_pixels = W * H
 hues = (255 * i/n_pixels for i in range(n_pixels))
-img = Image.new('HSV', (WIDTH, HEIGHT))
+img = Image.new('HSV', (W, H))
 img.putdata([(int(h), 255, 255) for h in hues])
 img.convert('RGB').save('test.png')
 ```
@@ -2807,7 +2807,7 @@ img.convert('RGB').save('test.png')
 #### Adds noise to the PNG image and displays it:
 ```python
 from random import randint
-add_noise = lambda value: max(0, min(255, value + randint(-20, 20)))
+add_noise = lambda i: max(0, min(255, i + randint(-20, 20)))
 img = Image.open('test.png').convert('HSV')
 img.putdata([(add_noise(h), s, v) for h, s, v in img.getdata()])
 img.show()
@@ -2816,19 +2816,19 @@ img.show()
 ### Image Draw
 ```python
 from PIL import ImageDraw
-<Draw> = ImageDraw.Draw(<Image>)              # An object for adding 2D graphics to the image.
-<Draw>.point((x, y))                          # Draws a point. Accepts `fill=<int/tuple/str>`.
-<Draw>.line((x1, y1, x2, y2 [, ...]))         # For anti-aliasing use <Image>.resize((w, h)).
-<Draw>.arc((x1, y1, x2, y2), deg1, deg2)      # Draws ellipse's arc in a clockwise direction.
-<Draw>.rectangle((x1, y1, x2, y2))            # Also rounded_rectangle() and regular_polygon().
-<Draw>.polygon((x1, y1, x2, y2, ...))         # The last point gets connected to the first one.
-<Draw>.ellipse((x1, y1, x2, y2))              # To rotate it use <Image>.rotate(anticlock_deg).
-<Draw>.text((x, y), <str>)                    # Also `font=ImageFont.truetype(<path>, size)`.
+<Draw> = ImageDraw.Draw(<Image>)           # An object for adding 2D graphics to the image.
+<Draw>.point((x, y))                       # Draws a point. Accepts `fill=<int/tuple/str>`.
+<Draw>.line((x1, y1, x2, y2 [, ...]))      # To get anti-aliasing use <Img>.resize((w, h)).
+<Draw>.arc((x1, y1, x2, y2), deg1, deg2)   # Draws arc of an ellipse in clockwise direction.
+<Draw>.rectangle((x1, y1, x2, y2))         # Also rounded_rectangle() and regular_polygon().
+<Draw>.polygon((x1, y1, x2, y2, ...))      # The last point gets connected to the first one.
+<Draw>.ellipse((x1, y1, x2, y2))           # To rotate it use <Image>.rotate(anticlock_deg).
+<Draw>.text((x, y), <str>)                 # Accepts `font=ImageFont.truetype(path, size)`.
 ```
-* **Pass `'fill=<color>'` to set the figure's primary color.**
+* **Pass `'fill=<color>'` to set primary color of the figure.**
 * **Pass `'width=<int>'` to set the width of lines or contours.**
 * **Pass `'outline=<color>'` to set the color of the contours.**
-* **Color can be an int, tuple, `'#rrggbb[aa]'` or a color name.**
+* **Color can be an int, tuple, `'#rrggbb[aa]'` or color name.**
 
 
 Animation
@@ -2839,13 +2839,13 @@ Animation
 from PIL import Image, ImageDraw
 import imageio
 
-WIDTH, HEIGHT, R = 126, 126, 10
+W, H, R = 126, 126, 10  # Width, Height, Radius.
 frames = []
 for velocity in range(1, 16):
     y = sum(range(velocity))
-    frame = Image.new('L', (WIDTH, HEIGHT))
+    frame = Image.new('L', (W, H))
     draw = ImageDraw.Draw(frame)
-    draw.ellipse((WIDTH/2-R, y, WIDTH/2+R, y+R*2), fill='white')
+    draw.ellipse((W/2-R, y, W/2+R, y+2*R), fill='white')
     frames.append(frame)
 frames += reversed(frames[1:-1])
 imageio.mimsave('test.gif', frames, duration=0.03)
@@ -2859,26 +2859,26 @@ import wave
 ```
 
 ```python
-<Wave>  = wave.open('<path>')         # Opens specified WAV file for reading.
-<int>   = <Wave>.getframerate()       # Returns number of frames per second.
-<int>   = <Wave>.getnchannels()       # Returns number of samples per frame.
-<int>   = <Wave>.getsampwidth()       # Returns number of bytes per sample.
-<tuple> = <Wave>.getparams()          # Returns namedtuple of all parameters.
-<bytes> = <Wave>.readframes(nframes)  # Returns all frames if `-1` is passed.
+<Wave>  = wave.open('<path>')               # Opens specified WAV file for reading.
+<int>   = <Wave>.getframerate()             # Returns number of frames per second.
+<int>   = <Wave>.getnchannels()             # Returns number of samples per frame.
+<int>   = <Wave>.getsampwidth()             # Returns how many bytes are in sample.
+<tuple> = <Wave>.getparams()                # Returns namedtuple of all parameters.
+<bytes> = <Wave>.readframes(<int>)          # Returns all frames if `-1` is passed.
 ```
 
 ```python
-<Wave> = wave.open('<path>', 'wb')    # Creates/truncates a file for writing.
-<Wave>.setframerate(<int>)            # Pass 44100, or 48000 for video track.
-<Wave>.setnchannels(<int>)            # Pass 1 for mono, 2 for stereo signal.
-<Wave>.setsampwidth(<int>)            # Pass 2 for CD, 3 for hi-res quality.
-<Wave>.setparams(<tuple>)             # Passed tuple must contain all params.
-<Wave>.writeframes(<bytes>)           # Appends passed frames to audio file.
+<Wave> = wave.open('<path>', 'wb')          # Creates/truncates a file for writing.
+<Wave>.setframerate(<int>)                  # Pass 44100, or 48000 for video track.
+<Wave>.setnchannels(<int>)                  # Pass 1 for mono, 2 for stereo signal.
+<Wave>.setsampwidth(<int>)                  # Pass 2 for CD, 3 for hi-res quality.
+<Wave>.setparams(<tuple>)                   # Passed tuple must contain all params.
+<Wave>.writeframes(<bytes>)                 # Appends passed frames to audio file.
 ```
-* **Bytes object contains a sequence of frames, each consisting of one or more samples.**
-* **In a stereo signal, the first sample of a frame belongs to the left channel.**
-* **Each sample consists of one or more bytes that, when converted to an integer, indicate the displacement of a speaker membrane at a given moment.**
-* **If sample width is one byte, then the integer should be encoded unsigned. For all other sizes, the integer should be encoded signed with little-endian byte order.**
+* **The bytes object contains a sequence of frames, each consisting of one or more samples.**
+* **In stereo signal, first sample of a frame belongs to the left channel (second to the right).**
+* **Each sample consists of one or more bytes (depending on sample width) that, when con&shy;verted to an integer, indicate the displacement of a speaker membrane at that moment.**
+* **Integers should be encoded unsigned if sample width is one byte. For other sample sizes they should be encoded signed with little-endian byte order (least significant byte first).**
 
 ### Sample Values
 ```text
@@ -2896,24 +2896,23 @@ import wave
 def read_wav_file(filename):
     def get_int(bytes_obj):
         an_int = int.from_bytes(bytes_obj, 'little', signed=(p.sampwidth != 1))
-        return an_int - 128 * (p.sampwidth == 1)
+        return an_int - (128 * (p.sampwidth == 1))
     with wave.open(filename) as file:
         p = file.getparams()
         frames = file.readframes(-1)
-    bytes_samples = (frames[i : i + p.sampwidth] for i in range(0, len(frames), p.sampwidth))
-    return [get_int(b) / pow(2, (p.sampwidth * 8) - 1) for b in bytes_samples], p
+    samples_b = (frames[i : i + p.sampwidth] for i in range(0, len(frames), p.sampwidth))
+    return [get_int(b) / pow(2, (p.sampwidth * 8) - 1) for b in samples_b], p
 ```
 
 ### Write Float Samples to WAV File
 ```python
-def write_to_wav_file(filename, samples_f, p=None, nchannels=1, sampwidth=2, framerate=44100):
+def write_to_wav_file(filename, samples_f, p=None, nchannels=1, sampwidth=2, fs=44100):
     def get_bytes(a_float):
-        a_float = max(-1, min(1 - 2e-16, a_float))
-        a_float += (p.sampwidth == 1)
+        a_float = max(-1, min(1 - 2e-16, a_float)) + (p.sampwidth == 1)
         a_float *= pow(2, (p.sampwidth * 8) - 1)
         return int(a_float).to_bytes(p.sampwidth, 'little', signed=(p.sampwidth != 1))
     if p is None:
-        p = wave._wave_params(nchannels, sampwidth, framerate, 0, 'NONE', 'not compressed')
+        p = wave._wave_params(nchannels, sampwidth, fs, 0, 'NONE', 'not compressed')
     with wave.open(filename, 'wb') as file:
         file.setparams(p)
         file.writeframes(b''.join(get_bytes(f) for f in samples_f))
@@ -2922,55 +2921,57 @@ def write_to_wav_file(filename, samples_f, p=None, nchannels=1, sampwidth=2, fra
 ### Examples
 #### Saves a 440 Hz sine wave to a mono WAV file:
 ```python
-from math import pi, sin
-samples_f = (sin(i * 2 * pi * 440 / 44100) for i in range(100_000))
-write_to_wav_file('test.wav', samples_f)
+from math import sin, pi
+get_sin = lambda i: sin(440 * pi*2 * i/44100) * 0.2
+write_to_wav_file('test.wav', (get_sin(i) for i in range(100_000)))
 ```
 
 #### Adds noise to the WAV file:
 ```python
 from random import uniform
-samples_f, params = read_wav_file('test.wav')
-samples_f = (f + uniform(-0.05, 0.05) for f in samples_f)
-write_to_wav_file('test.wav', samples_f, p=params)
+samples_f, prms = read_wav_file('test.wav')
+samples_f = (f + uniform(-0.02, 0.02) for f in samples_f)
+write_to_wav_file('test.wav', samples_f, p=prms)
 ```
 
-#### Plays the WAV file:
+### Audio Player
 ```python
-# $ pip3 install simpleaudio
-from simpleaudio import play_buffer
-with wave.open('test.wav') as file:
-    frames, p = file.readframes(-1), file.getparams()
-    play_buffer(frames, p.nchannels, p.sampwidth, p.framerate).wait_done()
+# $ pip3 install nava
+from nava import play
+play('test.wav')
 ```
 
 ### Text to Speech
 ```python
-# $ pip3 install pyttsx3
-import pyttsx3
-engine = pyttsx3.init()
-engine.say('Sally sells seashells by the seashore.')
-engine.runAndWait()
+# $ pip3 install piper-tts sounddevice
+import os, piper, sounddevice
+os.system('python3 -m piper.download_voices en_US-lessac-high')
+voice = piper.PiperVoice.load('en_US-lessac-high.onnx')
+for sentence in voice.synthesize('Sally sells seashells by the seashore.'):
+    sounddevice.wait()
+    sounddevice.play(sentence.audio_float_array, sentence.sample_rate)
+sounddevice.wait()
 ```
 
 
 Synthesizer
 -----------
 #### Plays Popcorn by Gershon Kingsley:
-```python
-# $ pip3 install simpleaudio
-import itertools as it, math, array, simpleaudio
 
-def play_notes(notes, bpm=132, f=44100):
-    get_pause   = lambda n_beats: it.repeat(0, int(n_beats * 60/bpm * f))
-    sin_f       = lambda i, hz: math.sin(i * 2 * math.pi * hz / f)
-    get_wave    = lambda hz, n_beats: (sin_f(i, hz) for i in range(int(n_beats * 60/bpm * f)))
-    get_hz      = lambda note: 440 * 2 ** ((int(note[:2]) - 69) / 12)
-    get_nbeats  = lambda note: 1/2 if '♩' in note else 1/4 if '♪' in note else 1
-    get_samples = lambda n: get_wave(get_hz(n), get_nbeats(n)) if n else get_pause(1/4)
-    samples_f   = it.chain.from_iterable(get_samples(n) for n in notes.split(','))
-    samples_i   = array.array('h', (int(fl * 5000) for fl in samples_f))
-    simpleaudio.play_buffer(samples_i, 1, 2, f).wait_done()
+```python
+# $ pip3 install numpy sounddevice
+import itertools as it, math, numpy as np, sounddevice
+
+def play_notes(notes, bpm=132, fs=44100, volume=0.1):
+    beat_len  = 60/bpm * fs
+    get_pause = lambda beats: it.repeat(0, int(beats * beat_len))
+    get_sinus = lambda hz, i: math.sin(hz * math.pi*2 * i/fs) * volume
+    get_wave  = lambda hz, beats: (get_sinus(hz, i) for i in range(int(beats * beat_len)))
+    get_hertz = lambda note: 440 * 2 ** ((int(note[:2]) - 69) / 12)
+    get_beats = lambda note: 1/2 if '♩' in note else 1/4 if '♪' in note else 1
+    get_samps = lambda n: get_wave(get_hertz(n), get_beats(n)) if n else get_pause(1/4)
+    samples_f = it.chain(get_pause(1/2), *(get_samps(n) for n in notes.split(',')))
+    sounddevice.play(np.fromiter(samples_f, np.float32), fs, blocking=True)
 
 play_notes('83♩,81♪,,83♪,,78♪,,74♪,,78♪,,71♪,,,,83♪,,81♪,,83♪,,78♪,,74♪,,78♪,,71♪,,,,'
            '83♩,85♪,,86♪,,85♪,,86♪,,83♪,,85♩,83♪,,85♪,,81♪,,83♪,,81♪,,83♪,,79♪,,83♪,,,,')
@@ -2985,147 +2986,147 @@ Pygame
 import pygame as pg
 
 pg.init()
-screen = pg.display.set_mode((500, 500))
+window = pg.display.set_mode((500, 500))
 rect = pg.Rect(240, 240, 20, 20)
 while not pg.event.get(pg.QUIT):
-    for event in pg.event.get(pg.KEYDOWN):
-        dx = (event.key == pg.K_RIGHT) - (event.key == pg.K_LEFT)
-        dy = (event.key == pg.K_DOWN) - (event.key == pg.K_UP)
+    for evt in pg.event.get(pg.KEYDOWN):
+        dx = (evt.key == pg.K_RIGHT) - (evt.key == pg.K_LEFT)
+        dy = (evt.key == pg.K_DOWN) - (evt.key == pg.K_UP)
         rect = rect.move((dx * 20, dy * 20))
-    screen.fill(pg.Color('black'))
-    pg.draw.rect(screen, pg.Color('white'), rect)
+    window.fill(pg.Color('black'))
+    pg.draw.rect(window, pg.Color('white'), rect)
     pg.display.flip()
 pg.quit()
 ```
 
 ### Rect
-**Object for storing rectangular coordinates.**
+**Stores top-left corner, width and height.**
 ```python
-<Rect> = pg.Rect(x, y, width, height)           # Creates Rect object. Truncates passed floats.
-<int>  = <Rect>.x/y/centerx/centery/…           # `top/right/bottom/left`. Allows assignments.
-<tup.> = <Rect>.topleft/center/…                # `topright/bottomright/bottomleft/size`. Same.
-<Rect> = <Rect>.move((delta_x, delta_y))        # Use move_ip() to move the rectangle in-place.
+<Rect> = pg.Rect(x, y, width, height)        # Creates Rect object. Truncates passed floats.
+<int>  = <Rect>.x/y/centerx/centery          # Also `top`, `right`, etc. Allows assignments.
+<tup.> = <Rect>.topleft/center               # Also `topright/bottomright/bottomleft/size`.
+<Rect> = <Rect>.move((dx, dy))               # Use move_ip() to move the rectangle in-place.
 ```
 
 ```python
-<bool> = <Rect>.collidepoint((x, y))            # Checks whether rectangle contains the point.
-<bool> = <Rect>.colliderect(<Rect>)             # Checks whether the two rectangles overlap.
-<int>  = <Rect>.collidelist(<list_of_Rect>)     # Returns index of first colliding Rect or -1.
-<list> = <Rect>.collidelistall(<list_of_Rect>)  # Returns indices of all colliding rectangles.
+<bool> = <Rect>.collidepoint((x, y))         # Returns True if rectangle contains the point.
+<bool> = <Rect>.colliderect(<Rect>)          # Returns True if the rectangles are colliding.
+<int>  = <Rect>.collidelist(<Rects>)         # Returns index of first colliding Rect or -1.
+<list> = <Rect>.collidelistall(<Rects>)      # Returns indices of all colliding rectangles.
 ```
 
 ### Surface
-**Object for representing images.**
+**Stores image or main window's surface.**
+
 ```python
-<Surf> = pg.display.set_mode((width, height))   # Opens a new window and returns its surface.
-<Surf> = pg.Surface((width, height))            # New RGB surface. RGBA if `flags=pg.SRCALPHA`.
-<Surf> = pg.image.load(<path/file>)             # Loads the image. Format depends on source.
-<Surf> = pg.surfarray.make_surface(<np_array>)  # Also `<np_arr> = surfarray.pixels3d(<Surf>)`.
-<Surf> = <Surf>.subsurface(<Rect>)              # Creates a new surface from the cutout.
+<Surf> = pg.Surface((w, h))                  # New RGB surface. RGBA if `flags=pg.SRCALPHA`.
+<Surf> = pg.display.set_mode((w, h))         # Opens new window and returns surface object.
+<Surf> = pg.image.load(<path/file>)          # Loads the image. Also get_width/get_height().
+<Surf> = <Surf>.subsurface(<Rect>)           # Creates a new surface object from the cutout.
+<view> = <Surf>.get_view()                   # Use <view>.write(<array>) to write to image.
 ```
 
 ```python
-<Surf>.fill(color)                              # Pass tuple of ints or pg.Color('<name/hex>').
-<Surf>.set_at((x, y), color)                    # Updates pixel. Also <Surf>.get_at((x, y)).
-<Surf>.blit(<Surf>, (x, y))                     # Draws passed surface at specified location.
+<Surf>.fill(color)                           # Pass tuple of ints or pg.Color('<name/hex>').
+<Surf>.set_at((x, y), color)                 # Updates a pixel. Also <Surf>.get_at((x, y)).
+<Surf>.blit(<Surf>, (x, y))                  # Draws passed surface at a specified location.
 ```
 
 ```python
-from pygame.transform import scale, rotate      # Also: flip, smoothscale, scale_by.
-<Surf> = scale(<Surf>, (width, height))         # Scales the surface. `smoothscale()` blurs it.
-<Surf> = rotate(<Surf>, angle)                  # Rotates the surface for counterclock degrees.
-<Surf> = flip(<Surf>, flip_x=False)             # Mirrors the surface. Also `flip_y=False`.
+<Surf> = tr.scale(<Surf>, (w, h))            # Import with `import pygame.transform as tr`.
+<Surf> = tr.rotate(<Surf>, degrees)          # Rotates the surface for counterclock degrees.
+<Surf> = tr.flip(<Surf>, flip_x=True)        # Mirrors over the y axis. Also `flip_y=True`.
 ```
 
 ```python
-from pygame.draw import line, arc, rect         # Also: ellipse, polygon, circle, aaline.
-line(<Surf>, color, (x1, y1), (x2, y2))         # Draws a line to the surface. Also `width=1`.
-arc(<Surf>, color, <Rect>, from_rad, to_rad)    # Also ellipse(<Surf>, color, <Rect>, width=0).
-rect(<Surf>, color, <Rect>, width=0)            # Also polygon(<Surf>, color, points, width=0).
+line(<Surf>, color, (x1, y1), (x2, y2))      # Also aaline. Run `from pygame.draw import *`.
+arc(<Surf>, color, <Rect>, rad1, rad2)       # Draws an arc of an ellipse counterclockwise.
+rect(<Surf>, color, <Rect>, width=0)         # Also polygon(<Surf>, color, points, width=0).
+circle(<Surf>, color, (x, y), radius)        # Also ellipse(<Surf>, color, <Rect>, width=0).
 ```
 
 ```python
-<Font> = pg.font.Font(<path/file>, size)        # Loads TTF file. Pass None for default font.
-<Surf> = <Font>.render(text, antialias, color)  # Accepts background color as fourth argument.
+<Font> = pg.font.Font(<path/file>, size)     # Loads a TTF file. Pass None for default font.
+<Surf> = <Font>.render(<str>, True, color)   # Accepts background color via fourth argument.
 ```
 
 ### Sound
 ```python
-<Sound> = pg.mixer.Sound(<path/file/bytes>)     # WAV file or bytes/array of signed shorts.
-<Sound>.play/stop()                             # Also set_volume(<float>) and fadeout(msec).
+<Sound> = pg.mixer.Sound(<path/file>)        # Accepts WAV file or array of short integers.
+<Sound>.play/stop()                          # Accepts `loops=-1`. Also set_volume(<float>).
 ```
 
 ### Basic Mario Brothers Example
 ```python
-import collections, dataclasses, enum, io, itertools as it, pygame as pg, urllib.request
-from random import randint
+import pygame as pg, dataclasses as dc, enum, io, itertools, random as r, urllib.request
 
-P = collections.namedtuple('P', 'x y')          # Position
-D = enum.Enum('D', 'n e s w')                   # Direction
-W, H, MAX_S = 50, 50, P(5, 10)                  # Width, Height, Max speed
+W, H, D = 50, 50, enum.Enum('D', 'n e s w')  # Width, Height, Direction.
 
 def main():
-    def get_screen():
+    def get_window():
         pg.init()
         return pg.display.set_mode((W*16, H*16))
     def get_images():
         url = 'https://gto76.github.io/python-cheatsheet/web/mario_bros.png'
         img = pg.image.load(io.BytesIO(urllib.request.urlopen(url).read()))
-        return [img.subsurface(get_rect(x, 0)) for x in range(img.get_width() // 16)]
+        return [img.subsurface(get_rect(x, 0)) for x in range(20)]
     def get_mario():
-        Mario = dataclasses.make_dataclass('Mario', 'rect spd facing_left frame_cycle'.split())
-        return Mario(get_rect(1, 1), P(0, 0), False, it.cycle(range(3)))
+        Mario = dc.make_dataclass('Mario', ['rect', 'vx', 'vy', 'dir', 'img_i'])
+        return Mario(get_rect(1, 1), 0, 0, D.e, itertools.cycle(range(3)))
     def get_tiles():
-        border = [(x, y) for x in range(W) for y in range(H) if x in [0, W-1] or y in [0, H-1]]
-        platforms = [(randint(1, W-2), randint(2, H-2)) for _ in range(W*H // 10)]
-        return [get_rect(x, y) for x, y in border + platforms]
+        is_border = lambda x, y: x in [0, W-1] or y in [0, H-1]
+        borders = [(x, y) for x in range(W) for y in range(H) if is_border(x, y)]
+        platforms = [(r.randint(1, W-2), r.randint(2, H-2)) for _ in range(200)]
+        return [get_rect(x, y) for x, y in borders + platforms]
     def get_rect(x, y):
         return pg.Rect(x*16, y*16, 16, 16)
-    run(get_screen(), get_images(), get_mario(), get_tiles())
+    run(get_window(), get_images(), get_mario(), get_tiles())
 
-def run(screen, images, mario, tiles):
+def run(window, images, mario, tiles):
     clock = pg.time.Clock()
     pressed = set()
     while not pg.event.get(pg.QUIT):
         clock.tick(28)
         pressed |= {e.key for e in pg.event.get(pg.KEYDOWN)}
         pressed -= {e.key for e in pg.event.get(pg.KEYUP)}
-        update_speed(mario, tiles, pressed)
+        update_velocity(mario, tiles, pressed)
         update_position(mario, tiles)
-        draw(screen, images, mario, tiles)
+        draw(window, images, mario, tiles)
+    pg.quit()
 
-def update_speed(mario, tiles, pressed):
-    x, y = mario.spd
-    x += 2 * ((pg.K_RIGHT in pressed) - (pg.K_LEFT in pressed))
-    x += (x < 0) - (x > 0)
-    y += 1 if D.s not in get_boundaries(mario.rect, tiles) else (pg.K_UP in pressed) * -10
-    mario.spd = P(x=max(-MAX_S.x, min(MAX_S.x, x)), y=max(-MAX_S.y, min(MAX_S.y, y)))
+def update_velocity(mario, tiles, pressed):
+    mario.vx += 2 * ((pg.K_RIGHT in pressed) - (pg.K_LEFT in pressed))
+    mario.vx += (mario.vx < 0) - (mario.vx > 0)
+    mario.vx = max(-4, min(4, mario.vx))
+    mario.vy += 1 if is_airborne(mario, tiles) else (pg.K_UP in pressed) * -10
 
 def update_position(mario, tiles):
     x, y = mario.rect.topleft
-    n_steps = max(abs(s) for s in mario.spd)
-    for _ in range(n_steps):
-        mario.spd = stop_on_collision(mario.spd, get_boundaries(mario.rect, tiles))
-        x, y = x + (mario.spd.x / n_steps), y + (mario.spd.y / n_steps)
-        mario.rect.topleft = x, y
+    steps = max(abs(mario.vx), abs(mario.vy))
+    for _ in range(steps):
+        bounds = get_boundaries(mario.rect, tiles)
+        mario.vx, mario.vy = stop_on_collision(mario.vx, mario.vy, bounds)
+        mario.rect.topleft = x, y = x + (mario.vx/steps), y + (mario.vy/steps)
+
+def is_airborne(mario, tiles):
+    return D.s not in get_boundaries(mario.rect, tiles)
 
 def get_boundaries(rect, tiles):
-    deltas = {D.n: P(0, -1), D.e: P(1, 0), D.s: P(0, 1), D.w: P(-1, 0)}
-    return {d for d, delta in deltas.items() if rect.move(delta).collidelist(tiles) != -1}
+    deltas = {D.n: (0, -1), D.e: (1, 0), D.s: (0, 1), D.w: (-1, 0)}
+    return {d for d in D if rect.move(deltas[d]).collidelist(tiles) != -1}
 
-def stop_on_collision(spd, bounds):
-    return P(x=0 if (D.w in bounds and spd.x < 0) or (D.e in bounds and spd.x > 0) else spd.x,
-             y=0 if (D.n in bounds and spd.y < 0) or (D.s in bounds and spd.y > 0) else spd.y)
+def stop_on_collision(vx, vy, bounds):
+    return (0 if (D.w in bounds and vx < 0) or (D.e in bounds and vx > 0) else vx,
+            0 if (D.n in bounds and vy < 0) or (D.s in bounds and vy > 0) else vy)
 
-def draw(screen, images, mario, tiles):
-    screen.fill((85, 168, 255))
-    mario.facing_left = mario.spd.x < 0 if mario.spd.x else mario.facing_left
-    is_airborne = D.s not in get_boundaries(mario.rect, tiles)
-    image_index = 4 if is_airborne else next(mario.frame_cycle) if mario.spd.x else 6
-    screen.blit(images[image_index + (mario.facing_left * 9)], mario.rect)
-    for t in tiles:
-        is_border = t.x in [0, (W-1)*16] or t.y in [0, (H-1)*16]
-        screen.blit(images[18 if is_border else 19], t)
+def draw(window, images, mario, tiles):
+    window.fill((85, 168, 255))
+    mario.dir = mario.dir if mario.vx == 0 else D.w if mario.vx < 0 else D.e
+    img_i = 4 if is_airborne(mario, tiles) else next(mario.img_i) if mario.vx else 6
+    window.blit(images[img_i + ((mario.dir == D.w) * 9)], mario.rect)
+    for tile in tiles:
+        is_border = tile.x in [0, (W-1)*16] or tile.y in [0, (H-1)*16]
+        window.blit(images[18 if is_border else 19], tile)
     pg.display.flip()
 
 if __name__ == '__main__':
@@ -3153,8 +3154,8 @@ Name: a, dtype: int64
 ```
 
 ```python
-<S>  = pd.Series(<list>)                       # Uses list's indices for 'index'.
-<S>  = pd.Series(<dict>)                       # Uses dictionary's keys for 'index'.
+<S>  = pd.Series(<list>)                       # Returns a series. Uses indices for 'index'.
+<S>  = pd.Series(<dict>)                       # Returns a series. Uses keys for 'index'.
 ```
 
 ```python
@@ -3176,16 +3177,16 @@ Name: a, dtype: int64
 
 ```python
 <S>  = <S>.head/describe/sort_values()         # Also <S>.unique/value_counts/round/dropna().
-<S>  = <S>.str.strip/lower/contains/replace()  # Also split().str[i] or split(expand=True).
+<S>  = <S>.str.strip/lower/contains/replace()  # Also split().str[i] and split(expand=True).
 <S>  = <S>.dt.year/month/day/hour              # Use pd.to_datetime(<S>) to get S of datetimes.
-<S>  = <S>.dt.to_period('y/m/d/h')             # Quantizes datetimes into Period objects.
+<S>  = <S>.dt.to_period('y/m/d/h')             # Quantizes datetimes into S of Period objects.
 ```
 
 ```python
-<S>.plot.line/area/bar/pie/hist()              # Generates a plot. Accepts `title=<str>`.
+<S>.plot.line/area/bar/pie/hist()              # Generates a plot. Accepts `title=<str>` arg.
 plt.show()                                     # Displays the plot. Also plt.savefig(<path>).
 ```
-* **Use `'print(<S>.to_string())'` to print a Series that has more than sixty items.**
+* **Use `'print(<S>.to_string())'` to print a Series that contains more than sixty items.**
 * **Use `'<S>.index'` to get collection of keys and `'<S>.index = <coll>'` to update them.**
 * **Only pass a list or Series to loc/iloc because `'obj[x, y]'` is converted to `'obj[(x, y)]'` and `'<S>.loc[key_1, key_2]'` is how you retrieve a value from a multi-indexed Series.**
 * **Pandas uses NumPy types like `'np.int64'`. Series is converted to `'float64'` if np.nan is assigned to any item. Use `'<S>.astype(<str/type>)'` to get converted Series.**
@@ -3333,11 +3334,11 @@ c  6  7
 
 ### Multi-Index
 ```python
-<DF> = <DF>.loc[row_key_1]                     # Or: <DF>.xs(row_key_1)
-<DF> = <DF>.loc[:, (slice(None), col_key_2)]   # Or: <DF>.xs(col_key_2, axis=1, level=1)
-<DF> = <DF>.set_index(col_keys)                # Creates index from cols. Also `append=False`.
-<DF> = <DF>.pivot_table(index=col_key/s)       # `columns=key/s, values=key/s, aggfunc='mean'`.
-<S>  = <DF>.stack/unstack(level=-1)            # Combines col keys with row keys or vice versa.
+<DF> = <DF>.loc[row_key_1]                     # Also <DF>.loc[(slice(None), row_key_2), :].
+<DF> = <DF>.loc[:, col_key_1]                  # Same as <DF>.xs(col_key_1, axis=1, level=0).
+<DF> = <DF>.set_index(col_key/s)               # Moves column/s to index. Also `append=True`.
+<DF> = <DF>.pivot_table(index=col_key/s)       # `columns=key/s, values=k/s, aggfunc='mean'`.
+<S>  = <DF>.stack/unstack(level=-1)            # Combines col. keys with index or vice versa.
 ```
 
 ### File Formats
@@ -3363,7 +3364,7 @@ c  6  7
 **Object that groups together rows of a dataframe based on the value of the passed column.**
 
 ```python
-<GB> = <DF>.groupby(col_key/s)                 # Splits DF into groups based on passed column.
+<GB> = <DF>.groupby(col_key/s)                 # Splits DF into groups based on passed col.
 <DF> = <GB>.apply/filter(<func>)               # Filter drops a group if func returns False.
 <DF> = <GB>.get_group(<el>)                    # Selects a group by grouping column's value.
 <S>  = <GB>.size()                             # S of group sizes. Same keys as get_group().
@@ -3396,9 +3397,9 @@ z
 **Object for rolling window calculations.**
 
 ```python
-<RS/RDF/RGB> = <S/DF/GB>.rolling(win_size)     # Also: `min_periods=None, center=False`.
-<RS/RDF/RGB> = <RDF/RGB>[col_key/s]            # Or: <RDF/RGB>.<col_key>
-<S/DF>       = <R>.mean/sum/max()              # Or: <R>.apply/agg(<agg_func/str>)
+<RS/RDF/RGB> = <S/DF/GB>.rolling(win_size)     # Also `min_periods=None, center=False`.
+<RS/RDF/RGB> = <RDF/RGB>[col_key/s]            # Also <RDF/RGB>.<col_key> if key is str.
+<S/DF>       = <R>.mean/sum/max()              # Or: <R>.apply/agg(lambda <S>: <el>)
 ```
 
 
@@ -3479,12 +3480,12 @@ def get_ticker(driver, name, symbol):
     return s.rename(name)
 
 def wrangle_data(covid, bitcoin, gold, dow):
-    df = pd.concat([bitcoin, gold, dow], axis=1)  # Creates table by joining columns on dates.
-    df = df.sort_index().interpolate()            # Sorts rows by date and interpolates NaN-s.
-    df = df.loc['2020-02-23':'2021-12-20']        # Keeps rows between specified dates.
-    df = (df / df.iloc[0]) * 100                  # Calculates percentages relative to day 1.
-    df = df.join(covid)                           # Adds column with covid cases.
-    return df.sort_values(df.index[-1], axis=1)   # Sorts columns by last day's value.
+    df = pd.concat([bitcoin, gold, dow], axis=1)  # Creates DF by joining columns on dates.
+    df = df.sort_index().interpolate()            # Sorts rows by date, interpolates NaN-s.
+    df = df.loc['2020-02-23':'2021-12-20']        # Keeps rows between the specified dates.
+    df = (df / df.iloc[0]) * 100                  # Divides all cells by first day's value.
+    df = df.join(covid)                           # Adds column that contains covid cases.
+    return df.sort_values(df.index[-1], axis=1)   # Sorts columns by the last day's value.
 
 def display_data(df):
     figure = go.Figure()
@@ -3541,11 +3542,11 @@ cdef class <class_name>:                             # Also `cdef struct <struct
 **System for installing libraries directly into project's directory.**
 
 ```perl
-$ python3 -m venv NAME         # Creates virtual environment in current directory.
+$ python3 -m venv NAME         # Creates virtual environment in the current directory.
 $ source NAME/bin/activate     # Activates it. On Windows run `NAME\Scripts\activate`.
-$ pip3 install LIBRARY         # Installs the library into active environment.
+$ pip3 install LIBRARY         # Installs the library into active virtual environment.
 $ python3 FILE                 # Runs the script in active environment. Also `./FILE`.
-$ deactivate                   # Deactivates the active virtual environment.
+$ deactivate                   # Deactivates the currently active virtual environment.
 ```
 
 ### Basic Script Template
